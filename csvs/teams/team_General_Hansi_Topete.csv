@@ -1,23 +1,23 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-"General ""Hansi” Topete",General_Hansi_Topete,Goalkeeper,Barcelona,Joan Garcia,65,0,5530000,10000.0,Fit,13,5.0,24,3.4,41,6.8
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Real Madrid,Konate,63,0,6630000,10000.0,One yellow card away from suspension,13,4.8,27,4.5,36,5.1
-"General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Espanyol,El Hilali,58,0,4030000,20000.0,Fit,12,4.8,22,4.4,36,5.1
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Espart,49,0,2430000,-20000.0,Injured. Syndesmosis injury to the right ankle. Estimated return: Early January.,8,6.1,21,5.3,28,7.0
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Lejeune,44,0,3580000,50000.0,Fit,13,3.4,24,4.0,20,2.9
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Deportivo,Loureiro,39,0,1640000,-30000.0,Fit,10,3.9,21,4.2,18,3.6
+"General ""Hansi” Topete",General_Hansi_Topete,Goalkeeper,Barcelona,Joan Garcia,65,0,5550000,20000.0,Fit,13,5.0,24,3.4,41,6.8
+"General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Espanyol,El Hilali,64,0,4070000,40000.0,Fit,13,4.9,28,4.7,36,5.1
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Real Madrid,Konate,63,0,6630000,0.0,One yellow card away from suspension,13,4.8,27,4.5,36,5.1
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Espart,49,0,2400000,-30000.0,Injured. Syndesmosis injury to the right ankle. Estimated return: Early January.,8,6.1,21,5.3,28,7.0
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Lejeune,44,0,3630000,50000.0,Fit,13,3.4,24,4.0,20,2.9
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Deportivo,Loureiro,39,0,1600000,-40000.0,Fit,10,3.9,21,4.2,18,3.6
 "General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Valencia,Gaya,33,0,1380000,0.0,Fit,11,3.0,16,2.3,17,4.3
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Christensen,22,0,980000,0.0,Fit,8,2.8,0,0.0,22,3.7
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Christensen,22,0,990000,10000.0,Fit,8,2.8,0,0.0,22,3.7
 "General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Luiz Felipe,0,29,150000,0.0,Injured. Torn anterior cruciate ligament in his right knee. Estimated return: Mid-July.,0,0.0,0,0.0,0,0.0
 "General ""Hansi” Topete",General_Hansi_Topete,Defender,Athletic,Egiluz,0,0,150000,0.0,Injured. Rupture of the anterior cruciate ligament of the right knee. Estimated return: Indefinite return.,0,0.0,0,0.0,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Real Sociedad,Soler,60,0,4930000,-40000.0,Fit,13,4.6,23,3.8,37,5.3
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder/Defender,Elche,Redondo,31,0,1560000,-30000.0,One yellow card away from suspension,11,2.8,8,1.6,23,3.8
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Mbappe,143,0,26520000,20000.0,Fit,14,10.2,86,12.3,57,8.1
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Atletico,Julian Alvarez,60,0,11460000,150000.0,Fit,10,6.0,19,4.8,41,6.8
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Celta,Jutgla,52,0,1930000,10000.0,Fit,13,4.0,43,6.1,9,1.5
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Rayo Vallecano,Isi Palazon,30,0,2140000,40000.0,Fit,8,3.8,12,3.0,18,4.5
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Racing,Andres Martin,19,0,1470000,-10000.0,Doubtful. Tear in the hamstring muscles of the left thigh.,6,3.2,19,4.8,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Sevilla,Ruben Vargas,18,0,1150000,60000.0,Fit,7,2.6,7,1.8,11,3.7
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Getafe,Mayoral,6,0,370000,0.0,Fit,5,1.2,2,0.7,4,2.0
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Real Sociedad,Soler,60,0,4880000,-50000.0,Fit,13,4.6,23,3.8,37,5.3
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder/Defender,Elche,Redondo,31,0,1520000,-40000.0,One yellow card away from suspension,11,2.8,8,1.6,23,3.8
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Mbappe,143,0,26560000,40000.0,Fit,14,10.2,86,12.3,57,8.1
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Atletico,Julian Alvarez,60,0,11640000,180000.0,Fit,10,6.0,19,4.8,41,6.8
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Celta,Jutgla,52,0,1950000,20000.0,Fit,13,4.0,43,6.1,9,1.5
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Rayo Vallecano,Isi Palazon,30,0,2200000,60000.0,Fit,8,3.8,12,3.0,18,4.5
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Racing,Andres Martin,19,0,1460000,-10000.0,Doubtful. Tear in the hamstring muscles of the left thigh.,6,3.2,19,4.8,0,0.0
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Sevilla,Ruben Vargas,18,0,1230000,80000.0,Fit,7,2.6,7,1.8,11,3.7
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Getafe,Mayoral,6,0,360000,-10000.0,Fit,5,1.2,2,0.7,4,2.0
 "General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Rodrygo,0,67,560000,0.0,Injured. Torn anterior cruciate ligament and torn lateral meniscus in the right leg. Estimated return: Early January.,0,0.0,0,0.0,0,0.0
 "General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Valencia,Sergi Canos,0,0,150000,0.0,Injured. Cruciate ligament injury. Estimated return: Undetermined.,0,0.0,0,0.0,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Coach,Barcelona,Hansi Flick,39,0,4310000,10000.0,Fit,14,2.8,18,2.6,21,3.0
+"General ""Hansi” Topete",General_Hansi_Topete,Coach,Barcelona,Hansi Flick,39,0,4370000,60000.0,Fit,14,2.8,18,2.6,21,3.0

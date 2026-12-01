@@ -1,18 +1,18 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Athletic,Unai Simon,61,0,3960000,-40000.0,Fit,13,4.7,29,4.1,32,5.3
+Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Athletic,Unai Simon,61,0,3910000,-50000.0,Fit,13,4.7,29,4.1,32,5.3
 Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Malaga,Carlos Lopez,0,0,150000,0.0,Fit,0,0.0,0,0.0,0,0.0
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,De La Fuente,72,0,4070000,-40000.0,One yellow card away from suspension,12,6.0,41,6.8,31,5.2
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Villarreal,Veiga,60,0,3380000,-50000.0,Fit,13,4.6,31,6.2,29,3.6
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Espanyol,Cabrera,53,0,4710000,20000.0,Fit,10,5.3,16,4.0,37,6.2
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Celta,Caceres,21,0,550000,-10000.0,Fit,6,3.5,22,4.4,-1,-1.0
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Barcelona,Pedri,104,0,16510000,110000.0,Fit,14,7.4,52,7.4,52,7.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Betis,Isco,77,0,12870000,120000.0,Fit,13,5.9,46,7.7,31,4.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Sevilla,Agoume,72,0,3900000,-10000.0,One yellow card away from suspension,14,5.1,34,4.9,38,5.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Deportivo,Amatucci,53,0,3040000,-40000.0,One yellow card away from suspension,12,4.4,27,5.4,26,3.7
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Forward,Osasuna,Moncayola,42,0,1340000,-10000.0,One yellow card away from suspension,14,3.0,25,3.6,17,2.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Forward,Osasuna,Barja,29,0,460000,-10000.0,One yellow card away from suspension,10,2.9,15,2.5,14,3.5
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Getafe,Francho,27,0,510000,0.0,Fit,11,2.5,16,2.7,11,2.2
-Hernan Krezzpo,Hernan_Krezzpo,Forward,Rayo Vallecano,Camello,98,0,8690000,-230000.0,Suspended. Accumulation of yellow cards.,13,7.5,46,7.7,52,7.4
-Hernan Krezzpo,Hernan_Krezzpo,Forward,Deportivo,Aubameyang,93,0,11830000,130000.0,Fit,11,8.5,48,8.0,45,9.0
-Hernan Krezzpo,Hernan_Krezzpo,Forward/Midfielder,Sevilla,Felix Correia,58,0,4660000,30000.0,Fit,10,5.8,31,6.2,27,5.4
-Hernan Krezzpo,Hernan_Krezzpo,Coach,Espanyol,Eder Sarabia,7,0,670000,0.0,Fit,3,2.3,1,1.0,6,3.0
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,De La Fuente,72,0,4030000,-40000.0,One yellow card away from suspension,12,6.0,41,6.8,31,5.2
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Espanyol,Cabrera,60,0,4750000,40000.0,Fit,11,5.5,23,4.6,37,6.2
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Villarreal,Veiga,60,0,3260000,-120000.0,Doubtful. Hyperextension of his right knee.,13,4.6,31,6.2,29,3.6
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Celta,Caceres,21,0,540000,-10000.0,Fit,6,3.5,22,4.4,-1,-1.0
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Barcelona,Pedri,104,0,16600000,90000.0,Fit,14,7.4,52,7.4,52,7.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Betis,Isco,77,0,12970000,100000.0,Fit,13,5.9,46,7.7,31,4.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Sevilla,Agoume,72,0,3910000,10000.0,One yellow card away from suspension,14,5.1,34,4.9,38,5.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Deportivo,Amatucci,53,0,3000000,-40000.0,One yellow card away from suspension,12,4.4,27,5.4,26,3.7
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Forward,Osasuna,Moncayola,42,0,1330000,-10000.0,One yellow card away from suspension,14,3.0,25,3.6,17,2.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Getafe,Francho,29,0,500000,-10000.0,Fit,12,2.4,16,2.7,13,2.2
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Forward,Osasuna,Barja,29,0,450000,-10000.0,One yellow card away from suspension,10,2.9,15,2.5,14,3.5
+Hernan Krezzpo,Hernan_Krezzpo,Forward,Rayo Vallecano,Camello,98,0,8500000,-190000.0,Suspended. Accumulation of yellow cards.,13,7.5,46,7.7,52,7.4
+Hernan Krezzpo,Hernan_Krezzpo,Forward,Deportivo,Aubameyang,93,0,11990000,160000.0,Fit,11,8.5,48,8.0,45,9.0
+Hernan Krezzpo,Hernan_Krezzpo,Forward/Midfielder,Sevilla,Felix Correia,58,0,4720000,60000.0,Fit,10,5.8,31,6.2,27,5.4
+Hernan Krezzpo,Hernan_Krezzpo,Coach,Espanyol,Eder Sarabia,8,0,670000,0.0,Fit,4,2.0,2,1.0,6,3.0

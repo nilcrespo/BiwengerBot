@@ -48,3 +48,6 @@ Written automatically after every finished round by review.py. Newest at the bot
 
 ## Round 13: 53 pts, 7º of 10 (best RaiFC 76, average 58.4)
 - Nothing stood out.
+
+## Round 14: 68 pts, 4º of 10 (best Manchester Tity 83, average 64)
+- Captain Félix Correia (10) instead of De la Fuente (3) would have added 7 pts.

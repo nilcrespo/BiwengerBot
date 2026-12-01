@@ -4748,7 +4748,7 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4912,Round 14,active,50842,finished,25403,Gonzalo Villar,Elche,3,,,,3.0,1
 4912,Round 14,active,50842,finished,38355,Neto,Elche,3,,,,9.0,1
 4912,Round 14,active,50842,finished,20969,Germán Valera,Elche,3,The_National,The National,starter,6.0,1
-4912,Round 14,active,50842,finished,21132,Fer Niño,Elche,4,,,,2.0,1
+4912,Round 14,active,50842,finished,21132,Fer Niño,Elche,4,Freejulian,FreeJulian,discarded,2.0,1
 4912,Round 14,active,50842,finished,39874,Cepeda,Elche,4,Manchester_Tity,Manchester Tity,discarded,3.0,1
 4912,Round 14,active,50842,finished,41388,Anselmi,Elche,5,,,,0.0,1
 4912,Round 14,active,50842,finished,37526,Iturbe,Elche,1,Cd_Numancia,CD Numancia,discarded,,0
@@ -4777,7 +4777,7 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4912,Round 14,active,50846,finished,41086,Bernardo Silva,Real Madrid,3,Raifc,RaiFC,starter,5.0,1
 4912,Round 14,active,50846,finished,16738,Courtois,Real Madrid,1,Raifc,RaiFC,starter,1.0,1
 4912,Round 14,active,50846,finished,15410,Cucurella,Real Madrid,2,The_National,The National,starter,6.0,1
-4912,Round 14,active,50846,finished,41087,Konaté,Real Madrid,2,,,,2.0,1
+4912,Round 14,active,50846,finished,41087,Konaté,Real Madrid,2,General_Hansi_Topete,"General ""Hansi” Topete",discarded,2.0,1
 4912,Round 14,active,50846,finished,37495,Huijsen,Real Madrid,2,Locombia_Fc,Locombia FC,starter,3.0,1
 4912,Round 14,active,50846,finished,9402,Valverde,Real Madrid,3,Cd_Numancia,CD Numancia,starter,6.0,1
 4912,Round 14,active,50846,finished,26048,Tchouameni,Real Madrid,3,Freejulian,FreeJulian,starter,3.0,1
@@ -4880,6 +4880,7 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4912,Round 14,active,50841,finished,19244,Hansi Flick,Barcelona,5,General_Hansi_Topete,"General ""Hansi” Topete",coach,3.0,1
 4912,Round 14,active,50841,finished,37817,Bisiwu,Barcelona,4,Manchester_Tity,Manchester Tity,discarded,,0
 4912,Round 14,active,50841,finished,42747,Abdelkarim,Barcelona,4,Manchester_Tity,Manchester Tity,discarded,,0
+4912,Round 14,active,50841,finished,40075,Espart,Barcelona,2,General_Hansi_Topete,"General ""Hansi” Topete",discarded,,0
 4912,Round 14,active,50841,finished,31243,Fermín,Barcelona,3,Minabo_De_Kiev,Minabo de Kiev,discarded,,0
 4912,Round 14,active,50841,finished,34077,Marc Bernal,Barcelona,3,Minabo_De_Kiev,Minabo de Kiev,discarded,,0
 4912,Round 14,active,50840,finished,1523,Iago Aspas,Celta,4,,,,2.0,1
@@ -4896,7 +4897,7 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4912,Round 14,active,50840,finished,21084,Ilaix Moriba,Celta,3,,,,6.0,1
 4912,Round 14,active,50840,finished,24197,Antañón,Celta,3,,,,3.0,1
 4912,Round 14,active,50840,finished,26879,Swedberg,Celta,3,,,,5.0,1
-4912,Round 14,active,50840,finished,3159,Jutglà,Celta,4,,,,9.0,1
+4912,Round 14,active,50840,finished,3159,Jutglà,Celta,4,General_Hansi_Topete,"General ""Hansi” Topete",discarded,9.0,1
 4912,Round 14,active,50840,finished,32135,Hugo Álvarez,Celta,3,,,,5.0,1
 4912,Round 14,active,50840,finished,14615,Claudio Giráldez,Celta,5,,,,0.0,1
 4912,Round 14,active,50840,finished,3259,Miguel Román,Celta,3,Cd_Numancia,CD Numancia,discarded,,0
@@ -4956,32 +4957,38 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4912,Round 14,active,50847,finished,43264,Stassin,Sevilla,4,,,,1.0,1
 4912,Round 14,active,50847,finished,21854,Luis García,Sevilla,5,,,,3.0,1
 4912,Round 14,active,50847,finished,23842,Alfon González,Sevilla,4,Cd_Numancia,CD Numancia,starter,,0
-4912,Round 14,active,50843,preview,35678,Roberto Fernández,Espanyol,4,Cd_Numancia,CD Numancia,starter,,0
-4912,Round 14,active,50843,preview,9047,Pere Milla,Espanyol,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4912,Round 14,active,50843,preview,19862,Expósito,Espanyol,3,Patsi_FC,Patsi F.C,starter,,0
-4912,Round 14,active,50843,preview,17148,Pol Lozano,Espanyol,3,Manchester_Tity,Manchester Tity,starter,,0
-4912,Round 14,active,50843,preview,10997,Bauzà,Espanyol,3,,,,,0
-4912,Round 14,active,50843,preview,43458,Alejandro Santiago,Espanyol,4,Cd_Numancia,CD Numancia,starter,,0
-4912,Round 14,active,50843,preview,42390,Hartman,Espanyol,2,The_National,The National,starter,,0
-4912,Round 14,active,50843,preview,11800,Cabrera,Espanyol,2,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4912,Round 14,active,50843,preview,28103,El Hilali,Espanyol,2,General_Hansi_Topete,"General ""Hansi” Topete",discarded,,0
-4912,Round 14,active,50843,preview,38308,Dolan,Espanyol,4,Manchester_Tity,Manchester Tity,starter,,0
-4912,Round 14,active,50843,preview,30334,Fortuño,Espanyol,1,Manchester_Tity,Manchester Tity,starter,,0
-4912,Round 14,active,50843,preview,38517,Riedel,Espanyol,2,Locombia_Fc,Locombia FC,starter,,0
-4912,Round 14,active,50843,preview,25392,Jofre Carreras,Espanyol,4,Freejulian,FreeJulian,discarded,,0
-4912,Round 14,active,50843,preview,38236,Eder Sarabia,Espanyol,5,Hernan_Krezzpo,Hernan Krezzpo,discarded,,0
-4912,Round 14,active,50843,preview,16317,Puado,Espanyol,4,Patsi_FC,Patsi F.C,reserve,,0
-4912,Round 14,active,50843,preview,39792,Satriano,Getafe,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4912,Round 14,active,50843,preview,9045,Enes Ünal,Getafe,4,The_National,The National,starter,,0
-4912,Round 14,active,50843,preview,26092,Terrats,Getafe,3,Patsi_FC,Patsi F.C,discarded,,0
-4912,Round 14,active,50843,preview,41606,Mangala,Getafe,3,,,,,0
-4912,Round 14,active,50843,preview,18916,Gudelj,Getafe,3,,,,,0
-4912,Round 14,active,50843,preview,26131,Andrés García,Getafe,2,Freejulian,FreeJulian,starter,,0
-4912,Round 14,active,50843,preview,10245,Mojica,Getafe,2,,,,,0
-4912,Round 14,active,50843,preview,39804,Zaid Romero,Getafe,2,,,,,0
-4912,Round 14,active,50843,preview,42394,Valou,Getafe,2,,,,,0
-4912,Round 14,active,50843,preview,856,Kiko Femenía,Getafe,2,,,,,0
-4912,Round 14,active,50843,preview,11,David Soria,Getafe,1,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4912,Round 14,active,50843,preview,91,Mayoral,Getafe,4,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
-4912,Round 14,active,50843,preview,42726,Francho,Getafe,3,Hernan_Krezzpo,Hernan Krezzpo,discarded,,0
-4912,Round 14,active,50843,preview,832,Juanmi,Getafe,4,Patsi_FC,Patsi F.C,discarded,,0
+4912,Round 14,active,50843,finished,19862,Expósito,Espanyol,3,Patsi_FC,Patsi F.C,discarded,4.0,1
+4912,Round 14,active,50843,finished,25322,Javi Hernández,Espanyol,3,,,,2.0,1
+4912,Round 14,active,50843,finished,25392,Jofre Carreras,Espanyol,4,Freejulian,FreeJulian,discarded,2.0,1
+4912,Round 14,active,50843,finished,37644,Marcos Fernández,Espanyol,4,,,,3.0,1
+4912,Round 14,active,50843,finished,38308,Dolan,Espanyol,4,Manchester_Tity,Manchester Tity,starter,5.0,1
+4912,Round 14,active,50843,finished,30334,Fortuño,Espanyol,1,Manchester_Tity,Manchester Tity,starter,10.0,1
+4912,Round 14,active,50843,finished,14466,Hinojo,Espanyol,2,,,,4.0,1
+4912,Round 14,active,50843,finished,42390,Hartman,Espanyol,2,The_National,The National,starter,5.0,1
+4912,Round 14,active,50843,finished,11800,Cabrera,Espanyol,2,Hernan_Krezzpo,Hernan Krezzpo,starter,7.0,1
+4912,Round 14,active,50843,finished,28103,El Hilali,Espanyol,2,General_Hansi_Topete,"General ""Hansi” Topete",discarded,6.0,1
+4912,Round 14,active,50843,finished,43458,Alejandro Santiago,Espanyol,4,Cd_Numancia,CD Numancia,starter,3.0,1
+4912,Round 14,active,50843,finished,10997,Bauzà,Espanyol,3,,,,3.0,1
+4912,Round 14,active,50843,finished,17148,Pol Lozano,Espanyol,3,Manchester_Tity,Manchester Tity,starter,4.0,1
+4912,Round 14,active,50843,finished,30502,Bryan Zaragoza,Espanyol,4,,,,4.0,1
+4912,Round 14,active,50843,finished,16317,Puado,Espanyol,4,Patsi_FC,Patsi F.C,starter,2.0,1
+4912,Round 14,active,50843,finished,35678,Roberto Fernández,Espanyol,4,Cd_Numancia,CD Numancia,starter,3.0,1
+4912,Round 14,active,50843,finished,38236,Eder Sarabia,Espanyol,5,Hernan_Krezzpo,Hernan Krezzpo,discarded,1.0,1
+4912,Round 14,active,50843,finished,38517,Riedel,Espanyol,2,Locombia_Fc,Locombia FC,starter,,0
+4912,Round 14,active,50843,finished,9047,Pere Milla,Espanyol,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
+4912,Round 14,active,50843,finished,42726,Francho,Getafe,3,Hernan_Krezzpo,Hernan Krezzpo,discarded,2.0,1
+4912,Round 14,active,50843,finished,43261,Azón,Getafe,4,,,,3.0,1
+4912,Round 14,active,50843,finished,11,David Soria,Getafe,1,Minabo_De_Kiev,Minabo de Kiev,starter,10.0,1
+4912,Round 14,active,50843,finished,10245,Mojica,Getafe,2,,,,3.0,1
+4912,Round 14,active,50843,finished,39804,Zaid Romero,Getafe,2,,,,7.0,1
+4912,Round 14,active,50843,finished,18916,Gudelj,Getafe,3,,,,6.0,1
+4912,Round 14,active,50843,finished,39801,Boselli,Getafe,2,,,,5.0,1
+4912,Round 14,active,50843,finished,26131,Andrés García,Getafe,2,Freejulian,FreeJulian,starter,6.0,1
+4912,Round 14,active,50843,finished,26092,Terrats,Getafe,3,Patsi_FC,Patsi F.C,discarded,5.0,1
+4912,Round 14,active,50843,finished,41606,Mangala,Getafe,3,,,,4.0,1
+4912,Round 14,active,50843,finished,2368,Mario Martín,Getafe,3,,,,5.0,1
+4912,Round 14,active,50843,finished,39792,Satriano,Getafe,4,Minabo_De_Kiev,Minabo de Kiev,starter,1.0,1
+4912,Round 14,active,50843,finished,9045,Enes Ünal,Getafe,4,The_National,The National,starter,4.0,1
+4912,Round 14,active,50843,finished,19506,Bordalás,Getafe,5,,,,1.0,1
+4912,Round 14,active,50843,finished,91,Mayoral,Getafe,4,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
+4912,Round 14,active,50843,finished,832,Juanmi,Getafe,4,Patsi_FC,Patsi F.C,discarded,,0

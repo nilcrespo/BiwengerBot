@@ -1,20 +1,20 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Minabo de Kiev,Minabo_De_Kiev,Goalkeeper,Getafe,David Soria,72,0,4080000,10000.0,Fit,13,5.5,43,6.1,29,4.8
+Minabo de Kiev,Minabo_De_Kiev,Goalkeeper,Getafe,David Soria,82,0,4100000,20000.0,Fit,14,5.9,43,6.1,39,5.6
 Minabo de Kiev,Minabo_De_Kiev,Goalkeeper,Celta,Ivan Villar,0,0,150000,0.0,Fit,0,0.0,0,0.0,0,0.0
-Minabo de Kiev,Minabo_De_Kiev,Defender/Midfielder,Alaves,Tenaglia,66,0,3550000,10000.0,Fit,14,4.7,44,6.3,22,3.1
-Minabo de Kiev,Minabo_De_Kiev,Defender,Villarreal,Freeman,56,0,3130000,-30000.0,Fit,13,4.3,20,3.3,36,5.1
-Minabo de Kiev,Minabo_De_Kiev,Defender,Atletico,Pubill,52,0,4450000,-60000.0,Suspended. Accumulation of yellow cards.,11,4.7,28,5.6,24,4.0
-Minabo de Kiev,Minabo_De_Kiev,Defender,Alaves,Valentini,35,0,580000,-10000.0,Fit,9,3.9,9,3.0,26,4.3
+Minabo de Kiev,Minabo_De_Kiev,Defender/Midfielder,Alaves,Tenaglia,66,0,3570000,20000.0,Fit,14,4.7,44,6.3,22,3.1
+Minabo de Kiev,Minabo_De_Kiev,Defender,Villarreal,Freeman,56,0,3090000,-40000.0,Fit,13,4.3,20,3.3,36,5.1
+Minabo de Kiev,Minabo_De_Kiev,Defender,Atletico,Pubill,52,0,4350000,-100000.0,Suspended. Accumulation of yellow cards.,11,4.7,28,5.6,24,4.0
+Minabo de Kiev,Minabo_De_Kiev,Defender,Alaves,Valentini,35,0,580000,0.0,Fit,9,3.9,9,3.0,26,4.3
 Minabo de Kiev,Minabo_De_Kiev,Defender,Racing,Mantilla,18,0,440000,0.0,Injured. Torn anterior cruciate ligament in the right knee. Estimated return: Early July.,10,1.8,14,2.3,4,1.0
-Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Barcelona,Fermin,114,0,15620000,10000.0,Suspended. Straight red card.,12,9.5,46,7.7,68,11.3
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Atletico,Barrios,60,0,8550000,40000.0,Fit,11,5.5,20,5.0,40,5.7
-Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Osasuna,Moi Gomez,55,0,3220000,50000.0,Fit,11,5.0,26,5.2,29,4.8
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Barcelona,Marc Bernal,45,0,2540000,-130000.0,Doubtful. Undetermined discomfort.,11,4.1,28,4.7,17,3.4
-Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Real Sociedad,Kubo,41,0,2800000,0.0,Fit,10,4.1,15,3.0,26,5.2
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Levante,Bardeli,31,0,800000,-10000.0,Fit,8,3.9,17,5.7,14,2.8
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Betis,Lo Celso,10,0,1460000,-20000.0,Doubtful. Knee pain.,3,3.3,5,5.0,5,2.5
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Deportivo,Yeremay,61,0,6730000,-90000.0,Fit,13,4.7,26,4.3,35,5.0
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Getafe,Satriano,57,0,3220000,-30000.0,Fit,13,4.4,48,6.9,9,1.5
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Rayo Vallecano,De Frutos,56,0,4420000,60000.0,Fit,11,5.1,25,5.0,31,5.2
-Minabo de Kiev,Minabo_De_Kiev,Forward,Valencia,Hugo Duro,31,0,790000,20000.0,Fit,12,2.6,21,3.0,10,2.0
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Espanyol,Pere Milla,22,0,930000,10000.0,Fit,8,2.8,11,2.8,11,2.8
+Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Barcelona,Fermin,114,0,15630000,10000.0,Suspended. Straight red card.,12,9.5,46,7.7,68,11.3
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Atletico,Barrios,60,0,8570000,20000.0,Fit,11,5.5,20,5.0,40,5.7
+Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Osasuna,Moi Gomez,55,0,3270000,50000.0,Fit,11,5.0,26,5.2,29,4.8
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Barcelona,Marc Bernal,45,0,2440000,-100000.0,Doubtful. Undetermined discomfort.,11,4.1,28,4.7,17,3.4
+Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Real Sociedad,Kubo,41,0,2790000,-10000.0,Fit,10,4.1,15,3.0,26,5.2
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Levante,Bardeli,31,0,790000,-10000.0,Fit,8,3.9,17,5.7,14,2.8
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Betis,Lo Celso,10,0,1440000,-20000.0,Doubtful. Knee pain.,3,3.3,5,5.0,5,2.5
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Deportivo,Yeremay,61,0,6570000,-160000.0,Fit,13,4.7,26,4.3,35,5.0
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Getafe,Satriano,58,0,3190000,-30000.0,Fit,14,4.1,48,6.9,10,1.4
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Rayo Vallecano,De Frutos,56,0,4500000,80000.0,Fit,11,5.1,25,5.0,31,5.2
+Minabo de Kiev,Minabo_De_Kiev,Forward,Valencia,Hugo Duro,31,0,830000,40000.0,Fit,12,2.6,21,3.0,10,2.0
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Espanyol,Pere Milla,22,0,920000,-10000.0,Fit,8,2.8,11,2.8,11,2.8

@@ -3,6 +3,11 @@ name: Daily scrape & migrate
 on:
   schedule:
     - cron: "15 6 * * *"   # 06:15 UTC daily
+    # Backups: GitHub sometimes never starts a scheduled run (it skipped
+    # 2026-12-02 entirely, on a matchweek day). These retry later; the
+    # check job below makes them no-ops when today's data is already in.
+    - cron: "45 8 * * *"   # 08:45 UTC
+    - cron: "15 13 * * *"  # 13:15 UTC
   workflow_dispatch: {}
 
 permissions:
@@ -12,7 +17,39 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Skip a scheduled run when today's scrape is already committed, so the
+  # backup crons never produce a second same-day scrape. The workflow-level
+  # concurrency group means a backup that fires while an earlier run is
+  # still going waits for it, then sees its commit here. A manual
+  # workflow_dispatch always runs.
+  check:
+    runs-on: ubuntu-22.04
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 30
+      - name: Already scraped today?
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          today=$(date -u +%Y-%m-%d)
+          done=$(git log origin/main --since="${today}T00:00:00Z" --author="github-actions" \
+                 --grep="^data: update CSV/DB from run" --format=%h | head -1)
+          if [ -n "$done" ]; then
+            echo "Today's scrape is already in ($done), skipping"
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   run:
+    needs: check
+    if: needs.check.outputs.should_run == 'true'
     runs-on: ubuntu-22.04
     env:
       BIWENGER_EMAIL: ${{ secrets.BIWENGER_EMAIL }}

@@ -1,22 +1,22 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Manchester Tity,Manchester_Tity,Goalkeeper,Espanyol,Fortuno,64,0,5010000,100000.0,Fit,7,9.1,25,8.3,39,9.8
-Manchester Tity,Manchester_Tity,Defender,Atletico,Grimaldo,92,0,11700000,130000.0,Fit,13,7.1,31,6.2,61,7.6
-Manchester Tity,Manchester_Tity,Defender,Real Sociedad,Mamadou Sarr,40,0,2650000,50000.0,Fit,8,5.0,18,4.5,22,5.5
+Manchester Tity,Manchester_Tity,Goalkeeper,Espanyol,Fortuno,64,0,5110000,100000.0,Fit,7,9.1,25,8.3,39,9.8
+Manchester Tity,Manchester_Tity,Defender,Atletico,Grimaldo,92,0,11780000,80000.0,Fit,13,7.1,31,6.2,61,7.6
+Manchester Tity,Manchester_Tity,Defender,Real Sociedad,Mamadou Sarr,40,0,2690000,40000.0,Fit,8,5.0,18,4.5,22,5.5
 Manchester Tity,Manchester_Tity,Defender,Betis,Angel Ortiz,17,0,190000,0.0,Fit,5,3.4,8,2.7,9,4.5
 Manchester Tity,Manchester_Tity,Defender,Malaga,Moussa Diarra,0,0,150000,0.0,Fit,0,0.0,0,0.0,0,0.0
-Manchester Tity,Manchester_Tity,Midfielder/Forward,Atletico,Baena,112,0,13880000,80000.0,One yellow card away from suspension,14,8.0,35,5.8,77,9.6
-Manchester Tity,Manchester_Tity,Midfielder/Forward,Deportivo,Mario Soriano,79,0,6430000,0.0,Fit,14,5.6,42,6.0,37,5.3
-Manchester Tity,Manchester_Tity,Midfielder,Levante,Requena,58,0,3350000,-20000.0,One yellow card away from suspension,11,5.3,36,6.0,22,4.4
-Manchester Tity,Manchester_Tity,Midfielder/Defender,Valencia,Pepelu,56,0,3850000,10000.0,Fit,14,4.0,31,3.9,25,4.2
-Manchester Tity,Manchester_Tity,Midfielder/Defender,Elche,Javi Morcillo,49,0,1680000,50000.0,Fit,12,4.1,19,3.8,30,4.3
-Manchester Tity,Manchester_Tity,Midfielder,Espanyol,Pol Lozano,30,0,660000,10000.0,Fit,10,3.0,15,3.0,15,3.0
+Manchester Tity,Manchester_Tity,Midfielder/Forward,Atletico,Baena,112,0,13920000,40000.0,One yellow card away from suspension,14,8.0,35,5.8,77,9.6
+Manchester Tity,Manchester_Tity,Midfielder/Forward,Deportivo,Mario Soriano,79,0,6370000,-60000.0,Fit,14,5.6,42,6.0,37,5.3
+Manchester Tity,Manchester_Tity,Midfielder,Levante,Requena,58,0,3310000,-40000.0,One yellow card away from suspension,11,5.3,36,6.0,22,4.4
+Manchester Tity,Manchester_Tity,Midfielder/Defender,Valencia,Pepelu,56,0,3870000,20000.0,Fit,14,4.0,31,3.9,25,4.2
+Manchester Tity,Manchester_Tity,Midfielder/Defender,Elche,Javi Morcillo,49,0,1740000,60000.0,Fit,12,4.1,19,3.8,30,4.3
+Manchester Tity,Manchester_Tity,Midfielder,Espanyol,Pol Lozano,30,0,670000,10000.0,Fit,10,3.0,15,3.0,15,3.0
 Manchester Tity,Manchester_Tity,Midfielder/Forward,Real Sociedad,Zakharyan,22,0,310000,0.0,Fit,7,3.1,16,4.0,6,2.0
-Manchester Tity,Manchester_Tity,Midfielder/Defender/Forward,Betis,Ruibal,15,0,1580000,-20000.0,Fit,4,3.8,7,3.5,8,4.0
+Manchester Tity,Manchester_Tity,Midfielder/Defender/Forward,Betis,Ruibal,15,0,1560000,-20000.0,Fit,4,3.8,7,3.5,8,4.0
 Manchester Tity,Manchester_Tity,Midfielder,Villarreal,Diatta,0,4,180000,0.0,Injured. Injury to the left hamstring. Estimated return: Early April.,0,0.0,0,0.0,0,0.0
-Manchester Tity,Manchester_Tity,Forward,Barcelona,Yamal,163,0,26760000,20000.0,Fit,14,11.6,75,10.7,88,12.6
-Manchester Tity,Manchester_Tity,Forward,Barcelona,Adeyemi,74,0,6300000,-100000.0,Fit,14,5.3,33,4.7,41,5.9
-Manchester Tity,Manchester_Tity,Forward/Midfielder,Elche,Cepeda,55,0,1600000,-10000.0,Fit,14,3.9,35,5.0,20,2.9
-Manchester Tity,Manchester_Tity,Forward/Defender/Midfielder,Espanyol,Dolan,41,0,1290000,10000.0,Fit,11,3.7,25,4.2,16,3.2
+Manchester Tity,Manchester_Tity,Forward,Barcelona,Yamal,163,0,26740000,-20000.0,Fit,14,11.6,75,10.7,88,12.6
+Manchester Tity,Manchester_Tity,Forward,Barcelona,Adeyemi,74,0,6220000,-80000.0,Fit,14,5.3,33,4.7,41,5.9
+Manchester Tity,Manchester_Tity,Forward/Midfielder,Elche,Cepeda,55,0,1590000,-10000.0,Fit,14,3.9,35,5.0,20,2.9
+Manchester Tity,Manchester_Tity,Forward/Defender/Midfielder,Espanyol,Dolan,41,0,1300000,10000.0,Fit,11,3.7,25,4.2,16,3.2
 Manchester Tity,Manchester_Tity,Forward,Barcelona,Abdelkarim,5,0,300000,0.0,Fit,2,2.5,5,2.5,0,0.0
 Manchester Tity,Manchester_Tity,Forward,Barcelona,Bisiwu,0,0,240000,0.0,Fit,0,0.0,0,0.0,0,0.0
 Manchester Tity,Manchester_Tity,Forward/Midfielder,Valencia,Diego Lopez,0,121,170000,0.0,Injured. Torn anterior cruciate ligament in the right knee. Estimated return: Mid-December.,0,0.0,0,0.0,0,0.0

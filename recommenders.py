@@ -1939,7 +1939,8 @@ def owned_flips(conn, date, days=FLIP_OWNED_DAYS):
 # alongside the fixed 1 GK. The first five were the only ones seen in
 # early rival_lineups data; 5-3-2 and 5-4-1 were added on 2026-11-26
 # after 5-3-2 turned up in rivals' lineups too.
-BEST_XI_FORMATIONS = [(4, 4, 2), (4, 3, 3), (3, 5, 2), (3, 4, 3), (4, 5, 1), (5, 3, 2), (5, 4, 1)]
+# 3-6-1 added 2026-12-03: Nil and rivals have lined up in it.
+BEST_XI_FORMATIONS = [(4, 4, 2), (4, 3, 3), (3, 5, 2), (3, 4, 3), (4, 5, 1), (5, 3, 2), (5, 4, 1), (3, 6, 1)]
 # Hard price ceiling on the captain and the starting forward (the
 # "ariete") — a standing user requirement independent of who'd otherwise
 # score highest (see feedback_starting_xi_constraints in project memory).
@@ -1949,6 +1950,10 @@ BEST_XI_FORMATIONS = [(4, 4, 2), (4, 3, 3), (3, 5, 2), (3, 4, 3), (4, 5, 1), (5,
 # best-points pick. Reused as-is for both the captain and the ariete since
 # the user gave the same €5M figure for both.
 STARTING_XI_PRICE_CAP = 5_000_000
+# Bonus on a dual player's value when he lines up in his deeper role
+# (a MID goal is worth 4 vs 3 as a FWD; DEF/MID works the same way).
+DEEPER_SLOT_BONUS = 0.10
+SLOT_DEPTH = {'GK': 0, 'DEF': 1, 'MID': 2, 'FWD': 3}
 
 
 def _position_labels(position_str):
@@ -2083,84 +2088,73 @@ def _solve_best_eleven(roster, rounds_played):
     roster.loc[:, 'labels'] = roster['position'].apply(_position_labels)
     roster.loc[:, 'primary'] = roster['labels'].apply(lambda ls: ls[0] if ls else None)
 
-    # The ariete: best FWD-eligible player under STARTING_XI_PRICE_CAP,
-    # chosen ONCE globally (same reasoning as the captain below — it
-    # shouldn't flip depending on which formation wins) and reserved for
-    # a FWD slot before the per-formation fill loop can claim him for
-    # something else. That reservation has to happen before MID is
-    # filled, not just before FWD: a dual Forward/Midfielder under the
-    # cap would otherwise be free to get swept into a MID slot first
-    # (MID is filled before FWD below), leaving no cheap forward at all
-    # by the time the FWD pass runs. None only when literally no
-    # FWD-eligible player in the whole roster is under the cap.
-    fwd_eligible = roster[roster['labels'].apply(lambda ls: 'FWD' in ls)]
-    affordable_fwd = fwd_eligible[fwd_eligible['price'] < STARTING_XI_PRICE_CAP]
-    ariete_idx = (
-        affordable_fwd.sort_values('selection_value', ascending=False).index[0]
-        if len(affordable_fwd) else None
-    )
-
-    # Dual-position players (e.g. "Forward/Midfielder") get every role
-    # combination tried, rather than a greedy primary-first fill. Greedy
-    # broke for real on a thin 12-man squad: a FWD/MID outscored a pure
-    # forward for a FWD slot, the pure forward then couldn't patch the
-    # MID gap left behind, and the only fillable formation (3-4-3) was
-    # skipped — leaving NO valid XI at all on the dashboard. Once every
-    # player has exactly one role, taking the top-n per row is optimal,
-    # so this is exact. A squad has a handful of dual players at most
-    # (2^k combos, each a cheap pure-Python pass), so brute force is fine.
+    # Dual-position players get every role combination tried, rather
+    # than a greedy primary-first fill (greedy once left a thin squad
+    # with no valid XI at all). Once every player has one role, taking
+    # the top-n per row is optimal, so this is exact; 2^k combos for a
+    # handful of dual players is cheap.
+    #
+    # A dual player scores more in his deeper role (Nil, 2026-12-02: a
+    # goal is worth 4 as a MID but 3 as a FWD), so lining him up deeper
+    # than his most attacking label earns DEEPER_SLOT_BONUS on top.
     values = roster['selection_value'].fillna(0).to_dict()
-    label_options = {
-        i: ls for i, ls in roster['labels'].items()
-        if ls and i != ariete_idx
-    }
+    label_options = {i: ls for i, ls in roster['labels'].items() if ls}
+
+    def _slot_value(i, label):
+        v = values[i]
+        ls = label_options[i]
+        if len(ls) > 1 and SLOT_DEPTH[label] < max(SLOT_DEPTH[l] for l in ls):
+            v *= 1 + DEEPER_SLOT_BONUS
+        return v
+
     player_ids = list(label_options)
     combos = list(itertools.product(*(label_options[i] for i in player_ids)))
 
     best = None
     for def_n, mid_n, fwd_n in BEST_XI_FORMATIONS:
-        reserve_ariete = ariete_idx is not None and fwd_n > 0
-        needed = {'GK': 1, 'DEF': def_n, 'MID': mid_n, 'FWD': fwd_n - (1 if reserve_ariete else 0)}
+        needed = {'GK': 1, 'DEF': def_n, 'MID': mid_n, 'FWD': fwd_n}
         for combo in combos:
             pools = {label: [] for label in needed}
             for i, label in zip(player_ids, combo):
                 pools[label].append(i)
-            # The ariete only reserves a slot when the formation actually
-            # has a FWD row; otherwise he competes like everyone else.
-            if ariete_idx is not None and not reserve_ariete:
-                pools[roster.at[ariete_idx, 'primary']].append(ariete_idx)
-            assigned = [ariete_idx] if reserve_ariete else []
-            slot_of = {ariete_idx: 'FWD'} if reserve_ariete else {}
-            ok = True
+            assigned, slot_of, total, ok = [], {}, 0.0, True
             for label, count in needed.items():
-                picked = sorted(pools[label], key=lambda i: values[i], reverse=True)[:count]
+                picked = sorted(pools[label], key=lambda i: _slot_value(i, label), reverse=True)[:count]
                 if len(picked) < count:
                     ok = False
                     break
                 assigned.extend(picked)
                 slot_of.update({i: label for i in picked})
+                total += sum(_slot_value(i, label) for i in picked)
             if not ok:
-                continue  # this role assignment can't fill the formation
-            # The formation itself is still picked on selection_value
-            # (start risk has to matter when comparing formations — an 11
-            # built around iffy starters shouldn't win just because their
-            # ceiling is high), even though projected_points is shown.
-            total = sum(values[i] for i in assigned)
-            if best is None or total > best['total']:
+                continue
+            # Formations are compared on selection_value (start risk
+            # matters), even though projected_points is what's shown.
+            if best is None or total > best['total'] + 1e-9:
                 best = {'formation': f"{def_n}-{mid_n}-{fwd_n}", 'assigned': assigned, 'slot_of': slot_of, 'total': total}
 
     if best is None:
         return {'formation': None, 'starters': [], 'bench': [], 'total_projected_points': 0}
 
-    # Captain is whoever's projected to outscore everyone else GIVEN he
-    # plays — not discounted by his own start risk a second time, same
-    # reasoning as projected_points itself — but restricted to starters
-    # under STARTING_XI_PRICE_CAP first. The ariete reservation above
-    # guarantees at least one starter qualifies, so the unrestricted
-    # fallback below only matters if that ever changes.
+    # Captain (double points) and ariete (+3 if he scores) are both picked
+    # from the chosen XI, both under STARTING_XI_PRICE_CAP, and must be
+    # different players. Biwenger's ariete is not a position: any starter
+    # can be it, so it no longer reserves a forward slot (that forced a
+    # dual FWD/MID into the attack and gave 4-4-2 over 4-5-1). The captain
+    # is the cheap starter projected highest; the ariete is the cheap
+    # attacker (FWD, then MID) most likely to score, using projected
+    # points as the proxy since goals aren't tracked.
     starters = roster.loc[best['assigned']].sort_values('projected_points', ascending=False)
-    captain_pool = starters[starters['price'] < STARTING_XI_PRICE_CAP]
-    captain_idx = (captain_pool.index[0] if len(captain_pool) else starters.index[0])
+    cheap = starters[starters['price'] < STARTING_XI_PRICE_CAP]
+    captain_idx = cheap.index[0] if len(cheap) else starters.index[0]
+    ariete_pool = cheap.drop(index=captain_idx, errors='ignore')
+    attack_rank = {'FWD': 0, 'MID': 1, 'DEF': 2, 'GK': 3}
+    ariete_idx = None
+    if len(ariete_pool):
+        ariete_idx = min(
+            ariete_pool.index,
+            key=lambda i: (min(attack_rank[l] for l in label_options[i]), -ariete_pool.at[i, 'projected_points']),
+        )
     starters = starters.assign(
         is_captain=starters.index == captain_idx,
         is_ariete=starters.index == ariete_idx,

@@ -336,9 +336,11 @@ function renderRoundScores(data) {
 function playerChipHtml(p) {
   const captain = p.is_captain
     ? '<span class="chip-captain" title="Captain — scores double">C</span>' : '';
+  const ariete = p.is_ariete
+    ? '<span class="chip-captain" title="Ariete — +3 if he scores">A</span>' : '';
   return `
     <div class="player-chip" title="${escapeHtml(p.player)} (${escapeHtml(p.club)}) — ${escapeHtml(p.start_pct)}% start chance">
-      <span class="chip-name">${escapeHtml(p.player)}${captain}</span>
+      <span class="chip-name">${escapeHtml(p.player)}${captain}${ariete}</span>
       <span class="chip-club">${escapeHtml(p.club)}</span>
       <span class="chip-pts">${formatNumber(p.projected_points)} pts</span>
     </div>

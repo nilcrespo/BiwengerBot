@@ -1,21 +1,21 @@
 position,club,name,price,change,status,owner,last_sale,recent_pts,this_season_pts,last_season_pts,scraped_at
-Defender,Athletic,Yuri,2680000,-40000.0,,Free Agent,"2,680,000",30,49,0,2026-12-02
-Defender,Valencia,Foulquier,150000,0.0,,Free Agent,"150,000",0,0,26,2026-12-02
-Defender,Athletic,Areso,910000,-10000.0,,Free Agent,"910,000",0,19,0,2026-12-02
-Defender/Midfielder,Osasuna,Arguibide,770000,-20000.0,,Free Agent,"770,000",4,31,0,2026-12-02
-Midfielder/Defender,Rayo Vallecano,Pathe Ciss,2280000,60000.0,,Free Agent,"2,280,000",14,45,0,2026-12-02
-Defender/Midfielder,Valencia,Jesus Vazquez,340000,0.0,,Free Agent,"340,000",2,17,0,2026-12-02
-Midfielder/Forward,Celta,Swedberg,1130000,20000.0,,Free Agent,"1,130,000",19,38,0,2026-12-02
-Midfielder,Real Madrid,Pitarch,340000,0.0,,Free Agent,"340,000",0,0,33,2026-12-02
-Forward/Midfielder,Osasuna,Raul Moro,780000,10000.0,,Free Agent,"780,000",15,32,0,2026-12-02
-Forward,Real Madrid,Endrick,910000,-10000.0,,Free Agent,"910,000",9,12,0,2026-12-02
-Defender,Villarreal,Pau Navarro,680000,0.0,,Free Agent,"680,000",2,20,0,2026-12-02
-Midfielder,Levante,Oriol Rey,580000,-30000.0,,Free Agent,"580,000",16,45,0,2026-12-02
-Midfielder,Valencia,Ugrinic,650000,-10000.0,,Free Agent,"650,000",8,30,0,2026-12-02
-Goalkeeper,Barcelona,Livakovic,390000,0.0,,Free Agent,"390,000",0,5,0,2026-12-02
-Midfielder,Rayo Vallecano,Becerra,150000,0.0,,Free Agent,"150,000",0,0,3,2026-12-02
-Coach,Rayo Vallecano,San Jose,410000,0.0,,Free Agent,"410,000",6,15,0,2026-12-02
-Defender,Racing,Facundo Gonzalez,490000,0.0,,Free Agent,"490,000",1,12,0,2026-12-02
-Defender,Malaga,Recio,760000,-10000.0,,Free Agent,"760,000",7,30,0,2026-12-02
-Forward,Sevilla,Stassin,1240000,-20000.0,,Free Agent,"1,240,000",8,31,0,2026-12-02
-Defender,Alaves,Olaiz,150000,0.0,,Free Agent,"150,000",3,6,0,2026-12-02
+Defender,Levante,Mandi,1370000,-20000.0,!,Free Agent,"1,370,000",19,46,0,2026-12-03
+Midfielder/Forward,Real Sociedad,Barrenetxea,1560000,-20000.0,,Free Agent,"1,560,000",10,51,0,2026-12-03
+Midfielder,Racing,Ivan Martin,2170000,30000.0,,Free Agent,"2,170,000",19,53,0,2026-12-03
+Defender,Atletico,Dani Martinez,170000,0.0,,Free Agent,"170,000",5,14,0,2026-12-03
+Midfielder,Athletic,Benat Prados,150000,0.0,,Free Agent,"150,000",13,13,0,2026-12-03
+Midfielder,Celta,Antanon,150000,0.0,,Free Agent,"150,000",9,12,0,2026-12-03
+Midfielder/Defender,Barcelona,Farinas,720000,-20000.0,,Free Agent,"720,000",9,9,0,2026-12-03
+Midfielder,Elche,Gonzalo Villar,1760000,-20000.0,!,Free Agent,"1,760,000",17,51,0,2026-12-03
+Defender,Valencia,Copete,1690000,110000.0,,Free Agent,"1,690,000",22,22,0,2026-12-03
+Forward,Alaves,Miguel Rodriguez,230000,0.0,,Free Agent,"230,000",0,5,0,2026-12-03
+Defender,Villarreal,Sergi Cardona,1300000,-20000.0,,Free Agent,"1,300,000",17,31,0,2026-12-03
+Defender,Real Madrid,Alvaro Carreras,600000,-10000.0,,Free Agent,"600,000",4,29,0,2026-12-03
+Goalkeeper,Barcelona,Szczęsny,290000,0.0,,Free Agent,"290,000",0,2,0,2026-12-03
+Goalkeeper,Villarreal,Luiz Junior,760000,-10000.0,,Free Agent,"760,000",0,1,0,2026-12-03
+Defender,Real Madrid,Trent,1010000,-10000.0,,Free Agent,"1,010,000",7,28,0,2026-12-03
+Midfielder,Valencia,Ugrinic,640000,-10000.0,,Free Agent,"640,000",8,30,0,2026-12-03
+Midfielder,Celta,Hugo Burcio,390000,0.0,,Free Agent,"390,000",13,27,0,2026-12-03
+Forward,Malaga,Jauregi,150000,0.0,,Free Agent,"150,000",2,6,0,2026-12-03
+Midfielder,Malaga,Izan Merino,620000,-10000.0,,Free Agent,"620,000",0,16,0,2026-12-03
+Forward,Getafe,Azon,950000,-20000.0,,Free Agent,"950,000",9,30,0,2026-12-03

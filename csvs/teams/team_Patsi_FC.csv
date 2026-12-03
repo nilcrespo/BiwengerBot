@@ -1,21 +1,22 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Patsi F.C,Patsi_FC,Goalkeeper,Rayo Vallecano,Audero,40,0,1590000,10000.0,Fit,9,4.4,17,4.3,23,4.6
-Patsi F.C,Patsi_FC,Defender,Sevilla,Kike Salas,74,0,5810000,80000.0,Fit,12,6.2,41,6.8,33,5.5
-Patsi F.C,Patsi_FC,Defender/Midfielder,Villarreal,Carlos Romero,39,0,2820000,-10000.0,Fit,10,3.9,19,6.3,20,2.9
-Patsi F.C,Patsi_FC,Defender,Rayo Vallecano,Sadick,27,0,790000,-30000.0,Fit,8,3.4,16,4.0,11,2.8
-Patsi F.C,Patsi_FC,Midfielder,Espanyol,Exposito,70,0,4790000,10000.0,Fit,13,5.4,34,4.9,36,6.0
-Patsi F.C,Patsi_FC,Midfielder/Forward,Getafe,Terrats,61,0,2500000,-20000.0,One yellow card away from suspension,13,4.7,37,5.3,24,4.0
-Patsi F.C,Patsi_FC,Midfielder/Forward,Racing,Sergio Canales,56,0,3860000,30000.0,Fit,14,4.0,34,4.9,22,3.1
-Patsi F.C,Patsi_FC,Midfielder/Forward,Villarreal,Buchanan,52,0,3890000,30000.0,Fit,12,4.3,20,4.0,32,4.6
-Patsi F.C,Patsi_FC,Midfielder/Defender/Forward,Levante,Victor Garcia,32,0,570000,0.0,Fit,12,2.7,20,3.3,12,2.0
-Patsi F.C,Patsi_FC,Midfielder,Villarreal,Macia,31,0,770000,0.0,Fit,10,3.1,12,3.0,19,3.2
-Patsi F.C,Patsi_FC,Midfielder,Levante,Sotelo,12,0,490000,-10000.0,Fit,5,2.4,9,4.5,3,1.0
-Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,82,0,11160000,160000.0,Fit,12,6.8,53,7.6,29,5.8
-Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,74,0,10670000,50000.0,Fit,13,5.7,29,4.8,45,6.4
-Patsi F.C,Patsi_FC,Forward/Midfielder,Betis,Ez Abde,69,0,11460000,-200000.0,Fit,11,6.3,41,8.2,28,4.7
-Patsi F.C,Patsi_FC,Forward,Betis,Cucho,46,0,5050000,20000.0,Fit,11,4.2,23,3.8,23,4.6
-Patsi F.C,Patsi_FC,Forward,Betis,Parrott,28,0,1880000,-40000.0,Fit,11,2.5,21,3.5,7,1.4
+Patsi F.C,Patsi_FC,Goalkeeper,Rayo Vallecano,Audero,40,0,1600000,10000.0,Fit,9,4.4,17,4.3,23,4.6
+Patsi F.C,Patsi_FC,Defender,Sevilla,Kike Salas,74,0,5870000,60000.0,Fit,12,6.2,41,6.8,33,5.5
+Patsi F.C,Patsi_FC,Defender,Valencia,Tarrega,43,0,2160000,30000.0,Fit,11,3.9,26,3.7,17,4.3
+Patsi F.C,Patsi_FC,Defender/Midfielder,Villarreal,Carlos Romero,39,0,2800000,-20000.0,Fit,10,3.9,19,6.3,20,2.9
+Patsi F.C,Patsi_FC,Defender,Rayo Vallecano,Sadick,27,0,770000,-20000.0,Fit,8,3.4,16,4.0,11,2.8
+Patsi F.C,Patsi_FC,Midfielder,Espanyol,Exposito,70,0,4800000,10000.0,Fit,13,5.4,34,4.9,36,6.0
+Patsi F.C,Patsi_FC,Midfielder/Forward,Getafe,Terrats,61,0,2480000,-20000.0,One yellow card away from suspension,13,4.7,37,5.3,24,4.0
+Patsi F.C,Patsi_FC,Midfielder/Forward,Racing,Sergio Canales,56,0,3890000,30000.0,Fit,14,4.0,34,4.9,22,3.1
+Patsi F.C,Patsi_FC,Midfielder/Forward,Villarreal,Buchanan,52,0,3920000,30000.0,Fit,12,4.3,20,4.0,32,4.6
+Patsi F.C,Patsi_FC,Midfielder/Defender/Forward,Levante,Victor Garcia,32,0,560000,-10000.0,Fit,12,2.7,20,3.3,12,2.0
+Patsi F.C,Patsi_FC,Midfielder,Villarreal,Macia,31,0,760000,-10000.0,Fit,10,3.1,12,3.0,19,3.2
+Patsi F.C,Patsi_FC,Midfielder,Levante,Sotelo,12,0,490000,0.0,Fit,5,2.4,9,4.5,3,1.0
+Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,82,0,11340000,180000.0,Fit,12,6.8,53,7.6,29,5.8
+Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,76,0,10700000,30000.0,Fit,14,5.4,31,4.4,45,6.4
+Patsi F.C,Patsi_FC,Forward/Midfielder,Betis,Ez Abde,69,0,11320000,-140000.0,Fit,11,6.3,41,8.2,28,4.7
+Patsi F.C,Patsi_FC,Forward,Betis,Cucho,46,0,5080000,30000.0,Fit,11,4.2,23,3.8,23,4.6
+Patsi F.C,Patsi_FC,Forward,Betis,Parrott,28,0,1850000,-30000.0,Fit,11,2.5,21,3.5,7,1.4
 Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Puado,11,0,1200000,0.0,Fit,5,2.2,4,2.0,7,2.3
-Patsi F.C,Patsi_FC,Forward,Atletico,Sørloth,9,0,1440000,-30000.0,Injured. Muscle injury in the right leg. Estimated return: Mid-December.,5,1.8,1,0.5,8,2.7
+Patsi F.C,Patsi_FC,Forward,Atletico,Sørloth,9,0,1420000,-20000.0,Injured. Muscle injury in the right leg. Estimated return: Mid-December.,5,1.8,1,0.5,8,2.7
 Patsi F.C,Patsi_FC,Forward,Rayo Vallecano,De Tomas,0,0,210000,0.0,Fit,0,0.0,0,0.0,0,0.0
 Patsi F.C,Patsi_FC,Forward,Getafe,Juanmi,0,22,150000,0.0,Injured. Surgery on the patellar tendon. Estimated return: Mid-November.,0,0.0,0,0.0,0,0.0

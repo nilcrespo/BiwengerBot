@@ -1764,7 +1764,11 @@ def build_flip_plan(conn, date, model=None, now=None, buy_df=None):
     # balance check never sees them and the flip has until the NEXT
     # matchweek to be sold. That date isn't known yet, so use a short
     # horizon a midweek round always leaves room for.
-    if info['days_left'] < 1:
+    # The same goes for 1-2 days out: too little time to sell before the
+    # lock, so the flip is held through it and sold afterwards. That's
+    # safe because the bid must still fit in spare money (rule 1). Before
+    # 2026-12-03 this window returned no flips at all.
+    if info['days_left'] < FLIP_MIN_DAYS:
         horizon = FLIP_LOCK_DAY_HORIZON
         round_name, sell_by = 'the next matchweek', None
     if horizon < FLIP_MIN_DAYS:

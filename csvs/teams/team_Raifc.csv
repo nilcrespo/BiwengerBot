@@ -1,17 +1,17 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-RaiFC,Raifc,Goalkeeper,Real Madrid,Courtois,72,0,6720000,10000.0,Fit,14,5.1,37,5.3,35,5.0
-RaiFC,Raifc,Defender/Midfielder,Elche,Revivo,56,0,3220000,10000.0,Fit,11,5.1,17,2.8,39,7.8
-RaiFC,Raifc,Defender,Rayo Vallecano,Pedrosa,48,0,2550000,-30000.0,Fit,11,4.4,27,5.4,21,3.5
-RaiFC,Raifc,Defender,Athletic,Laporte,45,0,3830000,-40000.0,Fit,12,3.8,29,4.8,16,2.7
-RaiFC,Raifc,Defender,Betis,Fran Garcia,45,0,3440000,-40000.0,Fit,12,3.8,25,4.2,20,3.3
-RaiFC,Raifc,Midfielder/Forward,Atletico,Giuliano Simeone,88,0,9240000,40000.0,Fit,15,5.9,44,7.3,44,4.9
-RaiFC,Raifc,Midfielder,Villarreal,Pape Gueye,78,0,7130000,30000.0,Fit,13,6.0,23,4.6,55,6.9
-RaiFC,Raifc,Midfielder,Betis,Marc Roca,59,0,3380000,30000.0,Fit,11,5.4,30,6.0,29,4.8
-RaiFC,Raifc,Midfielder,Real Madrid,Bernardo Silva,46,0,4580000,20000.0,Fit,13,3.5,21,3.5,25,3.6
-RaiFC,Raifc,Midfielder,Malaga,Cajuste,15,0,280000,10000.0,Fit,4,3.8,12,6.0,3,1.5
-RaiFC,Raifc,Forward,Racing,Zabiri,117,0,11350000,170000.0,Doubtful. Blow to the ankle.,14,8.4,77,11.0,40,5.7
-RaiFC,Raifc,Forward,Alaves,Boye,78,0,4810000,10000.0,Fit,12,6.5,59,9.8,19,3.2
-RaiFC,Raifc,Forward/Midfielder,Betis,Antony,60,0,6400000,20000.0,Fit,13,4.6,31,5.2,29,4.1
-RaiFC,Raifc,Forward,Athletic,Inaki Williams,60,0,4980000,70000.0,Fit,13,4.6,38,5.4,22,3.7
-RaiFC,Raifc,Forward/Midfielder,Deportivo,Adama Traore,41,0,1660000,-20000.0,Fit,11,3.7,23,4.6,18,3.0
-RaiFC,Raifc,Coach,Villarreal,Inigo Perez,18,0,1090000,0.0,Fit,14,1.3,7,1.2,11,1.4
+RaiFC,Raifc,Goalkeeper,Real Madrid,Courtois,72,0,6720000,0.0,Fit,14,5.1,37,5.3,35,5.0
+RaiFC,Raifc,Defender/Midfielder,Elche,Revivo,56,0,3230000,10000.0,Fit,11,5.1,17,2.8,39,7.8
+RaiFC,Raifc,Defender,Rayo Vallecano,Pedrosa,48,0,2530000,-20000.0,Fit,11,4.4,27,5.4,21,3.5
+RaiFC,Raifc,Defender,Athletic,Laporte,45,0,3800000,-30000.0,Fit,12,3.8,29,4.8,16,2.7
+RaiFC,Raifc,Defender,Betis,Fran Garcia,45,0,3400000,-40000.0,Fit,12,3.8,25,4.2,20,3.3
+RaiFC,Raifc,Midfielder/Forward,Atletico,Giuliano Simeone,88,0,9270000,30000.0,Fit,15,5.9,44,7.3,44,4.9
+RaiFC,Raifc,Midfielder,Villarreal,Pape Gueye,78,0,7150000,20000.0,Fit,13,6.0,23,4.6,55,6.9
+RaiFC,Raifc,Midfielder,Betis,Marc Roca,59,0,3410000,30000.0,Fit,11,5.4,30,6.0,29,4.8
+RaiFC,Raifc,Midfielder,Real Madrid,Bernardo Silva,46,0,4600000,20000.0,Fit,13,3.5,21,3.5,25,3.6
+RaiFC,Raifc,Midfielder,Malaga,Cajuste,15,0,290000,10000.0,Fit,4,3.8,12,6.0,3,1.5
+RaiFC,Raifc,Forward,Racing,Zabiri,117,0,11520000,170000.0,One yellow card away from suspension,14,8.4,77,11.0,40,5.7
+RaiFC,Raifc,Forward,Alaves,Boye,78,0,4820000,10000.0,Fit,12,6.5,59,9.8,19,3.2
+RaiFC,Raifc,Forward/Midfielder,Betis,Antony,60,0,6420000,20000.0,Fit,13,4.6,31,5.2,29,4.1
+RaiFC,Raifc,Forward,Athletic,Inaki Williams,60,0,5070000,90000.0,Fit,13,4.6,38,5.4,22,3.7
+RaiFC,Raifc,Forward/Midfielder,Deportivo,Adama Traore,41,0,1650000,-10000.0,Fit,11,3.7,23,4.6,18,3.0
+RaiFC,Raifc,Coach,Villarreal,Inigo Perez,18,0,1100000,10000.0,Fit,14,1.3,7,1.2,11,1.4

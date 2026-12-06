@@ -1,20 +1,20 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Minabo de Kiev,Minabo_De_Kiev,Goalkeeper,Getafe,David Soria,82,0,4210000,30000.0,Fit,14,5.9,43,6.1,39,5.6
+Minabo de Kiev,Minabo_De_Kiev,Goalkeeper,Getafe,David Soria,82,0,4230000,20000.0,Fit,14,5.9,43,6.1,39,5.6
 Minabo de Kiev,Minabo_De_Kiev,Goalkeeper,Celta,Ivan Villar,0,0,150000,0.0,Fit,0,0.0,0,0.0,0,0.0
-Minabo de Kiev,Minabo_De_Kiev,Defender/Midfielder,Alaves,Tenaglia,71,0,3650000,20000.0,Fit,15,4.7,49,6.1,22,3.1
-Minabo de Kiev,Minabo_De_Kiev,Defender,Villarreal,Freeman,56,0,2970000,-30000.0,Fit,13,4.3,20,3.3,36,5.1
-Minabo de Kiev,Minabo_De_Kiev,Defender,Atletico,Pubill,52,0,4230000,10000.0,Fit,11,4.7,28,5.6,24,4.0
-Minabo de Kiev,Minabo_De_Kiev,Defender,Alaves,Valentini,35,0,570000,-10000.0,Fit,9,3.9,9,3.0,26,4.3
+Minabo de Kiev,Minabo_De_Kiev,Defender/Midfielder,Alaves,Tenaglia,71,0,3670000,20000.0,Fit,15,4.7,49,6.1,22,3.1
+Minabo de Kiev,Minabo_De_Kiev,Defender,Villarreal,Freeman,61,0,2950000,-20000.0,Fit,14,4.4,25,3.6,36,5.1
+Minabo de Kiev,Minabo_De_Kiev,Defender,Atletico,Pubill,52,0,4240000,10000.0,Fit,11,4.7,28,5.6,24,4.0
+Minabo de Kiev,Minabo_De_Kiev,Defender,Alaves,Valentini,35,0,560000,-10000.0,Fit,9,3.9,9,3.0,26,4.3
 Minabo de Kiev,Minabo_De_Kiev,Defender,Racing,Mantilla,18,0,440000,0.0,Injured. Torn anterior cruciate ligament in the right knee. Estimated return: Early July.,10,1.8,14,2.3,4,1.0
-Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Barcelona,Fermin,114,0,15900000,150000.0,Fit,12,9.5,46,7.7,68,11.3
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Atletico,Barrios,65,0,8670000,50000.0,Fit,12,5.4,20,5.0,45,5.6
-Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Osasuna,Moi Gomez,55,0,3430000,40000.0,Injured. Muscle discomfort. Estimated return: Indefinite return.,11,5.0,26,5.2,29,4.8
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Barcelona,Marc Bernal,45,0,2250000,-40000.0,Injured. Muscle soreness. Estimated return: Mid-December.,11,4.1,28,4.7,17,3.4
-Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Real Sociedad,Kubo,41,0,2690000,-50000.0,Fit,10,4.1,15,3.0,26,5.2
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Levante,Bardeli,31,0,750000,-10000.0,Fit,8,3.9,17,5.7,14,2.8
-Minabo de Kiev,Minabo_De_Kiev,Midfielder,Betis,Lo Celso,10,0,1350000,-30000.0,Injured. Knee discomfort. Estimated return: Mid-January.,3,3.3,5,5.0,5,2.5
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Deportivo,Yeremay,61,0,6270000,-60000.0,Fit,13,4.7,26,4.3,35,5.0
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Getafe,Satriano,58,0,3000000,-40000.0,Fit,14,4.1,48,6.9,10,1.4
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Rayo Vallecano,De Frutos,56,0,4780000,70000.0,Fit,11,5.1,25,5.0,31,5.2
-Minabo de Kiev,Minabo_De_Kiev,Forward,Valencia,Hugo Duro,31,0,990000,30000.0,Fit,12,2.6,21,3.0,10,2.0
-Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Espanyol,Pere Milla,25,0,780000,-10000.0,Fit,9,2.8,11,2.8,14,2.8
+Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Barcelona,Fermin,122,0,16030000,130000.0,Fit,13,9.4,54,7.7,68,11.3
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Atletico,Barrios,65,0,8710000,40000.0,Fit,12,5.4,20,5.0,45,5.6
+Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Osasuna,Moi Gomez,55,0,3430000,0.0,Injured. Muscle discomfort. Estimated return: Indefinite return.,11,5.0,26,5.2,29,4.8
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Barcelona,Marc Bernal,45,0,2220000,-30000.0,Fit,11,4.1,28,4.7,17,3.4
+Minabo de Kiev,Minabo_De_Kiev,Midfielder/Forward,Real Sociedad,Kubo,41,0,2630000,-60000.0,Fit,10,4.1,15,3.0,26,5.2
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Levante,Bardeli,33,0,740000,-10000.0,Fit,9,3.7,17,5.7,16,2.7
+Minabo de Kiev,Minabo_De_Kiev,Midfielder,Betis,Lo Celso,10,0,1330000,-20000.0,Injured. Knee discomfort. Estimated return: Mid-January.,3,3.3,5,5.0,5,2.5
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Rayo Vallecano,De Frutos,70,0,4880000,100000.0,Fit,12,5.8,39,6.5,31,5.2
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Deportivo,Yeremay,63,0,6170000,-100000.0,Fit,14,4.5,26,4.3,37,4.6
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Getafe,Satriano,58,0,2970000,-30000.0,Fit,14,4.1,48,6.9,10,1.4
+Minabo de Kiev,Minabo_De_Kiev,Forward,Valencia,Hugo Duro,31,0,1010000,20000.0,Fit,12,2.6,21,3.0,10,2.0
+Minabo de Kiev,Minabo_De_Kiev,Forward/Midfielder,Espanyol,Pere Milla,25,0,770000,-10000.0,Fit,9,2.8,11,2.8,14,2.8

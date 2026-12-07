@@ -1,21 +1,21 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Manchester Tity,Manchester_Tity,Goalkeeper,Espanyol,Fortuno,70,0,5520000,90000.0,Fit,8,8.8,25,8.3,45,9.0
-Manchester Tity,Manchester_Tity,Defender,Atletico,Grimaldo,98,0,12250000,110000.0,Fit,14,7.0,31,6.2,67,7.4
-Manchester Tity,Manchester_Tity,Defender,Real Sociedad,Mamadou Sarr,43,0,2580000,-60000.0,Fit,10,4.3,19,3.8,24,4.8
-Manchester Tity,Manchester_Tity,Defender,Betis,Angel Ortiz,17,0,190000,0.0,Fit,5,3.4,8,2.7,9,4.5
+Manchester Tity,Manchester_Tity,Goalkeeper,Espanyol,Fortuno,70,0,5600000,80000.0,Fit,8,8.8,25,8.3,45,9.0
+Manchester Tity,Manchester_Tity,Defender,Atletico,Grimaldo,103,0,12360000,110000.0,Fit,15,6.9,36,6.0,67,7.4
+Manchester Tity,Manchester_Tity,Defender,Real Sociedad,Mamadou Sarr,43,0,2500000,-80000.0,Fit,10,4.3,19,3.8,24,4.8
+Manchester Tity,Manchester_Tity,Defender,Betis,Angel Ortiz,20,0,190000,0.0,Fit,6,3.3,8,2.7,12,4.0
 Manchester Tity,Manchester_Tity,Defender,Malaga,Moussa Diarra,0,0,150000,0.0,Fit,0,0.0,0,0.0,0,0.0
-Manchester Tity,Manchester_Tity,Midfielder/Forward,Atletico,Baena,116,0,14110000,60000.0,One yellow card away from suspension,15,7.7,35,5.8,81,9.0
-Manchester Tity,Manchester_Tity,Midfielder/Forward,Deportivo,Mario Soriano,83,0,6150000,-60000.0,Fit,15,5.5,42,6.0,41,5.1
-Manchester Tity,Manchester_Tity,Midfielder,Racing,Ivan Martin,57,0,2230000,10000.0,Fit,13,4.4,37,5.3,20,3.3
-Manchester Tity,Manchester_Tity,Midfielder/Defender,Valencia,Pepelu,56,0,3940000,10000.0,Fit,14,4.0,31,3.9,25,4.2
-Manchester Tity,Manchester_Tity,Midfielder/Defender,Elche,Javi Morcillo,51,0,1890000,30000.0,Fit,13,3.9,19,3.8,32,4.0
-Manchester Tity,Manchester_Tity,Midfielder,Espanyol,Pol Lozano,33,0,690000,0.0,Fit,11,3.0,15,3.0,18,3.0
-Manchester Tity,Manchester_Tity,Midfielder/Defender/Forward,Betis,Ruibal,15,0,1500000,-10000.0,Fit,4,3.8,7,3.5,8,4.0
+Manchester Tity,Manchester_Tity,Midfielder/Forward,Atletico,Baena,123,0,14140000,30000.0,One yellow card away from suspension,16,7.7,42,6.0,81,9.0
+Manchester Tity,Manchester_Tity,Midfielder/Forward,Deportivo,Mario Soriano,83,0,6100000,-50000.0,Fit,15,5.5,42,6.0,41,5.1
+Manchester Tity,Manchester_Tity,Midfielder/Defender,Valencia,Pepelu,66,0,3970000,30000.0,One yellow card away from suspension,15,4.4,31,3.9,35,5.0
+Manchester Tity,Manchester_Tity,Midfielder,Racing,Ivan Martin,57,0,2240000,10000.0,Fit,13,4.4,37,5.3,20,3.3
+Manchester Tity,Manchester_Tity,Midfielder/Defender,Elche,Javi Morcillo,51,0,1900000,10000.0,Fit,13,3.9,19,3.8,32,4.0
+Manchester Tity,Manchester_Tity,Midfielder,Espanyol,Pol Lozano,33,0,680000,-10000.0,Fit,11,3.0,15,3.0,18,3.0
+Manchester Tity,Manchester_Tity,Midfielder/Defender/Forward,Betis,Ruibal,15,0,1490000,-10000.0,Fit,4,3.8,7,3.5,8,4.0
 Manchester Tity,Manchester_Tity,Midfielder,Villarreal,Diatta,0,4,180000,0.0,Injured. Injury to the left hamstring. Estimated return: Early April.,0,0.0,0,0.0,0,0.0
-Manchester Tity,Manchester_Tity,Forward,Barcelona,Yamal,177,0,25500000,-350000.0,Injured. Minor injury to the biceps femoris muscle in the right thigh. Estimated return: Early January.,15,11.8,89,11.1,88,12.6
-Manchester Tity,Manchester_Tity,Forward,Barcelona,Adeyemi,85,0,6370000,80000.0,Fit,16,5.3,44,4.9,41,5.9
-Manchester Tity,Manchester_Tity,Forward/Midfielder,Elche,Cepeda,58,0,1540000,-10000.0,Fit,15,3.9,35,5.0,23,2.9
-Manchester Tity,Manchester_Tity,Forward/Defender/Midfielder,Espanyol,Dolan,42,0,1340000,-10000.0,Fit,12,3.5,25,4.2,17,2.8
-Manchester Tity,Manchester_Tity,Forward,Barcelona,Abdelkarim,5,0,270000,-10000.0,Injured. Thigh muscle injury. Estimated return: Early January.,2,2.5,5,2.5,0,0.0
+Manchester Tity,Manchester_Tity,Forward,Barcelona,Yamal,177,0,25220000,-280000.0,Injured. Minor injury to the biceps femoris muscle in the right thigh. Estimated return: Early January.,15,11.8,89,11.1,88,12.6
+Manchester Tity,Manchester_Tity,Forward,Barcelona,Adeyemi,85,0,6450000,80000.0,Fit,16,5.3,44,4.9,41,5.9
+Manchester Tity,Manchester_Tity,Forward/Midfielder,Elche,Cepeda,58,0,1530000,-10000.0,Fit,15,3.9,35,5.0,23,2.9
+Manchester Tity,Manchester_Tity,Forward/Defender/Midfielder,Espanyol,Dolan,42,0,1310000,-30000.0,Fit,12,3.5,25,4.2,17,2.8
+Manchester Tity,Manchester_Tity,Forward,Barcelona,Abdelkarim,5,0,270000,0.0,Injured. Thigh muscle injury. Estimated return: Early January.,2,2.5,5,2.5,0,0.0
 Manchester Tity,Manchester_Tity,Forward,Barcelona,Bisiwu,0,0,240000,0.0,Fit,0,0.0,0,0.0,0,0.0
 Manchester Tity,Manchester_Tity,Forward/Midfielder,Valencia,Diego Lopez,0,121,170000,0.0,Injured. Torn anterior cruciate ligament in the right knee. Estimated return: Mid-December.,0,0.0,0,0.0,0,0.0

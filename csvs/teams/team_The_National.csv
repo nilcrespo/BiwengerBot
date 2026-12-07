@@ -1,19 +1,20 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-The National,The_National,Goalkeeper,Deportivo,Leo Roman,64,0,2750000,10000.0,Fit,15,4.3,22,3.1,42,5.3
+The National,The_National,Goalkeeper,Deportivo,Leo Roman,64,0,2760000,10000.0,Fit,15,4.3,22,3.1,42,5.3
 The National,The_National,Goalkeeper,Atletico,Musso,0,33,320000,0.0,Fit,0,0.0,0,0.0,0,0.0
-The National,The_National,Defender,Elche,Chust,73,0,3820000,20000.0,Fit,15,4.9,32,4.6,41,5.1
-The National,The_National,Defender/Midfielder,Atletico,Marcos Llorente,72,0,6480000,30000.0,Fit,15,4.8,27,4.5,45,5.0
-The National,The_National,Defender,Betis,Bartra,71,0,5490000,30000.0,Fit,10,7.1,29,7.3,42,7.0
-The National,The_National,Defender,Real Madrid,Cucurella,60,0,7680000,50000.0,Fit,15,4.0,26,3.7,34,4.3
-The National,The_National,Defender,Osasuna,Rosier,35,0,1950000,20000.0,Fit,8,4.4,22,5.5,13,3.3
-The National,The_National,Defender/Midfielder,Espanyol,Hartman,33,0,1250000,-10000.0,Fit,9,3.7,16,4.0,17,3.4
-The National,The_National,Midfielder/Defender/Forward,Elche,German Valera,75,0,5540000,20000.0,Fit,15,5.0,27,3.9,48,6.0
-The National,The_National,Midfielder/Forward,Valencia,Javi Guerra,54,0,3000000,-10000.0,Fit,14,3.9,23,2.9,31,5.2
-The National,The_National,Midfielder,Alaves,Antonio Blanco,54,0,2830000,10000.0,Fit,14,3.9,32,4.0,22,3.7
-The National,The_National,Forward,Barcelona,Raphinha,196,0,25000000,110000.0,Fit,15,13.1,108,13.5,88,12.6
-The National,The_National,Forward,Villarreal,Ayoze,61,0,3070000,0.0,Fit,15,4.1,38,5.4,23,2.9
-The National,The_National,Forward,Getafe,Enes Unal,49,0,2200000,-10000.0,Fit,13,3.8,34,4.9,15,2.5
-The National,The_National,Forward/Midfielder,Valencia,David Otorbi,47,0,1830000,60000.0,Fit,10,4.7,25,4.2,22,5.5
+The National,The_National,Defender/Midfielder,Atletico,Marcos Llorente,73,0,6500000,20000.0,Fit,16,4.6,28,4.0,45,5.0
+The National,The_National,Defender,Elche,Chust,73,0,3860000,40000.0,Fit,15,4.9,32,4.6,41,5.1
+The National,The_National,Defender,Betis,Bartra,70,0,5510000,20000.0,Fit,11,6.4,29,7.3,41,5.9
+The National,The_National,Defender,Real Madrid,Cucurella,65,0,7730000,50000.0,Fit,16,4.1,26,3.7,39,4.3
+The National,The_National,Defender,Osasuna,Rosier,35,0,1980000,30000.0,Fit,8,4.4,22,5.5,13,3.3
+The National,The_National,Defender/Midfielder,Espanyol,Hartman,33,0,1200000,-50000.0,Fit,9,3.7,16,4.0,17,3.4
+The National,The_National,Midfielder/Defender/Forward,Elche,German Valera,75,0,5550000,10000.0,Fit,15,5.0,27,3.9,48,6.0
+The National,The_National,Midfielder,Sevilla,Fofana,68,0,5890000,30000.0,Fit,11,6.2,32,6.4,36,6.0
+The National,The_National,Midfielder/Forward,Valencia,Javi Guerra,66,0,3020000,20000.0,Fit,15,4.4,23,2.9,43,6.1
+The National,The_National,Midfielder,Alaves,Antonio Blanco,54,0,2830000,0.0,Fit,14,3.9,32,4.0,22,3.7
+The National,The_National,Forward,Barcelona,Raphinha,196,0,25100000,100000.0,Fit,15,13.1,108,13.5,88,12.6
+The National,The_National,Forward,Villarreal,Ayoze,61,0,3090000,20000.0,Fit,15,4.1,38,5.4,23,2.9
+The National,The_National,Forward,Getafe,Enes Unal,51,0,2170000,-30000.0,One yellow card away from suspension,14,3.6,36,4.5,15,2.5
+The National,The_National,Forward/Midfielder,Valencia,David Otorbi,47,0,1860000,30000.0,Fit,10,4.7,25,4.2,22,5.5
 The National,The_National,Forward,Rayo Vallecano,Alemão,27,0,390000,0.0,Fit,12,2.3,11,1.8,16,2.7
-The National,The_National,Coach,Real Madrid,Mourinho,36,0,4360000,10000.0,Fit,15,2.4,18,2.6,18,2.3
-The National,The_National,Coach,Athletic,Terzić,19,0,830000,0.0,Fit,13,1.5,11,1.6,8,1.3
+The National,The_National,Coach,Real Madrid,Mourinho,37,0,4370000,10000.0,Fit,16,2.3,18,2.6,19,2.1
+The National,The_National,Coach,Athletic,Terzić,20,0,830000,0.0,Fit,14,1.4,12,1.5,8,1.3

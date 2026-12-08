@@ -2,13 +2,13 @@ team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,sta
 RaiFC,Raifc,Goalkeeper,Real Madrid,Courtois,76,0,6760000,20000.0,Fit,15,5.1,37,5.3,39,4.9
 RaiFC,Raifc,Defender,Athletic,Laporte,59,0,3750000,20000.0,Fit,13,4.5,43,6.1,16,2.7
 RaiFC,Raifc,Defender,Rayo Vallecano,Pedrosa,51,0,2460000,-20000.0,Fit,12,4.3,30,5.0,21,3.5
-RaiFC,Raifc,Defender,Betis,Fran Garcia,46,0,3300000,-30000.0,Fit,13,3.5,25,4.2,21,3.0
+RaiFC,Raifc,Defender,Betis,Fran Garcia,50,0,3300000,-30000.0,Fit,13,3.8,25,4.2,25,3.6
 RaiFC,Raifc,Midfielder/Forward,Atletico,Giuliano Simeone,99,0,9470000,70000.0,Fit,16,6.2,55,7.9,44,4.9
 RaiFC,Raifc,Midfielder,Villarreal,Pape Gueye,90,0,7360000,100000.0,Fit,14,6.4,35,5.8,55,6.9
 RaiFC,Raifc,Midfielder,Betis,Marc Roca,62,0,3480000,20000.0,Fit,12,5.2,30,6.0,32,4.6
 RaiFC,Raifc,Midfielder,Real Madrid,Bernardo Silva,46,0,4580000,-30000.0,Fit,13,3.5,21,3.5,25,3.6
 RaiFC,Raifc,Midfielder,Deportivo,Marc Casado,26,0,2610000,20000.0,Fit,7,3.7,8,4.0,18,3.6
-RaiFC,Raifc,Midfielder,Malaga,Cajuste,15,0,320000,10000.0,Fit,4,3.8,12,6.0,3,1.5
+RaiFC,Raifc,Midfielder,Malaga,Cajuste,23,0,320000,10000.0,Fit,5,4.6,12,6.0,11,3.7
 RaiFC,Raifc,Forward,Racing,Zabiri,117,0,11910000,100000.0,One yellow card away from suspension,15,7.8,77,9.6,40,5.7
 RaiFC,Raifc,Forward,Alaves,Boye,86,0,4850000,10000.0,Doubtful. Adductor injury.,13,6.6,67,9.6,19,3.2
 RaiFC,Raifc,Forward/Midfielder,Betis,Antony,65,0,6500000,20000.0,Fit,14,4.6,31,5.2,34,4.3

@@ -5479,41 +5479,52 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4913,Round 15,active,50851,finished,35770,Antony,Betis,4,Raifc,RaiFC,starter,5.0,1
 4913,Round 15,active,50851,finished,42748,Parrott,Betis,4,Patsi_FC,Patsi F.C,discarded,9.0,1
 4913,Round 15,active,50851,finished,30487,Álvaro Valles,Betis,1,,,,1.0,1
-4913,Round 15,active,50851,finished,5220,Fran García,Betis,2,Raifc,RaiFC,starter,1.0,1
+4913,Round 15,active,50851,finished,5220,Fran García,Betis,2,Raifc,RaiFC,starter,5.0,1
 4913,Round 15,active,50851,finished,1125,Bartra,Betis,2,The_National,The National,starter,-1.0,1
 4913,Round 15,active,50851,finished,19614,Natan,Betis,2,Cd_Numancia,CD Numancia,starter,-1.0,1
-4913,Round 15,active,50851,finished,2247,Bellerín,Betis,2,,,,4.0,1
+4913,Round 15,active,50851,finished,2247,Bellerín,Betis,2,,,,2.0,1
 4913,Round 15,active,50851,finished,5807,Marc Roca,Betis,3,Raifc,RaiFC,starter,3.0,1
-4913,Round 15,active,50851,finished,37416,Deossa,Betis,3,,,,11.0,1
-4913,Round 15,active,50851,finished,25127,Ez Abde,Betis,4,Patsi_FC,Patsi F.C,starter,15.0,1
-4913,Round 15,active,50851,finished,1249,Isco,Betis,3,Hernan_Krezzpo,Hernan Krezzpo,starter,12.0,1
-4913,Round 15,active,50851,finished,2597,Fornals,Betis,3,Freejulian,FreeJulian,discarded,6.0,1
+4913,Round 15,active,50851,finished,37416,Deossa,Betis,3,,,,13.0,1
+4913,Round 15,active,50851,finished,25127,Ez Abde,Betis,4,Patsi_FC,Patsi F.C,starter,17.0,1
+4913,Round 15,active,50851,finished,1249,Isco,Betis,3,Hernan_Krezzpo,Hernan Krezzpo,starter,14.0,1
+4913,Round 15,active,50851,finished,2597,Fornals,Betis,3,Freejulian,FreeJulian,discarded,8.0,1
 4913,Round 15,active,50851,finished,10276,Cucho,Betis,4,Patsi_FC,Patsi F.C,starter,10.0,1
 4913,Round 15,active,50851,finished,19513,Pellegrini,Betis,5,,,,3.0,1
 4913,Round 15,active,50851,finished,19141,Ruibal,Betis,3,Manchester_Tity,Manchester Tity,starter,,0
 4913,Round 15,active,50851,finished,11686,Lo Celso,Betis,3,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
-4913,Round 15,active,50857,preview,43264,Stassin,Sevilla,4,,,,,0
-4913,Round 15,active,50857,preview,43262,Félix Correia,Sevilla,4,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4913,Round 15,active,50857,preview,10158,Guridi,Sevilla,3,,,,,0
-4913,Round 15,active,50857,preview,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4913,Round 15,active,50857,preview,43272,Fofana,Sevilla,3,,,,,0
-4913,Round 15,active,50857,preview,32338,Agoumé,Sevilla,3,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4913,Round 15,active,50857,preview,38194,Suazo,Sevilla,2,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4913,Round 15,active,50857,preview,28115,Kike Salas,Sevilla,2,Patsi_FC,Patsi F.C,starter,,0
-4913,Round 15,active,50857,preview,38072,Castrín,Sevilla,2,,,,,0
-4913,Round 15,active,50857,preview,23840,Juan Iglesias,Sevilla,2,Cd_Numancia,CD Numancia,starter,,0
-4913,Round 15,active,50857,preview,38405,Odysseas,Sevilla,1,,,,,0
-4913,Round 15,active,50857,preview,23842,Alfon González,Sevilla,4,Cd_Numancia,CD Numancia,starter,,0
-4913,Round 15,active,50857,preview,32363,Isaac Romero,Sevilla,4,Freejulian,FreeJulian,starter,,0
-4913,Round 15,active,50857,preview,35706,Adrián Niño,Málaga,4,Cd_Numancia,CD Numancia,discarded,,0
-4913,Round 15,active,50857,preview,41420,Chupe,Málaga,4,,,,,0
-4913,Round 15,active,50857,preview,18570,Joaquín Muñoz,Málaga,4,,,,,0
-4913,Round 15,active,50857,preview,41092,Rafa Rodríguez,Málaga,3,,,,,0
-4913,Round 15,active,50857,preview,43271,Cajuste,Málaga,3,Raifc,RaiFC,discarded,,0
-4913,Round 15,active,50857,preview,4245,Pablo Martínez,Málaga,3,Freejulian,FreeJulian,discarded,,0
-4913,Round 15,active,50857,preview,41412,Larrubia,Málaga,4,,,,,0
-4913,Round 15,active,50857,preview,41413,Murillo,Málaga,2,,,,,0
-4913,Round 15,active,50857,preview,41419,Recio,Málaga,2,,,,,0
-4913,Round 15,active,50857,preview,41416,Puga,Málaga,2,,,,,0
-4913,Round 15,active,50857,preview,41101,Alfonso Herrero,Málaga,1,,,,,0
-4913,Round 15,active,50857,preview,42328,Moussa Diarra,Málaga,2,Manchester_Tity,Manchester Tity,discarded,,0
+4913,Round 15,active,50857,finished,32363,Isaac Romero,Sevilla,4,Freejulian,FreeJulian,starter,9.0,1
+4913,Round 15,active,50857,finished,33531,Ejuke,Sevilla,4,,,,9.0,1
+4913,Round 15,active,50857,finished,34127,Peque,Sevilla,4,,,,10.0,1
+4913,Round 15,active,50857,finished,40910,Sangante,Sevilla,2,,,,2.0,1
+4913,Round 15,active,50857,finished,41807,Robbie Ure,Sevilla,4,,,,2.0,1
+4913,Round 15,active,50857,finished,38405,Odysseas,Sevilla,1,,,,2.0,1
+4913,Round 15,active,50857,finished,38194,Suazo,Sevilla,2,Hernan_Krezzpo,Hernan Krezzpo,starter,15.0,1
+4913,Round 15,active,50857,finished,38072,Castrín,Sevilla,2,,,,5.0,1
+4913,Round 15,active,50857,finished,28115,Kike Salas,Sevilla,2,Patsi_FC,Patsi F.C,starter,5.0,1
+4913,Round 15,active,50857,finished,23840,Juan Iglesias,Sevilla,2,Cd_Numancia,CD Numancia,starter,7.0,1
+4913,Round 15,active,50857,finished,32338,Agoumé,Sevilla,3,Hernan_Krezzpo,Hernan Krezzpo,starter,7.0,1
+4913,Round 15,active,50857,finished,37733,Kochorashvili,Sevilla,3,,,,8.0,1
+4913,Round 15,active,50857,finished,43262,Félix Correia,Sevilla,4,Hernan_Krezzpo,Hernan Krezzpo,starter,4.0,1
+4913,Round 15,active,50857,finished,43272,Fofana,Sevilla,3,,,,11.0,1
+4913,Round 15,active,50857,finished,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,17.0,1
+4913,Round 15,active,50857,finished,43264,Stassin,Sevilla,4,,,,5.0,1
+4913,Round 15,active,50857,finished,21854,Luis García,Sevilla,5,,,,3.0,1
+4913,Round 15,active,50857,finished,23842,Alfon González,Sevilla,4,Cd_Numancia,CD Numancia,starter,,0
+4913,Round 15,active,50857,finished,12404,Berrocal,Málaga,2,,,,-1.0,1
+4913,Round 15,active,50857,finished,28282,Juan Cruz,Málaga,4,,,,3.0,1
+4913,Round 15,active,50857,finished,37723,José Salinas,Málaga,2,,,,1.0,1
+4913,Round 15,active,50857,finished,41411,Ramón Enríquez,Málaga,3,,,,0.0,1
+4913,Round 15,active,50857,finished,41418,Dani Lorenzo,Málaga,3,,,,2.0,1
+4913,Round 15,active,50857,finished,41101,Alfonso Herrero,Málaga,1,,,,-2.0,1
+4913,Round 15,active,50857,finished,41419,Recio,Málaga,2,,,,0.0,1
+4913,Round 15,active,50857,finished,41413,Murillo,Málaga,2,,,,-3.0,1
+4913,Round 15,active,50857,finished,41416,Puga,Málaga,2,,,,-1.0,1
+4913,Round 15,active,50857,finished,18570,Joaquín Muñoz,Málaga,4,,,,1.0,1
+4913,Round 15,active,50857,finished,41412,Larrubia,Málaga,4,,,,-1.0,1
+4913,Round 15,active,50857,finished,43271,Cajuste,Málaga,3,Raifc,RaiFC,discarded,8.0,1
+4913,Round 15,active,50857,finished,4245,Pablo Martínez,Málaga,3,Freejulian,FreeJulian,discarded,1.0,1
+4913,Round 15,active,50857,finished,41098,Izan Merino,Málaga,3,,,,2.0,1
+4913,Round 15,active,50857,finished,35706,Adrián Niño,Málaga,4,Cd_Numancia,CD Numancia,discarded,3.0,1
+4913,Round 15,active,50857,finished,41420,Chupe,Málaga,4,,,,2.0,1
+4913,Round 15,active,50857,finished,42571,Funes,Málaga,5,,,,0.0,1
+4913,Round 15,active,50857,finished,42328,Moussa Diarra,Málaga,2,Manchester_Tity,Manchester Tity,discarded,,0

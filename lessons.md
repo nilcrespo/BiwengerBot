@@ -51,3 +51,8 @@ Written automatically after every finished round by review.py. Newest at the bot
 
 ## Round 14: 68 pts, 4º of 10 (best Manchester Tity 83, average 64)
 - Captain Félix Correia (10) instead of De la Fuente (3) would have added 7 pts.
+
+## Round 15: 85 pts, 2º of 10 (best Patsi F.C 102, average 69.9)
+- 1 starter(s) didn't play: Cabrera. Check start % the day before the lock and keep a bench player ready for each position.
+- Bench choices cost 4 pts: Marc Santos (4) over Cabrera (0).
+- Captain Suazo (15) instead of De la Fuente (7) would have added 8 pts.

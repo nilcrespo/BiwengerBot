@@ -2831,34 +2831,46 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4906,Round 8,finished,50783,finished,21854,Luis García,Sevilla,5,Hernan_Krezzpo,Hernan Krezzpo,coach,1.0,1
 4906,Round 8,finished,50783,finished,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4906,Round 8,finished,50783,finished,43264,Stassin,Sevilla,4,Manchester_Tity,Manchester Tity,starter,,0
-4906,Round 8,finished,50786,preview,17756,Camello,Rayo Vallecano,4,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4906,Round 8,finished,50786,preview,33,Álvaro García,Rayo Vallecano,4,Raifc,RaiFC,starter,,0
-4906,Round 8,finished,50786,preview,34483,Pedro Díaz,Rayo Vallecano,3,,,,,0
-4906,Round 8,finished,50786,preview,18397,De Frutos,Rayo Vallecano,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4906,Round 8,finished,50786,preview,1969,Unai López,Rayo Vallecano,3,The_National,The National,starter,,0
-4906,Round 8,finished,50786,preview,24326,Pathé Ciss,Rayo Vallecano,3,,,,,0
-4906,Round 8,finished,50786,preview,16889,Pedrosa,Rayo Vallecano,2,The_National,The National,reserve,,0
-4906,Round 8,finished,50786,preview,43267,Sadick,Rayo Vallecano,2,,,,,0
-4906,Round 8,finished,50786,preview,2476,Lejeune,Rayo Vallecano,2,,,,,0
-4906,Round 8,finished,50786,preview,21063,Balliu,Rayo Vallecano,2,,,,,0
-4906,Round 8,finished,50786,preview,43282,Audero,Rayo Vallecano,1,Patsi_FC,Patsi F.C,starter,,0
-4906,Round 8,finished,50786,preview,26276,Ratiu,Rayo Vallecano,2,Locombia_Fc,Locombia FC,starter,,0
-4906,Round 8,finished,50786,preview,37450,Alemão,Rayo Vallecano,4,The_National,The National,reserve,,0
-4906,Round 8,finished,50786,preview,5069,Isi Palazón,Rayo Vallecano,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4906,Round 8,finished,50786,preview,1995,Iñaki Williams,Athletic,4,,,,,0
-4906,Round 8,finished,50786,preview,897,Berenguer,Athletic,4,,,,,0
-4906,Round 8,finished,50786,preview,35171,Peio Canales,Athletic,3,The_National,The National,starter,,0
-4906,Round 8,finished,50786,preview,24474,Robert Navarro,Athletic,4,,,,,0
-4906,Round 8,finished,50786,preview,2055,De Galarreta,Athletic,3,,,,,0
-4906,Round 8,finished,50786,preview,41566,Gerenabarrena,Athletic,3,,,,,0
-4906,Round 8,finished,50786,preview,1074,Yuri,Athletic,2,Locombia_Fc,Locombia FC,starter,,0
-4906,Round 8,finished,50786,preview,27996,Paredes,Athletic,2,Manchester_Tity,Manchester Tity,starter,,0
-4906,Round 8,finished,50786,preview,5771,Yeray,Athletic,2,,,,,0
-4906,Round 8,finished,50786,preview,8695,Areso,Athletic,2,Raifc,RaiFC,starter,,0
-4906,Round 8,finished,50786,preview,17021,Unai Simón,Athletic,1,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4906,Round 8,finished,50786,preview,42572,Terzić,Athletic,5,The_National,The National,coach,,0
-4906,Round 8,finished,50786,preview,12400,Vivian,Athletic,2,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4906,Round 8,finished,50786,preview,1613,Laporte,Athletic,2,Raifc,RaiFC,starter,,0
+4906,Round 8,finished,50786,finished,5069,Isi Palazón,Rayo Vallecano,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,4.0,1
+4906,Round 8,finished,50786,finished,24336,Nteka,Rayo Vallecano,4,,,,1.0,1
+4906,Round 8,finished,50786,finished,26276,Ratiu,Rayo Vallecano,2,Locombia_Fc,Locombia FC,starter,3.0,1
+4906,Round 8,finished,50786,finished,27995,Fran Pérez,Rayo Vallecano,4,,,,2.0,1
+4906,Round 8,finished,50786,finished,41940,Tsitaishvili,Rayo Vallecano,4,,,,3.0,1
+4906,Round 8,finished,50786,finished,43172,Bouare,Rayo Vallecano,3,,,,3.0,1
+4906,Round 8,finished,50786,finished,43282,Audero,Rayo Vallecano,1,Patsi_FC,Patsi F.C,starter,-1.0,1
+4906,Round 8,finished,50786,finished,16889,Pedrosa,Rayo Vallecano,2,The_National,The National,reserve,1.0,1
+4906,Round 8,finished,50786,finished,2476,Lejeune,Rayo Vallecano,2,,,,0.0,1
+4906,Round 8,finished,50786,finished,43267,Sadick,Rayo Vallecano,2,,,,2.0,1
+4906,Round 8,finished,50786,finished,21063,Balliu,Rayo Vallecano,2,,,,1.0,1
+4906,Round 8,finished,50786,finished,24326,Pathé Ciss,Rayo Vallecano,3,,,,3.0,1
+4906,Round 8,finished,50786,finished,34483,Pedro Díaz,Rayo Vallecano,3,,,,3.0,1
+4906,Round 8,finished,50786,finished,1969,Unai López,Rayo Vallecano,3,The_National,The National,starter,3.0,1
+4906,Round 8,finished,50786,finished,33,Álvaro García,Rayo Vallecano,4,Raifc,RaiFC,starter,3.0,1
+4906,Round 8,finished,50786,finished,17756,Camello,Rayo Vallecano,4,Hernan_Krezzpo,Hernan Krezzpo,starter,6.0,1
+4906,Round 8,finished,50786,finished,18397,De Frutos,Rayo Vallecano,4,Minabo_De_Kiev,Minabo de Kiev,starter,5.0,1
+4906,Round 8,finished,50786,finished,41088,San José,Rayo Vallecano,5,,,,0.0,1
+4906,Round 8,finished,50786,finished,37450,Alemão,Rayo Vallecano,4,The_National,The National,reserve,,0
+4906,Round 8,finished,50786,finished,1613,Laporte,Athletic,2,Raifc,RaiFC,starter,13.0,1
+4906,Round 8,finished,50786,finished,17057,Sancet,Athletic,3,,,,17.0,1
+4906,Round 8,finished,50786,finished,21008,Nico Williams,Athletic,4,,,,4.0,1
+4906,Round 8,finished,50786,finished,21033,Beñat Prados,Athletic,3,,,,5.0,1
+4906,Round 8,finished,50786,finished,24956,Nico Serrano,Athletic,4,,,,3.0,1
+4906,Round 8,finished,50786,finished,30210,Jauregizar,Athletic,3,,,,3.0,1
+4906,Round 8,finished,50786,finished,38449,Rego,Athletic,3,,,,7.0,1
+4906,Round 8,finished,50786,finished,43171,Johaneko,Athletic,2,,,,4.0,1
+4906,Round 8,finished,50786,finished,17021,Unai Simón,Athletic,1,Hernan_Krezzpo,Hernan Krezzpo,starter,7.0,1
+4906,Round 8,finished,50786,finished,1074,Yuri,Athletic,2,Locombia_Fc,Locombia FC,starter,2.0,1
+4906,Round 8,finished,50786,finished,5771,Yeray,Athletic,2,,,,2.0,1
+4906,Round 8,finished,50786,finished,27996,Paredes,Athletic,2,Manchester_Tity,Manchester Tity,starter,4.0,1
+4906,Round 8,finished,50786,finished,8695,Areso,Athletic,2,Raifc,RaiFC,starter,5.0,1
+4906,Round 8,finished,50786,finished,2055,De Galarreta,Athletic,3,,,,10.0,1
+4906,Round 8,finished,50786,finished,41566,Gerenabarrena,Athletic,3,,,,13.0,1
+4906,Round 8,finished,50786,finished,897,Berenguer,Athletic,4,,,,13.0,1
+4906,Round 8,finished,50786,finished,35171,Peio Canales,Athletic,3,The_National,The National,starter,2.0,1
+4906,Round 8,finished,50786,finished,24474,Robert Navarro,Athletic,4,,,,4.0,1
+4906,Round 8,finished,50786,finished,1995,Iñaki Williams,Athletic,4,,,,6.0,1
+4906,Round 8,finished,50786,finished,42572,Terzić,Athletic,5,The_National,The National,coach,3.0,1
+4906,Round 8,finished,50786,finished,12400,Vivian,Athletic,2,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4907,Round 9,finished,50791,finished,25677,Adama Traoré,Deportivo,4,,,,5.0,1
 4907,Round 9,finished,50791,finished,31989,Adrià Altimira,Deportivo,2,,,,2.0,1
 4907,Round 9,finished,50791,finished,41031,Loureiro,Deportivo,2,,,,3.0,1

@@ -1,17 +1,16 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-RaiFC,Raifc,Goalkeeper,Real Madrid,Courtois,76,0,6760000,0.0,Fit,15,5.1,37,5.3,39,4.9
-RaiFC,Raifc,Defender,Athletic,Laporte,59,0,3780000,30000.0,Fit,13,4.5,43,6.1,16,2.7
-RaiFC,Raifc,Defender,Rayo Vallecano,Pedrosa,51,0,2440000,-20000.0,Fit,12,4.3,30,5.0,21,3.5
-RaiFC,Raifc,Defender,Betis,Fran Garcia,50,0,3270000,-30000.0,Fit,13,3.8,25,4.2,25,3.6
-RaiFC,Raifc,Defender,Real Madrid,Rudiger,45,0,2110000,110000.0,Fit,6,7.5,16,5.3,29,9.7
-RaiFC,Raifc,Defender,Malaga,Murillo,8,0,1060000,20000.0,Fit,3,2.7,5,5.0,3,1.5
-RaiFC,Raifc,Midfielder/Forward,Atletico,Giuliano Simeone,99,0,9550000,80000.0,Fit,16,6.2,55,7.9,44,4.9
-RaiFC,Raifc,Midfielder,Villarreal,Pape Gueye,90,0,7450000,90000.0,Fit,14,6.4,35,5.8,55,6.9
-RaiFC,Raifc,Midfielder,Betis,Marc Roca,62,0,3500000,20000.0,Fit,12,5.2,30,6.0,32,4.6
-RaiFC,Raifc,Midfielder,Deportivo,Marc Casado,26,0,2650000,40000.0,Fit,7,3.7,8,4.0,18,3.6
-RaiFC,Raifc,Midfielder,Malaga,Cajuste,23,0,360000,40000.0,Fit,5,4.6,12,6.0,11,3.7
-RaiFC,Raifc,Forward,Racing,Zabiri,117,0,12000000,90000.0,One yellow card away from suspension,15,7.8,77,9.6,40,5.7
-RaiFC,Raifc,Forward,Alaves,Boye,86,0,4850000,0.0,Doubtful. Myofascial injury of the gracilis muscle.,13,6.6,67,9.6,19,3.2
-RaiFC,Raifc,Forward/Midfielder,Betis,Antony,65,0,6530000,30000.0,Fit,14,4.6,31,5.2,34,4.3
-RaiFC,Raifc,Forward,Athletic,Inaki Williams,62,0,5280000,20000.0,Fit,14,4.4,40,5.0,22,3.7
-RaiFC,Raifc,Coach,Villarreal,Inigo Perez,21,0,1140000,10000.0,Fit,15,1.4,10,1.4,11,1.4
+RaiFC,Raifc,Goalkeeper,Real Madrid,Courtois,76,0,6770000,10000.0,Fit,15,5.1,37,5.3,39,4.9
+RaiFC,Raifc,Defender,Athletic,Laporte,72,0,3800000,20000.0,Fit,14,5.1,43,6.1,29,4.1
+RaiFC,Raifc,Defender,Rayo Vallecano,Pedrosa,52,0,2420000,-20000.0,Fit,13,4.0,31,4.4,21,3.5
+RaiFC,Raifc,Defender,Betis,Fran Garcia,50,0,3260000,-10000.0,Fit,13,3.8,25,4.2,25,3.6
+RaiFC,Raifc,Defender,Real Madrid,Rudiger,45,0,2190000,80000.0,Fit,6,7.5,16,5.3,29,9.7
+RaiFC,Raifc,Midfielder/Forward,Atletico,Giuliano Simeone,99,0,9620000,70000.0,Fit,16,6.2,55,7.9,44,4.9
+RaiFC,Raifc,Midfielder,Villarreal,Pape Gueye,90,0,7520000,70000.0,Fit,14,6.4,35,5.8,55,6.9
+RaiFC,Raifc,Midfielder,Betis,Marc Roca,62,0,3510000,10000.0,Fit,12,5.2,30,6.0,32,4.6
+RaiFC,Raifc,Midfielder,Deportivo,Marc Casado,26,0,2690000,40000.0,Fit,7,3.7,8,4.0,18,3.6
+RaiFC,Raifc,Midfielder,Malaga,Cajuste,23,0,420000,60000.0,Fit,5,4.6,12,6.0,11,3.7
+RaiFC,Raifc,Forward,Racing,Zabiri,117,0,12110000,110000.0,One yellow card away from suspension,15,7.8,77,9.6,40,5.7
+RaiFC,Raifc,Forward,Alaves,Boye,86,0,4790000,-60000.0,Doubtful. Myofascial injury of the gracilis muscle.,13,6.6,67,9.6,19,3.2
+RaiFC,Raifc,Forward,Athletic,Inaki Williams,68,0,5290000,10000.0,Fit,15,4.5,40,5.0,28,4.0
+RaiFC,Raifc,Forward/Midfielder,Betis,Antony,65,0,6540000,10000.0,Injured. Hamstring strain. Estimated return: Undetermined.,14,4.6,31,5.2,34,4.3
+RaiFC,Raifc,Coach,Villarreal,Inigo Perez,21,0,1150000,10000.0,Fit,15,1.4,10,1.4,11,1.4

@@ -1,24 +1,24 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
 CD Numancia,Cd_Numancia,Goalkeeper,Levante,Ryan,75,0,2640000,0.0,Fit,15,5.0,23,3.3,52,6.5
-CD Numancia,Cd_Numancia,Goalkeeper,Osasuna,Sergio Herrera,38,0,1490000,20000.0,Fit,9,4.2,23,4.6,15,3.8
-CD Numancia,Cd_Numancia,Defender,Barcelona,Gerard Martin,85,0,5900000,50000.0,Fit,15,5.7,52,6.5,33,4.7
-CD Numancia,Cd_Numancia,Defender,Sevilla,Juan Iglesias,81,0,4550000,30000.0,One yellow card away from suspension,15,5.4,49,6.1,32,4.6
+CD Numancia,Cd_Numancia,Goalkeeper,Osasuna,Sergio Herrera,38,0,1520000,30000.0,Fit,9,4.2,23,4.6,15,3.8
+CD Numancia,Cd_Numancia,Defender,Barcelona,Gerard Martin,85,0,5980000,80000.0,Fit,15,5.7,52,6.5,33,4.7
+CD Numancia,Cd_Numancia,Defender,Sevilla,Juan Iglesias,81,0,4590000,40000.0,One yellow card away from suspension,15,5.4,49,6.1,32,4.6
 CD Numancia,Cd_Numancia,Defender,Atletico,Hancko,72,0,5600000,0.0,Fit,16,4.5,28,4.0,44,4.9
-CD Numancia,Cd_Numancia,Defender,Osasuna,Diego Rico,19,0,700000,30000.0,Fit,5,3.8,14,3.5,5,5.0
+CD Numancia,Cd_Numancia,Defender,Osasuna,Diego Rico,19,0,730000,30000.0,Fit,5,3.8,14,3.5,5,5.0
 CD Numancia,Cd_Numancia,Defender,Alaves,Facundo Garces,0,36,150000,0.0,Injured. Anterior cruciate ligament tear. Estimated return: Early June.,0,0.0,0,0.0,0,0.0
-CD Numancia,Cd_Numancia,Midfielder/Defender,Real Madrid,Valverde,82,0,13270000,40000.0,Fit,15,5.5,38,5.4,44,5.5
-CD Numancia,Cd_Numancia,Midfielder/Forward,Celta,Swedberg,49,0,1380000,60000.0,Fit,14,3.5,21,2.6,28,4.7
-CD Numancia,Cd_Numancia,Midfielder,Celta,Miguel Roman,44,0,1450000,0.0,Fit,7,6.3,31,7.8,13,4.3
-CD Numancia,Cd_Numancia,Midfielder/Forward,Osasuna,Aimar,31,0,3180000,60000.0,Fit,6,5.2,26,6.5,5,2.5
-CD Numancia,Cd_Numancia,Forward,Real Madrid,Diomande,110,0,18750000,30000.0,Fit,16,6.9,51,7.3,59,6.6
-CD Numancia,Cd_Numancia,Forward,Osasuna,Budimir,110,0,13000000,20000.0,Fit,15,7.3,62,7.8,48,6.9
-CD Numancia,Cd_Numancia,Forward/Defender/Midfielder,Athletic,Berenguer,100,0,7030000,10000.0,Fit,15,6.7,39,4.9,61,8.7
-CD Numancia,Cd_Numancia,Forward,Espanyol,Roberto Fernandez,97,0,7130000,50000.0,Fit,15,6.5,34,4.9,63,7.9
-CD Numancia,Cd_Numancia,Forward/Midfielder,Racing,Inigo Vicente,91,0,6450000,40000.0,One yellow card away from suspension,15,6.1,63,7.9,28,4.0
-CD Numancia,Cd_Numancia,Forward,Villarreal,Mikautadze,89,0,6960000,80000.0,Fit,15,5.9,36,5.1,53,6.6
-CD Numancia,Cd_Numancia,Forward,Malaga,Adrian Nino,75,0,6420000,-30000.0,Fit,11,6.8,39,7.8,36,6.0
-CD Numancia,Cd_Numancia,Forward/Midfielder,Racing,Iker Luque,43,0,2360000,10000.0,Fit,9,4.8,24,4.8,19,4.8
-CD Numancia,Cd_Numancia,Forward/Defender/Midfielder,Deportivo,David Mella,30,0,580000,30000.0,Fit,9,3.3,12,3.0,18,3.6
-CD Numancia,Cd_Numancia,Forward,Villarreal,Oluwaseyi,28,0,1290000,30000.0,Fit,10,2.8,14,2.3,14,3.5
-CD Numancia,Cd_Numancia,Forward/Midfielder,Atletico,Lookman,17,0,1570000,-20000.0,Injured. Moderate sprain in his left knee. Estimated return: Early January.,11,1.5,7,1.4,10,1.7
+CD Numancia,Cd_Numancia,Midfielder/Defender,Real Madrid,Valverde,82,0,13330000,60000.0,Fit,15,5.5,38,5.4,44,5.5
+CD Numancia,Cd_Numancia,Midfielder/Forward,Celta,Swedberg,49,0,1460000,80000.0,Fit,14,3.5,21,2.6,28,4.7
+CD Numancia,Cd_Numancia,Midfielder,Celta,Miguel Roman,44,0,1470000,20000.0,Fit,7,6.3,31,7.8,13,4.3
+CD Numancia,Cd_Numancia,Midfielder/Forward,Osasuna,Aimar,31,0,3260000,80000.0,Fit,6,5.2,26,6.5,5,2.5
+CD Numancia,Cd_Numancia,Forward,Real Madrid,Diomande,110,0,18800000,50000.0,Fit,16,6.9,51,7.3,59,6.6
+CD Numancia,Cd_Numancia,Forward,Osasuna,Budimir,110,0,13030000,30000.0,Fit,15,7.3,62,7.8,48,6.9
+CD Numancia,Cd_Numancia,Forward/Defender/Midfielder,Athletic,Berenguer,100,0,7090000,60000.0,Fit,15,6.7,39,4.9,61,8.7
+CD Numancia,Cd_Numancia,Forward,Espanyol,Roberto Fernandez,97,0,7210000,80000.0,Fit,15,6.5,34,4.9,63,7.9
+CD Numancia,Cd_Numancia,Forward/Midfielder,Racing,Inigo Vicente,91,0,6520000,70000.0,One yellow card away from suspension,15,6.1,63,7.9,28,4.0
+CD Numancia,Cd_Numancia,Forward,Villarreal,Mikautadze,89,0,7080000,120000.0,Fit,15,5.9,36,5.1,53,6.6
+CD Numancia,Cd_Numancia,Forward,Malaga,Adrian Nino,75,0,6320000,-100000.0,Fit,11,6.8,39,7.8,36,6.0
+CD Numancia,Cd_Numancia,Forward/Midfielder,Racing,Iker Luque,43,0,2380000,20000.0,Fit,9,4.8,24,4.8,19,4.8
+CD Numancia,Cd_Numancia,Forward/Defender/Midfielder,Deportivo,David Mella,30,0,610000,30000.0,Fit,9,3.3,12,3.0,18,3.6
+CD Numancia,Cd_Numancia,Forward,Villarreal,Oluwaseyi,28,0,1320000,30000.0,Fit,10,2.8,14,2.3,14,3.5
+CD Numancia,Cd_Numancia,Forward/Midfielder,Atletico,Lookman,17,0,1550000,-20000.0,Injured. Moderate sprain in his left knee. Estimated return: Early January.,11,1.5,7,1.4,10,1.7
 CD Numancia,Cd_Numancia,Forward/Midfielder,Sevilla,Alfon Gonzalez,11,0,150000,0.0,Injured. Torn cruciate ligament in the right knee. Estimated return: Mid-July.,5,2.2,6,2.0,5,2.5

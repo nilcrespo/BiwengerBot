@@ -357,8 +357,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4899,Round 1,finished,50714,finished,17056,Guruzeta,Athletic,4,Raifc,RaiFC,starter,2.0,1
 4899,Round 1,finished,50714,finished,42572,Terzić,Athletic,5,,,,0.0,1
 4899,Round 1,finished,50714,finished,8695,Areso,Athletic,2,The_National,The National,starter,,0
-4899,Round 1,finished,50714,finished,27996,Paredes,Athletic,2,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4899,Round 1,finished,50714,finished,1074,Yuri,Athletic,2,Freejulian,FreeJulian,reserve,,0
+4899,Round 1,finished,50714,finished,27996,Paredes,Athletic,2,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4900,Round 2,finished,50728,finished,33,Álvaro García,Rayo Vallecano,4,Raifc,RaiFC,starter,2.0,1
 4900,Round 2,finished,50728,finished,5352,Óscar Valentín,Rayo Vallecano,3,Minabo_De_Kiev,Minabo de Kiev,starter,3.0,1
 4900,Round 2,finished,50728,finished,22975,Cárdenas,Rayo Vallecano,1,,,,3.0,1
@@ -375,8 +375,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4900,Round 2,finished,50728,finished,18397,De Frutos,Rayo Vallecano,4,Minabo_De_Kiev,Minabo de Kiev,starter,4.0,1
 4900,Round 2,finished,50728,finished,17756,Camello,Rayo Vallecano,4,,,,12.0,1
 4900,Round 2,finished,50728,finished,41088,San José,Rayo Vallecano,5,,,,1.0,1
-4900,Round 2,finished,50728,finished,37450,Alemão,Rayo Vallecano,4,The_National,The National,reserve,,0
 4900,Round 2,finished,50728,finished,21063,Balliu,Rayo Vallecano,2,Manchester_Tity,Manchester Tity,reserve,,0
+4900,Round 2,finished,50728,finished,37450,Alemão,Rayo Vallecano,4,The_National,The National,reserve,,0
 4900,Round 2,finished,50728,finished,1876,Denis Suárez,Alavés,3,,,,4.0,1
 4900,Round 2,finished,50728,finished,5697,Mariano,Alavés,4,,,,12.0,1
 4900,Round 2,finished,50728,finished,10157,Aleñá,Alavés,3,,,,3.0,1
@@ -536,8 +536,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4900,Round 2,finished,50722,finished,31027,Arda Güler,Real Madrid,3,,,,10.0,1
 4900,Round 2,finished,50722,finished,19577,Mbappé,Real Madrid,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,4.0,1
 4900,Round 2,finished,50722,finished,41386,Mourinho,Real Madrid,5,,,,3.0,1
-4900,Round 2,finished,50722,finished,129,Brahim,Real Madrid,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4900,Round 2,finished,50722,finished,26048,Tchouameni,Real Madrid,3,Freejulian,FreeJulian,starter,,0
+4900,Round 2,finished,50722,finished,129,Brahim,Real Madrid,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4900,Round 2,finished,50719,finished,1676,Giménez,Atlético,2,,,,3.0,1
 4900,Round 2,finished,50719,finished,2600,Marcos Llorente,Atlético,2,The_National,The National,starter,5.0,1
 4900,Round 2,finished,50719,finished,19547,Baena,Atlético,3,,,,2.0,1
@@ -851,8 +851,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4901,Round 3,finished,50737,finished,42327,Calatrava,Espanyol,3,General_Hansi_Topete,"General ""Hansi” Topete",starter,2.0,1
 4901,Round 3,finished,50737,finished,35678,Roberto Fernández,Espanyol,4,,,,10.0,1
 4901,Round 3,finished,50737,finished,33789,Manolo González,Espanyol,5,,,,0.0,1
-4901,Round 3,finished,50737,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4901,Round 3,finished,50737,finished,38517,Riedel,Espanyol,2,Freejulian,FreeJulian,reserve,,0
+4901,Round 3,finished,50737,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4901,Round 3,finished,50738,finished,23842,Alfon González,Sevilla,4,,,,2.0,1
 4901,Round 3,finished,50738,finished,32363,Isaac Romero,Sevilla,4,,,,2.0,1
 4901,Round 3,finished,50738,finished,33531,Ejuke,Sevilla,4,Locombia_Fc,Locombia FC,starter,7.0,1
@@ -1229,9 +1229,9 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4904,Round 6,finished,50760,finished,39941,Lookman,Atlético,4,Hernan_Krezzpo,Hernan Krezzpo,starter,3.0,1
 4904,Round 6,finished,50760,finished,43263,Jonathan David,Atlético,4,,,,13.0,1
 4904,Round 6,finished,50760,finished,19501,Simeone,Atlético,5,,,,3.0,1
+4904,Round 6,finished,50760,finished,37724,Mendoza,Atlético,3,Manchester_Tity,Manchester Tity,starter,,0
 4904,Round 6,finished,50760,finished,34805,Musso,Atlético,1,The_National,The National,reserve,,0
 4904,Round 6,finished,50760,finished,34557,Julián Alvarez,Atlético,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4904,Round 6,finished,50760,finished,37724,Mendoza,Atlético,3,Manchester_Tity,Manchester Tity,starter,,0
 4904,Round 6,finished,50760,finished,24576,Sørloth,Atlético,4,Patsi_FC,Patsi F.C,starter,,0
 4904,Round 6,finished,50760,finished,29184,Barrios,Atlético,3,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4904,Round 6,finished,50760,finished,1602,Rubén García,Osasuna,3,,,,2.0,1
@@ -1506,8 +1506,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4902,Round 4,finished,50739,finished,19547,Baena,Atlético,3,,,,3.0,1
 4902,Round 4,finished,50739,finished,17687,Kang-in Lee,Atlético,3,Locombia_Fc,Locombia FC,starter,2.0,1
 4902,Round 4,finished,50739,finished,19501,Simeone,Atlético,5,,,,0.0,1
-4902,Round 4,finished,50739,finished,34805,Musso,Atlético,1,The_National,The National,reserve,,0
 4902,Round 4,finished,50739,finished,37724,Mendoza,Atlético,3,Manchester_Tity,Manchester Tity,starter,,0
+4902,Round 4,finished,50739,finished,34805,Musso,Atlético,1,The_National,The National,reserve,,0
 4902,Round 4,finished,50739,finished,24576,Sørloth,Atlético,4,Patsi_FC,Patsi F.C,reserve,,0
 4902,Round 4,finished,50745,finished,21063,Balliu,Rayo Vallecano,2,,,,4.0,1
 4902,Round 4,finished,50745,finished,27995,Fran Pérez,Rayo Vallecano,4,,,,-4.0,1
@@ -1702,8 +1702,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4902,Round 4,finished,50742,finished,42327,Calatrava,Espanyol,3,General_Hansi_Topete,"General ""Hansi” Topete",starter,5.0,1
 4902,Round 4,finished,50742,finished,35678,Roberto Fernández,Espanyol,4,,,,3.0,1
 4902,Round 4,finished,50742,finished,33789,Manolo González,Espanyol,5,,,,1.0,1
-4902,Round 4,finished,50742,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4902,Round 4,finished,50742,finished,30334,Fortuño,Espanyol,1,Manchester_Tity,Manchester Tity,reserve,,0
+4902,Round 4,finished,50742,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4902,Round 4,finished,50742,finished,26299,Manu Bueno,Sevilla,3,,,,2.0,1
 4902,Round 4,finished,50742,finished,27960,Carmona,Sevilla,2,,,,4.0,1
 4902,Round 4,finished,50742,finished,38072,Castrín,Sevilla,2,Patsi_FC,Patsi F.C,starter,2.0,1
@@ -1898,8 +1898,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4903,Round 5,finished,50750,finished,37644,Marcos Fernández,Espanyol,4,,,,6.0,1
 4903,Round 5,finished,50750,finished,35678,Roberto Fernández,Espanyol,4,,,,16.0,1
 4903,Round 5,finished,50750,finished,33789,Manolo González,Espanyol,5,,,,3.0,1
-4903,Round 5,finished,50750,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4903,Round 5,finished,50750,finished,30334,Fortuño,Espanyol,1,Manchester_Tity,Manchester Tity,reserve,,0
+4903,Round 5,finished,50750,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4903,Round 5,finished,50751,finished,897,Berenguer,Athletic,4,,,,5.0,1
 4903,Round 5,finished,50751,finished,30210,Jauregizar,Athletic,3,,,,4.0,1
 4903,Round 5,finished,50751,finished,33938,Sannadi,Athletic,4,,,,2.0,1
@@ -2543,8 +2543,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4906,Round 8,finished,50784,finished,38308,Dolan,Espanyol,4,,,,5.0,1
 4906,Round 8,finished,50784,finished,35678,Roberto Fernández,Espanyol,4,Cd_Numancia,CD Numancia,starter,3.0,1
 4906,Round 8,finished,50784,finished,33789,Manolo González,Espanyol,5,,,,1.0,1
-4906,Round 8,finished,50784,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4906,Round 8,finished,50784,finished,9090,Dmitrovic,Espanyol,1,Manchester_Tity,Manchester Tity,starter,,0
+4906,Round 8,finished,50784,finished,16317,Puado,Espanyol,4,Raifc,RaiFC,reserve,,0
 4906,Round 8,finished,50779,finished,5697,Mariano,Alavés,4,,,,-1.0,1
 4906,Round 8,finished,50779,finished,17369,Guevara,Alavés,3,,,,2.0,1
 4906,Round 8,finished,50779,finished,30507,Benavidez,Alavés,3,,,,3.0,1
@@ -2829,8 +2829,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4906,Round 8,finished,50783,finished,39350,Sierra,Sevilla,4,Cd_Numancia,CD Numancia,starter,6.0,1
 4906,Round 8,finished,50783,finished,41807,Robbie Ure,Sevilla,4,,,,15.0,1
 4906,Round 8,finished,50783,finished,21854,Luis García,Sevilla,5,Hernan_Krezzpo,Hernan Krezzpo,coach,1.0,1
-4906,Round 8,finished,50783,finished,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4906,Round 8,finished,50783,finished,43264,Stassin,Sevilla,4,Manchester_Tity,Manchester Tity,starter,,0
+4906,Round 8,finished,50783,finished,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4906,Round 8,finished,50786,finished,5069,Isi Palazón,Rayo Vallecano,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,4.0,1
 4906,Round 8,finished,50786,finished,24336,Nteka,Rayo Vallecano,4,,,,1.0,1
 4906,Round 8,finished,50786,finished,26276,Ratiu,Rayo Vallecano,2,Locombia_Fc,Locombia FC,starter,3.0,1
@@ -3548,8 +3548,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4908,Round 10,finished,50799,finished,19577,Mbappé,Real Madrid,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,15.0,1
 4908,Round 10,finished,50799,finished,41386,Mourinho,Real Madrid,5,,,,3.0,1
 4908,Round 10,finished,50799,finished,18173,Militão,Real Madrid,2,Locombia_Fc,Locombia FC,reserve,,0
-4908,Round 10,finished,50799,finished,33796,Endrick,Real Madrid,4,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4908,Round 10,finished,50799,finished,16738,Courtois,Real Madrid,1,Raifc,RaiFC,starter,,0
+4908,Round 10,finished,50799,finished,33796,Endrick,Real Madrid,4,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4908,Round 10,finished,50807,finished,26299,Manu Bueno,Sevilla,3,,,,5.0,1
 4908,Round 10,finished,50807,finished,27960,Carmona,Sevilla,2,,,,2.0,1
 4908,Round 10,finished,50807,finished,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,3.0,1
@@ -4284,8 +4284,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4910,Round 12,finished,50819,finished,26271,Yamal,Barcelona,4,Manchester_Tity,Manchester Tity,starter,8.0,1
 4910,Round 12,finished,50819,finished,26930,Raphinha,Barcelona,4,The_National,The National,starter,1.0,1
 4910,Round 12,finished,50819,finished,19244,Hansi Flick,Barcelona,5,General_Hansi_Topete,"General ""Hansi” Topete",coach,3.0,1
-4910,Round 12,finished,50819,finished,42517,Gabriel Jesus,Barcelona,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4910,Round 12,finished,50819,finished,429,Rodri,Barcelona,3,Freejulian,FreeJulian,starter,,0
+4910,Round 12,finished,50819,finished,42517,Gabriel Jesus,Barcelona,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4911,Round 13,finished,50830,finished,2055,De Galarreta,Athletic,3,,,,3.0,1
 4911,Round 13,finished,50830,finished,24474,Robert Navarro,Athletic,4,,,,2.0,1
 4911,Round 13,finished,50830,finished,38449,Rego,Athletic,3,,,,2.0,1
@@ -4481,9 +4481,9 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4911,Round 13,finished,50831,finished,26930,Raphinha,Barcelona,4,The_National,The National,starter,4.0,1
 4911,Round 13,finished,50831,finished,26271,Yamal,Barcelona,4,Manchester_Tity,Manchester Tity,starter,10.0,1
 4911,Round 13,finished,50831,finished,19244,Hansi Flick,Barcelona,5,General_Hansi_Topete,"General ""Hansi” Topete",coach,3.0,1
-4911,Round 13,finished,50831,finished,26678,Christensen,Barcelona,2,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4911,Round 13,finished,50831,finished,37817,Bisiwu,Barcelona,4,Manchester_Tity,Manchester Tity,reserve,,0
 4911,Round 13,finished,50831,finished,32440,Cubarsí,Barcelona,2,Freejulian,FreeJulian,starter,,0
+4911,Round 13,finished,50831,finished,26678,Christensen,Barcelona,2,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4911,Round 13,finished,50831,finished,2001,Ayoze,Villarreal,4,,,,2.0,1
 4911,Round 13,finished,50831,finished,30493,Sergi Cardona,Villarreal,2,,,,3.0,1
 4911,Round 13,finished,50831,finished,31018,Santiago Mouriño,Villarreal,2,,,,2.0,1
@@ -5063,8 +5063,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4921,Round 23,finished,50929,pending,12494,Boyé,Alavés,4,Raifc,RaiFC,reserve,,0
 4921,Round 23,finished,50929,pending,25384,Tenaglia,Alavés,2,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4921,Round 23,finished,50929,pending,41609,Valentini,Alavés,2,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4921,Round 23,finished,50929,pending,3159,Jutglà,Celta,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50929,pending,31321,Starfelt,Celta,2,Freejulian,FreeJulian,starter,,0
+4921,Round 23,finished,50929,pending,3159,Jutglà,Celta,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50929,pending,43269,Cáceres,Celta,2,Hernan_Krezzpo,Hernan Krezzpo,reserve,,0
 4921,Round 23,finished,50929,pending,10117,Iván Villar,Celta,1,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
 4921,Round 23,finished,50930,pending,12400,Vivian,Athletic,2,Locombia_Fc,Locombia FC,starter,,0
@@ -5081,39 +5081,39 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4921,Round 23,finished,50930,pending,18256,Barja,Osasuna,3,Hernan_Krezzpo,Hernan Krezzpo,reserve,,0
 4921,Round 23,finished,50930,pending,1462,Moi Gómez,Osasuna,3,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4921,Round 23,finished,50931,pending,19614,Natan,Betis,2,Cd_Numancia,CD Numancia,starter,,0
+4921,Round 23,finished,50931,pending,19141,Ruibal,Betis,3,Manchester_Tity,Manchester Tity,reserve,,0
 4921,Round 23,finished,50931,pending,1125,Bartra,Betis,2,The_National,The National,starter,,0
 4921,Round 23,finished,50931,pending,5220,Fran García,Betis,2,Raifc,RaiFC,starter,,0
 4921,Round 23,finished,50931,pending,35770,Antony,Betis,4,Raifc,RaiFC,starter,,0
 4921,Round 23,finished,50931,pending,5807,Marc Roca,Betis,3,Raifc,RaiFC,starter,,0
-4921,Round 23,finished,50931,pending,19141,Ruibal,Betis,3,Manchester_Tity,Manchester Tity,reserve,,0
 4921,Round 23,finished,50931,pending,1249,Isco,Betis,3,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
 4921,Round 23,finished,50931,pending,25127,Ez Abde,Betis,4,Patsi_FC,Patsi F.C,starter,,0
 4921,Round 23,finished,50931,pending,10276,Cucho,Betis,4,Patsi_FC,Patsi F.C,starter,,0
 4921,Round 23,finished,50931,pending,11686,Lo Celso,Betis,3,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
 4921,Round 23,finished,50931,pending,23840,Juan Iglesias,Sevilla,2,Cd_Numancia,CD Numancia,starter,,0
-4921,Round 23,finished,50931,pending,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50931,pending,32363,Isaac Romero,Sevilla,4,Freejulian,FreeJulian,reserve,,0
+4921,Round 23,finished,50931,pending,35615,Rubén Vargas,Sevilla,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50931,pending,38194,Suazo,Sevilla,2,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
 4921,Round 23,finished,50931,pending,32338,Agoumé,Sevilla,3,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
 4921,Round 23,finished,50931,pending,43262,Félix Correia,Sevilla,4,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
 4921,Round 23,finished,50931,pending,28115,Kike Salas,Sevilla,2,Patsi_FC,Patsi F.C,reserve,,0
-4921,Round 23,finished,50932,pending,14630,Leo Román,Deportivo,1,The_National,The National,starter,,0
-4921,Round 23,finished,50932,pending,41031,Loureiro,Deportivo,2,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
-4921,Round 23,finished,50932,pending,25677,Adama Traoré,Deportivo,4,Raifc,RaiFC,reserve,,0
 4921,Round 23,finished,50932,pending,41072,Mario Soriano,Deportivo,3,Manchester_Tity,Manchester Tity,starter,,0
+4921,Round 23,finished,50932,pending,14630,Leo Román,Deportivo,1,The_National,The National,starter,,0
 4921,Round 23,finished,50932,pending,42569,Hidalgo,Deportivo,5,Freejulian,FreeJulian,coach,,0
+4921,Round 23,finished,50932,pending,25677,Adama Traoré,Deportivo,4,Raifc,RaiFC,reserve,,0
+4921,Round 23,finished,50932,pending,41031,Loureiro,Deportivo,2,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4921,Round 23,finished,50932,pending,42425,Amatucci,Deportivo,3,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
 4921,Round 23,finished,50932,pending,25769,Aubameyang,Deportivo,4,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
 4921,Round 23,finished,50932,pending,41082,Yeremay,Deportivo,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4921,Round 23,finished,50932,pending,35706,Adrián Niño,Málaga,4,Cd_Numancia,CD Numancia,reserve,,0
 4921,Round 23,finished,50932,pending,41091,Carlos López,Málaga,1,Hernan_Krezzpo,Hernan Krezzpo,reserve,,0
-4921,Round 23,finished,50933,pending,1760,Chust,Elche,2,The_National,The National,starter,,0
-4921,Round 23,finished,50933,pending,20969,Germán Valera,Elche,3,The_National,The National,starter,,0
-4921,Round 23,finished,50933,pending,38422,Redondo,Elche,3,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
-4921,Round 23,finished,50933,pending,43268,Revivo,Elche,2,Raifc,RaiFC,starter,,0
 4921,Round 23,finished,50933,pending,12734,Javi Morcillo,Elche,3,Manchester_Tity,Manchester Tity,starter,,0
 4921,Round 23,finished,50933,pending,39874,Cepeda,Elche,4,Manchester_Tity,Manchester Tity,starter,,0
+4921,Round 23,finished,50933,pending,1760,Chust,Elche,2,The_National,The National,starter,,0
+4921,Round 23,finished,50933,pending,20969,Germán Valera,Elche,3,The_National,The National,starter,,0
 4921,Round 23,finished,50933,pending,21132,Fer Niño,Elche,4,Freejulian,FreeJulian,starter,,0
+4921,Round 23,finished,50933,pending,43268,Revivo,Elche,2,Raifc,RaiFC,starter,,0
+4921,Round 23,finished,50933,pending,38422,Redondo,Elche,3,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4921,Round 23,finished,50933,pending,2184,Ryan,Levante,1,Cd_Numancia,CD Numancia,starter,,0
 4921,Round 23,finished,50933,pending,37488,Requena,Levante,3,Manchester_Tity,Manchester Tity,reserve,,0
 4921,Round 23,finished,50933,pending,17937,Iván Romero,Levante,4,Freejulian,FreeJulian,starter,,0
@@ -5123,11 +5123,11 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4921,Round 23,finished,50934,pending,38517,Riedel,Espanyol,2,Locombia_Fc,Locombia FC,starter,,0
 4921,Round 23,finished,50934,pending,35678,Roberto Fernández,Espanyol,4,Cd_Numancia,CD Numancia,starter,,0
 4921,Round 23,finished,50934,pending,43458,Alejandro Santiago,Espanyol,4,Cd_Numancia,CD Numancia,reserve,,0
-4921,Round 23,finished,50934,pending,42390,Hartman,Espanyol,2,The_National,The National,starter,,0
-4921,Round 23,finished,50934,pending,28103,El Hilali,Espanyol,2,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50934,pending,30334,Fortuño,Espanyol,1,Manchester_Tity,Manchester Tity,starter,,0
 4921,Round 23,finished,50934,pending,17148,Pol Lozano,Espanyol,3,Manchester_Tity,Manchester Tity,starter,,0
 4921,Round 23,finished,50934,pending,38308,Dolan,Espanyol,4,Manchester_Tity,Manchester Tity,starter,,0
+4921,Round 23,finished,50934,pending,42390,Hartman,Espanyol,2,The_National,The National,starter,,0
+4921,Round 23,finished,50934,pending,28103,El Hilali,Espanyol,2,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50934,pending,38236,Eder Sarabia,Espanyol,5,Hernan_Krezzpo,Hernan Krezzpo,coach,,0
 4921,Round 23,finished,50934,pending,11800,Cabrera,Espanyol,2,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
 4921,Round 23,finished,50934,pending,19862,Expósito,Espanyol,3,Patsi_FC,Patsi F.C,starter,,0
@@ -5135,14 +5135,14 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4921,Round 23,finished,50934,pending,9047,Pere Milla,Espanyol,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4921,Round 23,finished,50934,pending,26276,Ratiu,Rayo Vallecano,2,Locombia_Fc,Locombia FC,starter,,0
 4921,Round 23,finished,50934,pending,1969,Unai López,Rayo Vallecano,3,The_National,The National,reserve,,0
+4921,Round 23,finished,50934,pending,16889,Pedrosa,Rayo Vallecano,2,Raifc,RaiFC,reserve,,0
 4921,Round 23,finished,50934,pending,2476,Lejeune,Rayo Vallecano,2,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50934,pending,5069,Isi Palazón,Rayo Vallecano,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4921,Round 23,finished,50934,pending,16889,Pedrosa,Rayo Vallecano,2,Raifc,RaiFC,reserve,,0
 4921,Round 23,finished,50934,pending,43282,Audero,Rayo Vallecano,1,Patsi_FC,Patsi F.C,starter,,0
 4921,Round 23,finished,50934,pending,18397,De Frutos,Rayo Vallecano,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4921,Round 23,finished,50936,pending,9045,Enes Ünal,Getafe,4,The_National,The National,starter,,0
-4921,Round 23,finished,50936,pending,91,Mayoral,Getafe,4,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4921,Round 23,finished,50936,pending,26131,Andrés García,Getafe,2,Freejulian,FreeJulian,reserve,,0
+4921,Round 23,finished,50936,pending,91,Mayoral,Getafe,4,General_Hansi_Topete,"General ""Hansi” Topete",reserve,,0
 4921,Round 23,finished,50936,pending,42726,Francho,Getafe,3,Hernan_Krezzpo,Hernan Krezzpo,reserve,,0
 4921,Round 23,finished,50936,pending,26092,Terrats,Getafe,3,Patsi_FC,Patsi F.C,reserve,,0
 4921,Round 23,finished,50936,pending,11,David Soria,Getafe,1,Minabo_De_Kiev,Minabo de Kiev,starter,,0
@@ -5151,24 +5151,24 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4921,Round 23,finished,50936,pending,30495,Moleiro,Villarreal,3,Locombia_Fc,Locombia FC,starter,,0
 4921,Round 23,finished,50936,pending,34717,Logan Costa,Villarreal,2,Locombia_Fc,Locombia FC,reserve,,0
 4921,Round 23,finished,50936,pending,2001,Ayoze,Villarreal,4,The_National,The National,reserve,,0
+4921,Round 23,finished,50936,pending,9480,Comesaña,Villarreal,3,Freejulian,FreeJulian,starter,,0
 4921,Round 23,finished,50936,pending,26780,Íñigo Pérez,Villarreal,5,Raifc,RaiFC,coach,,0
 4921,Round 23,finished,50936,pending,30081,Pape Gueye,Villarreal,3,Raifc,RaiFC,starter,,0
-4921,Round 23,finished,50936,pending,9480,Comesaña,Villarreal,3,Freejulian,FreeJulian,starter,,0
 4921,Round 23,finished,50936,pending,26566,Carlos Romero,Villarreal,2,Patsi_FC,Patsi F.C,starter,,0
 4921,Round 23,finished,50936,pending,35344,Buchanan,Villarreal,3,Patsi_FC,Patsi F.C,starter,,0
 4921,Round 23,finished,50936,pending,39357,Maciá,Villarreal,3,Patsi_FC,Patsi F.C,reserve,,0
 4921,Round 23,finished,50936,pending,39901,Freeman,Villarreal,2,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4921,Round 23,finished,50938,pending,17442,Rioja,Valencia,4,Locombia_Fc,Locombia FC,reserve,,0
-4921,Round 23,finished,50938,pending,30123,Javi Guerra,Valencia,3,The_National,The National,starter,,0
 4921,Round 23,finished,50938,pending,12221,Pepelu,Valencia,3,Manchester_Tity,Manchester Tity,starter,,0
+4921,Round 23,finished,50938,pending,30123,Javi Guerra,Valencia,3,The_National,The National,starter,,0
 4921,Round 23,finished,50938,pending,11677,Dimitrievski,Valencia,1,Freejulian,FreeJulian,starter,,0
 4921,Round 23,finished,50938,pending,26592,Tárrega,Valencia,2,Patsi_FC,Patsi F.C,starter,,0
 4921,Round 23,finished,50938,pending,6259,Hugo Duro,Valencia,4,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
 4921,Round 23,finished,50938,pending,42570,José Alberto López,Racing,5,Cd_Numancia,CD Numancia,coach,,0
 4921,Round 23,finished,50938,pending,18564,Iñigo Vicente,Racing,4,Cd_Numancia,CD Numancia,starter,,0
-4921,Round 23,finished,50938,pending,4753,Andrés Martín,Racing,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4921,Round 23,finished,50938,pending,42610,Zabiri,Racing,4,Raifc,RaiFC,starter,,0
 4921,Round 23,finished,50938,pending,33871,Pedro Felipe,Racing,2,Freejulian,FreeJulian,starter,,0
+4921,Round 23,finished,50938,pending,42610,Zabiri,Racing,4,Raifc,RaiFC,starter,,0
+4921,Round 23,finished,50938,pending,4753,Andrés Martín,Racing,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4921,Round 23,finished,50938,pending,41264,Mantilla,Racing,2,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
 4913,Round 15,finished,50849,finished,5697,Mariano,Alavés,4,,,,3.0,1
 4913,Round 15,finished,50849,finished,17369,Guevara,Alavés,3,,,,3.0,1

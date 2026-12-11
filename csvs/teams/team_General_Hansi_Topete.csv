@@ -1,24 +1,24 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-"General ""Hansi” Topete",General_Hansi_Topete,Goalkeeper,Barcelona,Joan Garcia,73,0,5650000,10000.0,Fit,15,4.9,32,3.6,41,6.8
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Real Madrid,Konate,63,0,5440000,-30000.0,One yellow card away from suspension,13,4.8,27,4.5,36,5.1
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Lejeune,50,0,4030000,40000.0,Fit,15,3.3,30,3.8,20,2.9
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Espart,49,0,2280000,-10000.0,Injured. Syndesmosis injury to the right ankle. Estimated return: Early January.,8,6.1,21,5.3,28,7.0
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Deportivo,Loureiro,45,0,1600000,30000.0,Fit,11,4.1,21,4.2,24,4.0
-"General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Valencia,Gaya,37,0,1410000,0.0,Fit,12,3.1,16,2.3,21,4.2
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Valencia,Copete,31,0,2520000,150000.0,Fit,3,10.3,6,6.0,25,12.5
+"General ""Hansi” Topete",General_Hansi_Topete,Goalkeeper,Barcelona,Joan Garcia,73,0,5670000,20000.0,Fit,15,4.9,32,3.6,41,6.8
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Real Madrid,Konate,63,0,5440000,0.0,One yellow card away from suspension,13,4.8,27,4.5,36,5.1
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Lejeune,50,0,4090000,60000.0,Fit,15,3.3,30,3.8,20,2.9
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Espart,49,0,2270000,-10000.0,Injured. Syndesmosis injury to the right ankle. Estimated return: Early January.,8,6.1,21,5.3,28,7.0
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Deportivo,Loureiro,45,0,1640000,40000.0,Fit,11,4.1,21,4.2,24,4.0
+"General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Valencia,Gaya,37,0,1420000,10000.0,Fit,12,3.1,16,2.3,21,4.2
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Valencia,Copete,31,0,2680000,160000.0,Fit,3,10.3,6,6.0,25,12.5
 "General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Villarreal,Foyth,27,0,1570000,0.0,Fit,6,4.5,5,5.0,22,4.4
 "General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Luiz Felipe,0,29,150000,0.0,Injured. Torn anterior cruciate ligament in his right knee. Estimated return: Mid-July.,0,0.0,0,0.0,0,0.0
 "General ""Hansi” Topete",General_Hansi_Topete,Defender,Athletic,Egiluz,0,0,150000,0.0,Injured. Rupture of the anterior cruciate ligament of the right knee. Estimated return: Indefinite return.,0,0.0,0,0.0,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Real Sociedad,Soler,62,0,4260000,-100000.0,Fit,14,4.4,25,3.6,37,5.3
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Betis,Ceballos,40,0,2640000,40000.0,Injured. Muscle soreness. Estimated return: Mid-December.,9,4.4,13,3.3,27,5.4
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder/Defender,Elche,Redondo,35,0,1390000,-10000.0,One yellow card away from suspension,12,2.9,8,1.6,27,3.9
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Mbappe,149,0,26720000,10000.0,Fit,16,9.3,86,12.3,63,7.0
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Atletico,Julian Alvarez,69,0,12580000,40000.0,Fit,12,5.8,24,4.8,45,6.4
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Celta,Jutgla,52,0,1860000,-30000.0,Fit,13,4.0,43,6.1,9,1.5
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Rayo Vallecano,Isi Palazon,39,0,2680000,60000.0,Fit,10,3.9,21,3.5,18,4.5
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Sevilla,Ruben Vargas,35,0,2170000,240000.0,Fit,8,4.4,24,4.8,11,3.7
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Racing,Andres Martin,19,0,1330000,-20000.0,Injured. Hamstring tear in the left thigh. Estimated return: Late December.,6,3.2,19,4.8,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Getafe,Mayoral,6,0,310000,-10000.0,Fit,5,1.2,2,0.7,4,2.0
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Real Sociedad,Soler,62,0,4200000,-60000.0,Fit,14,4.4,25,3.6,37,5.3
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Betis,Ceballos,40,0,2680000,40000.0,Injured. Muscle soreness. Estimated return: Mid-December.,9,4.4,13,3.3,27,5.4
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder/Defender,Elche,Redondo,35,0,1380000,-10000.0,One yellow card away from suspension,12,2.9,8,1.6,27,3.9
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Mbappe,149,0,26790000,70000.0,Fit,16,9.3,86,12.3,63,7.0
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Atletico,Julian Alvarez,69,0,12640000,60000.0,Fit,12,5.8,24,4.8,45,6.4
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Celta,Jutgla,52,0,1840000,-20000.0,Fit,13,4.0,43,6.1,9,1.5
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Rayo Vallecano,Isi Palazon,39,0,2730000,50000.0,Fit,10,3.9,21,3.5,18,4.5
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Sevilla,Ruben Vargas,35,0,2500000,330000.0,Fit,8,4.4,24,4.8,11,3.7
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Racing,Andres Martin,19,0,1320000,-10000.0,Injured. Hamstring tear in the left thigh. Estimated return: Late December.,6,3.2,19,4.8,0,0.0
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Getafe,Mayoral,6,0,300000,-10000.0,Fit,5,1.2,2,0.7,4,2.0
 "General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Rodrygo,0,67,560000,0.0,Injured. Torn anterior cruciate ligament and torn lateral meniscus in the right leg. Estimated return: Early January.,0,0.0,0,0.0,0,0.0
 "General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Valencia,Sergi Canos,0,0,150000,0.0,Injured. Cruciate ligament injury. Estimated return: Undetermined.,0,0.0,0,0.0,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Coach,Barcelona,Hansi Flick,45,0,4500000,10000.0,Fit,16,2.8,24,2.7,21,3.0
+"General ""Hansi” Topete",General_Hansi_Topete,Coach,Barcelona,Hansi Flick,45,0,4520000,20000.0,Fit,16,2.8,24,2.7,21,3.0

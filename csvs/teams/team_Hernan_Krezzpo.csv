@@ -1,17 +1,17 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Athletic,Unai Simon,72,0,3640000,-30000.0,Fit,15,4.8,33,4.1,39,5.6
+Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Athletic,Unai Simon,72,0,3640000,0.0,Fit,15,4.8,33,4.1,39,5.6
 Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Barcelona,Livakovic,5,0,390000,0.0,Fit,1,5.0,0,0.0,5,5.0
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,De La Fuente,79,0,3960000,10000.0,One yellow card away from suspension,13,6.1,41,6.8,38,5.4
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Sevilla,Suazo,72,0,3460000,40000.0,Fit,15,4.8,46,5.8,26,3.7
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Espanyol,Cabrera,60,0,4970000,10000.0,Fit,11,5.5,23,4.6,37,6.2
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Athletic,Yuri,54,0,2620000,0.0,Fit,13,4.2,32,4.0,22,4.4
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,Marc Santos,22,0,690000,30000.0,Fit,6,3.7,13,4.3,9,3.0
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Barcelona,Pedri,115,0,16650000,-250000.0,Injured. Minor muscle strain in the adductor. Estimated return: Mid-December.,16,7.2,63,7.0,52,7.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Betis,Isco,91,0,13760000,90000.0,Fit,14,6.5,46,7.7,45,5.6
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Sevilla,Agoume,79,0,4120000,30000.0,One yellow card away from suspension,15,5.3,41,5.1,38,5.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Defender,Rayo Vallecano,Pathe Ciss,53,0,2580000,40000.0,Fit,14,3.8,28,4.0,25,3.6
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,De La Fuente,79,0,3980000,20000.0,One yellow card away from suspension,13,6.1,41,6.8,38,5.4
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Sevilla,Suazo,72,0,3520000,60000.0,Fit,15,4.8,46,5.8,26,3.7
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Espanyol,Cabrera,60,0,4990000,20000.0,Fit,11,5.5,23,4.6,37,6.2
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Athletic,Yuri,54,0,2610000,-10000.0,Fit,13,4.2,32,4.0,22,4.4
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,Marc Santos,22,0,720000,30000.0,Fit,6,3.7,13,4.3,9,3.0
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Barcelona,Pedri,115,0,16470000,-180000.0,Injured. Minor muscle strain in the adductor. Estimated return: Mid-December.,16,7.2,63,7.0,52,7.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Betis,Isco,91,0,13900000,140000.0,Fit,14,6.5,46,7.7,45,5.6
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Sevilla,Agoume,79,0,4170000,50000.0,One yellow card away from suspension,15,5.3,41,5.1,38,5.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Defender,Rayo Vallecano,Pathe Ciss,53,0,2620000,40000.0,Fit,14,3.8,28,4.0,25,3.6
 Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Forward,Osasuna,Barja,32,0,430000,0.0,One yellow card away from suspension,11,2.9,18,2.6,14,3.5
-Hernan Krezzpo,Hernan_Krezzpo,Forward,Deportivo,Aubameyang,106,0,13360000,130000.0,Fit,12,8.8,48,8.0,58,9.7
-Hernan Krezzpo,Hernan_Krezzpo,Forward,Rayo Vallecano,Camello,104,0,8050000,10000.0,Fit,14,7.4,52,7.4,52,7.4
-Hernan Krezzpo,Hernan_Krezzpo,Forward/Midfielder,Sevilla,Felix Correia,62,0,5220000,20000.0,Fit,11,5.6,35,5.8,27,5.4
+Hernan Krezzpo,Hernan_Krezzpo,Forward,Deportivo,Aubameyang,106,0,13560000,200000.0,Fit,12,8.8,48,8.0,58,9.7
+Hernan Krezzpo,Hernan_Krezzpo,Forward,Rayo Vallecano,Camello,104,0,8090000,40000.0,Fit,14,7.4,52,7.4,52,7.4
+Hernan Krezzpo,Hernan_Krezzpo,Forward/Midfielder,Sevilla,Felix Correia,62,0,5260000,40000.0,Fit,11,5.6,35,5.8,27,5.4
 Hernan Krezzpo,Hernan_Krezzpo,Coach,Espanyol,Eder Sarabia,9,0,670000,0.0,Fit,5,1.8,2,1.0,7,2.3

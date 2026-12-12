@@ -1,21 +1,21 @@
 position,club,name,price,change,status,owner,last_sale,recent_pts,this_season_pts,last_season_pts,scraped_at
-Forward/Midfielder,Rayo Vallecano,Alvaro Garcia,3260000,30000.0,,Free Agent,"3,260,000",18,74,0,2026-12-11
-Forward/Midfielder,Real Madrid,Brahim,650000,-10000.0,,Free Agent,"650,000",3,17,0,2026-12-11
-Midfielder,Espanyol,Bauza,360000,0.0,,Free Agent,"360,000",14,22,0,2026-12-11
-Defender,Espanyol,Gorosabel,230000,0.0,,Free Agent,"230,000",0,0,69,2026-12-11
-Goalkeeper,Elche,Dituro,3110000,-50000.0,,Free Agent,"3,110,000",23,61,0,2026-12-11
-Coach,Osasuna,Arrasate,470000,0.0,,Free Agent,"470,000",8,11,0,2026-12-11
-Midfielder,Real Sociedad,Turrientes,860000,0.0,,Free Agent,"860,000",17,44,0,2026-12-11
-Defender,Villarreal,Santiago Mourino,1460000,60000.0,,Free Agent,"1,460,000",23,40,0,2026-12-11
-Goalkeeper,Real Sociedad,Marrero,350000,0.0,,Free Agent,"350,000",0,7,0,2026-12-11
-Defender,Real Sociedad,Hector Fort,1060000,-10000.0,,Free Agent,"1,060,000",14,30,0,2026-12-11
-Defender,Rayo Vallecano,Kumbulla,220000,0.0,,Free Agent,"220,000",0,0,20,2026-12-11
-Goalkeeper,Barcelona,Szczęsny,290000,0.0,,Free Agent,"290,000",0,2,0,2026-12-11
-Goalkeeper,Alaves,Adrian Rodriguez,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-11
-Defender,Real Madrid,Trent,940000,-10000.0,,Free Agent,"940,000",3,28,0,2026-12-11
-Defender,Racing,Facundo Gonzalez,470000,0.0,,Free Agent,"470,000",1,12,0,2026-12-11
-Defender,Malaga,Murillo,960000,-70000.0,,Free Agent,"960,000",8,8,0,2026-12-11
-Defender,Getafe,Valou,150000,0.0,,Free Agent,"150,000",3,9,0,2026-12-11
-Coach,Racing,Jose Alberto Lopez,460000,0.0,,Free Agent,"460,000",9,20,0,2026-12-11
-Defender,Valencia,Wanjala,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-11
-Forward/Defender/Midfielder,Espanyol,Alejandro Santiago,2590000,-50000.0,,Free Agent,"2,590,000",23,23,0,2026-12-11
+Midfielder/Forward,Osasuna,Ruben Garcia,2910000,-20000.0,,Free Agent,"2,910,000",24,63,0,2026-12-12
+Defender,Elche,Bigas,470000,0.0,,Free Agent,"470,000",4,15,0,2026-12-12
+Defender,Betis,Bellerin,2420000,-50000.0,,Free Agent,"2,420,000",20,48,0,2026-12-12
+Forward,Elche,Ponce,160000,0.0,,Free Agent,"160,000",3,11,0,2026-12-12
+Defender/Midfielder,Valencia,Maffeo,780000,0.0,!,Free Agent,"780,000",8,27,0,2026-12-12
+Midfielder,Elche,Lemar,3390000,10000.0,,Free Agent,"3,390,000",4,58,0,2026-12-12
+Forward,Athletic,Guruzeta,670000,-10000.0,,Free Agent,"670,000",0,9,0,2026-12-12
+Forward,Athletic,Nico Serrano,150000,0.0,,Free Agent,"150,000",3,7,0,2026-12-12
+Midfielder,Real Madrid,Pitarch,340000,0.0,,Free Agent,"340,000",0,0,33,2026-12-12
+Defender,Rayo Vallecano,Pelayo,210000,0.0,,Free Agent,"210,000",0,3,0,2026-12-12
+Goalkeeper,Barcelona,Szczęsny,290000,0.0,,Free Agent,"290,000",0,2,0,2026-12-12
+Midfielder/Forward,Villarreal,Buchanan,3830000,-200000.0,,Free Agent,"3,830,000",28,57,0,2026-12-12
+Defender,Real Madrid,Trent,930000,-10000.0,,Free Agent,"930,000",3,28,0,2026-12-12
+Defender,Villarreal,Veiga,2770000,-50000.0,,Free Agent,"2,770,000",17,60,0,2026-12-12
+Defender/Midfielder,Sevilla,Julio Diaz,300000,0.0,,Free Agent,"300,000",0,14,0,2026-12-12
+Midfielder,Deportivo,Noe Carrillo,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-12
+Midfielder,Real Madrid,Sergio Martinez,570000,-10000.0,,Free Agent,"570,000",0,18,0,2026-12-12
+Forward/Midfielder,Malaga,Larrubia,2090000,-20000.0,!,Free Agent,"2,090,000",10,50,0,2026-12-12
+Forward/Midfielder,Osasuna,Del Castillo,420000,-10000.0,,Free Agent,"420,000",3,9,0,2026-12-12
+Defender/Midfielder,Elche,Revivo,2750000,-40000.0,,Free Agent,"2,750,000",23,58,0,2026-12-12

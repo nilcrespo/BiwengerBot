@@ -5556,33 +5556,31 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4914,Round 16,active,50862,finished,43264,Stassin,Sevilla,4,,,,3.0,1
 4914,Round 16,active,50862,finished,21854,Luis García,Sevilla,5,,,,1.0,1
 4914,Round 16,active,50862,finished,23842,Alfon González,Sevilla,4,Cd_Numancia,CD Numancia,discarded,,0
-4914,Round 16,active,50864,preview,32435,Etta Eyong,Levante,4,,,,,0
-4914,Round 16,active,50864,preview,39431,Thiago Fernández,Levante,4,,,,,0
-4914,Round 16,active,50864,preview,17937,Iván Romero,Levante,4,Freejulian,FreeJulian,starter,,0
-4914,Round 16,active,50864,preview,15396,Brugué,Levante,4,,,,,0
-4914,Round 16,active,50864,preview,37488,Requena,Levante,3,,,,,0
-4914,Round 16,active,50864,preview,29661,Olasagasti,Levante,3,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4914,Round 16,active,50864,preview,42277,Marc Santos,Levante,2,Hernan_Krezzpo,Hernan Krezzpo,reserve,,0
-4914,Round 16,active,50864,preview,2480,Mandi,Levante,2,Patsi_FC,Patsi F.C,starter,,0
-4914,Round 16,active,50864,preview,37739,De la Fuente,Levante,2,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4914,Round 16,active,50864,preview,25815,Nacho Pérez,Levante,2,,,,,0
 4914,Round 16,active,50864,preview,2184,Ryan,Levante,1,Cd_Numancia,CD Numancia,starter,,0
+4914,Round 16,active,50864,preview,2480,Mandi,Levante,2,Patsi_FC,Patsi F.C,starter,,0
+4914,Round 16,active,50864,preview,15396,Brugué,Levante,4,,,,,0
+4914,Round 16,active,50864,preview,17937,Iván Romero,Levante,4,Freejulian,FreeJulian,starter,,0
+4914,Round 16,active,50864,preview,25815,Nacho Pérez,Levante,2,,,,,0
+4914,Round 16,active,50864,preview,29661,Olasagasti,Levante,3,Minabo_De_Kiev,Minabo de Kiev,starter,,0
+4914,Round 16,active,50864,preview,37488,Requena,Levante,3,,,,,0
+4914,Round 16,active,50864,preview,37739,De la Fuente,Levante,2,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
+4914,Round 16,active,50864,preview,41385,Bardeli,Levante,3,Minabo_De_Kiev,Minabo de Kiev,discarded,,0
+4914,Round 16,active,50864,preview,42277,Marc Santos,Levante,2,Hernan_Krezzpo,Hernan Krezzpo,reserve,,0
+4914,Round 16,active,50864,preview,43270,Ratkov,Levante,4,,,,,0
 4914,Round 16,active,50864,preview,17121,Víctor García,Levante,3,Patsi_FC,Patsi F.C,reserve,,0
 4914,Round 16,active,50864,preview,25400,Sotelo,Levante,3,Patsi_FC,Patsi F.C,discarded,,0
-4914,Round 16,active,50864,preview,41385,Bardeli,Levante,3,Minabo_De_Kiev,Minabo de Kiev,discarded,,0
-4914,Round 16,active,50864,preview,5697,Mariano,Alavés,4,,,,,0
-4914,Round 16,active,50864,preview,34802,Toni Martínez,Alavés,4,,,,,0
-4914,Round 16,active,50864,preview,1876,Denis Suárez,Alavés,3,Locombia_Fc,Locombia FC,reserve,,0
 4914,Round 16,active,50864,preview,1612,Antonio Blanco,Alavés,3,The_National,The National,reserve,,0
-4914,Round 16,active,50864,preview,14800,Pablo Ibáñez,Alavés,3,,,,,0
-4914,Round 16,active,50864,preview,30510,Abde Rebbach,Alavés,4,,,,,0
-4914,Round 16,active,50864,preview,1599,Jonny,Alavés,2,,,,,0
-4914,Round 16,active,50864,preview,39924,Koski,Alavés,2,,,,,0
-4914,Round 16,active,50864,preview,25384,Tenaglia,Alavés,2,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4914,Round 16,active,50864,preview,39885,Ángel Pérez,Alavés,4,,,,,0
+4914,Round 16,active,50864,preview,1876,Denis Suárez,Alavés,3,Locombia_Fc,Locombia FC,reserve,,0
+4914,Round 16,active,50864,preview,5697,Mariano,Alavés,4,,,,,0
 4914,Round 16,active,50864,preview,9887,Sivera,Alavés,1,Locombia_Fc,Locombia FC,starter,,0
-4914,Round 16,active,50864,preview,35426,Facundo Garcés,Alavés,2,Cd_Numancia,CD Numancia,discarded,,0
+4914,Round 16,active,50864,preview,17369,Guevara,Alavés,3,,,,,0
+4914,Round 16,active,50864,preview,25384,Tenaglia,Alavés,2,Minabo_De_Kiev,Minabo de Kiev,starter,,0
+4914,Round 16,active,50864,preview,34802,Toni Martínez,Alavés,4,,,,,0
+4914,Round 16,active,50864,preview,37525,Yusi,Alavés,2,,,,,0
+4914,Round 16,active,50864,preview,39885,Ángel Pérez,Alavés,4,,,,,0
+4914,Round 16,active,50864,preview,39924,Koski,Alavés,2,,,,,0
 4914,Round 16,active,50864,preview,41609,Valentini,Alavés,2,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
+4914,Round 16,active,50864,preview,35426,Facundo Garcés,Alavés,2,Cd_Numancia,CD Numancia,discarded,,0
 4914,Round 16,active,50868,preview,38854,Oluwaseyi,Villarreal,4,Cd_Numancia,CD Numancia,starter,,0
 4914,Round 16,active,50868,preview,38962,Mikautadze,Villarreal,4,Cd_Numancia,CD Numancia,starter,,0
 4914,Round 16,active,50868,preview,30495,Moleiro,Villarreal,3,Locombia_Fc,Locombia FC,starter,,0
@@ -5677,9 +5675,9 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4914,Round 16,active,50860,preview,19192,Agirrezabala,Racing,1,,,,,0
 4914,Round 16,active,50860,preview,4753,Andrés Martín,Racing,4,General_Hansi_Topete,"General ""Hansi” Topete",discarded,,0
 4914,Round 16,active,50860,preview,41264,Mantilla,Racing,2,Minabo_De_Kiev,Minabo de Kiev,discarded,,0
-4914,Round 16,active,50859,preview,34557,Julián Alvarez,Atlético,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4914,Round 16,active,50859,preview,43263,Jonathan David,Atlético,4,,,,,0
 4914,Round 16,active,50859,preview,17687,Kang-in Lee,Atlético,3,The_National,The National,starter,,0
+4914,Round 16,active,50859,preview,43263,Jonathan David,Atlético,4,,,,,0
+4914,Round 16,active,50859,preview,30802,Arnau Ortiz,Atlético,4,,,,,0
 4914,Round 16,active,50859,preview,29184,Barrios,Atlético,3,Minabo_De_Kiev,Minabo de Kiev,starter,,0
 4914,Round 16,active,50859,preview,1083,Koke,Atlético,3,Manchester_Tity,Manchester Tity,starter,,0
 4914,Round 16,active,50859,preview,30789,Giuliano Simeone,Atlético,3,Raifc,RaiFC,starter,,0
@@ -5694,6 +5692,7 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4914,Round 16,active,50859,preview,19547,Baena,Atlético,3,Manchester_Tity,Manchester Tity,discarded,,0
 4914,Round 16,active,50859,preview,34805,Musso,Atlético,1,The_National,The National,reserve,,0
 4914,Round 16,active,50859,preview,19501,Simeone,Atlético,5,Freejulian,FreeJulian,coach,,0
+4914,Round 16,active,50859,preview,34557,Julián Alvarez,Atlético,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
 4914,Round 16,active,50859,preview,24576,Sørloth,Atlético,4,Patsi_FC,Patsi F.C,discarded,,0
 4914,Round 16,active,50859,preview,26077,Sadiq,Valencia,4,Patsi_FC,Patsi F.C,reserve,,0
 4914,Round 16,active,50859,preview,24509,Danjuma,Valencia,4,,,,,0

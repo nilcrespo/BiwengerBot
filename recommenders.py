@@ -1330,7 +1330,22 @@ def build_recommendations(conn, date):
     # into visible parts ("desgranable") rather than one opaque number:
     # how many players, how many points those players would have scored,
     # and whether the remaining squad can still field a real lineup.
-    def _funding_impact(details):
+    def _count_viable(pool):
+        counts = {'GK': 0, 'DEF': 0, 'MID': 0, 'FWD': 0}
+        for _, row in pool[pool['start_pct'] >= 40].iterrows():
+            for token in str(row['position']).split('/'):
+                label = POSITION_LABELS.get(token.strip())
+                if label:
+                    counts[label] += 1
+        return counts
+
+    def _is_thin(counts):
+        return counts['GK'] == 0 or sum(counts.values()) < 11
+
+    squad_thin_now = _is_thin(_count_viable(funding_pool))
+
+    def _funding_impact(buy_row):
+        details = buy_row['funding_details']
         if not details:
             return {'players_sold': 0, 'points_given_up': 0.0, 'leaves_squad_thin': False}
         names = {d['player'] for d in details}
@@ -1342,20 +1357,28 @@ def build_recommendations(conn, date):
         # left across the rest of the squad. An approximation, not an
         # exact lineup-legality check (formations vary) — but a squad
         # that fails this is clearly in trouble.
-        viable_after = {'GK': 0, 'DEF': 0, 'MID': 0, 'FWD': 0}
-        for _, row in remaining[remaining['start_pct'] >= 40].iterrows():
-            for token in str(row['position']).split('/'):
+        #
+        # The player being bought counts too, and only a squad the sale
+        # itself makes thin is flagged. A squad that is already short of
+        # fit starters (injuries, suspensions) is the reason to buy, not a
+        # reason to block every buy: on 2026-12-13 Camavinga (90% to
+        # start, top score) was dropped because selling the coach, who
+        # isn't even a lineup player, "left the squad thin" when it was
+        # already thin before the sale.
+        viable_after = _count_viable(remaining)
+        if buy_row['start_pct'] >= 40:
+            for token in str(buy_row['position']).split('/'):
                 label = POSITION_LABELS.get(token.strip())
                 if label:
                     viable_after[label] += 1
-        leaves_squad_thin = viable_after['GK'] == 0 or sum(viable_after.values()) < 11
+        leaves_squad_thin = _is_thin(viable_after) and not squad_thin_now
         return {
             'players_sold': len(names),
             'points_given_up': points_given_up,
             'leaves_squad_thin': leaves_squad_thin,
         }
 
-    impact = buy_recommendations['funding_details'].apply(_funding_impact)
+    impact = buy_recommendations.apply(_funding_impact, axis=1)
     buy_recommendations.loc[:, 'funding_players_sold'] = impact.apply(lambda i: i['players_sold'])
     buy_recommendations.loc[:, 'funding_points_given_up'] = impact.apply(lambda i: i['points_given_up'])
     buy_recommendations.loc[:, 'funding_leaves_squad_thin'] = impact.apply(lambda i: i['leaves_squad_thin'])
@@ -1403,7 +1426,7 @@ def build_recommendations(conn, date):
     base_roster.loc[:, 'this_ppm'] = (base_roster['this_season_pts'] / base_roster['played'].replace(0, pd.NA)).fillna(0)
     base_roster.loc[:, 'has_this_signal'] = base_roster['played'] > 0
     baseline_xi = _solve_best_eleven(base_roster, rounds_played)
-    baseline_total = baseline_xi['total_projected_points']
+    baseline_total = baseline_xi['total_expected_points']
     baseline_has_xi = bool(baseline_xi.get('formation'))
 
     def _potential_points_gain(row):
@@ -1430,7 +1453,7 @@ def build_recommendations(conn, date):
             # up as a huge negative "gain" (Radu funded by Amatucci showed
             # -65.4, i.e. the whole lineup) while still being recommended.
             return None
-        return round(simulated_xi['total_projected_points'] - baseline_total, 1)
+        return round(simulated_xi['total_expected_points'] - baseline_total, 1)
 
     if len(buy_recommendations):
         buy_recommendations.loc[:, 'potential_points_gain'] = buy_recommendations.apply(_potential_points_gain, axis=1)
@@ -2001,7 +2024,7 @@ def build_best_eleven(conn, date):
         conn, params=(d, d)
     )
     if not len(roster):
-        return {'formation': None, 'starters': [], 'bench': [], 'total_projected_points': 0}
+        return {'formation': None, 'starters': [], 'bench': [], 'total_projected_points': 0, 'total_expected_points': 0}
 
     prob_df = pd.read_sql(
         "SELECT player_name, team_name, probability FROM player_probabilities "
@@ -2134,7 +2157,7 @@ def _solve_best_eleven(roster, rounds_played):
                 best = {'formation': f"{def_n}-{mid_n}-{fwd_n}", 'assigned': assigned, 'slot_of': slot_of, 'total': total}
 
     if best is None:
-        return {'formation': None, 'starters': [], 'bench': [], 'total_projected_points': 0}
+        return {'formation': None, 'starters': [], 'bench': [], 'total_projected_points': 0, 'total_expected_points': 0}
 
     # Captain (double points) and ariete (+3 if he scores) are both picked
     # from the chosen XI, both under STARTING_XI_PRICE_CAP, and must be
@@ -2169,4 +2192,9 @@ def _solve_best_eleven(roster, rounds_played):
         'starters': to_records(starters[keep_cols]),
         'bench': to_records(bench[[c for c in keep_cols if c not in ('is_captain', 'is_ariete', 'slot')]]),
         'total_projected_points': round(float(starters['projected_points'].sum()), 1),
+        # Start risk priced in (the same number formations are compared
+        # on). Use this, not total_projected_points, to compare two XIs:
+        # the projected total counts a 0%-to-start filler at his full
+        # rate, so swapping him for a 90% starter looked like a loss.
+        'total_expected_points': round(float(best['total']), 1),
     }

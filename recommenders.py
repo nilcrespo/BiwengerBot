@@ -70,6 +70,39 @@ def _find_probability(name, club, lookup):
 
     return None
 
+def load_probabilities(conn, scraped_at, lookback_days=10):
+    """Start probabilities for one resolved run, with clubs filled in from
+    earlier runs when the latest scrape leaves them out.
+
+    The source (futbolfantasy) drops a club once its match in the current
+    round has been played, so from mid-round on its players read as 0% to
+    start. On 2026-12-13 that put Sevilla starters (Agoume 95%, Suazo
+    95%, Felix Correia 90% the day before) on the sell list. For each
+    club missing from this run, the most recent earlier run within
+    lookback_days that listed it is used instead.
+    """
+    latest = pd.read_sql(
+        "SELECT player_name, team_name, probability FROM player_probabilities "
+        "WHERE scraped_at LIKE ? AND probability != '0%'",
+        conn, params=(scraped_at,)
+    )
+    earlier = pd.read_sql(
+        "SELECT player_name, team_name, probability, scraped_at FROM player_probabilities "
+        "WHERE scraped_at < ? AND scraped_at >= datetime(?, ?) AND probability != '0%' "
+        "ORDER BY scraped_at DESC",
+        conn, params=(scraped_at, scraped_at, f'-{int(lookback_days)} days')
+    )
+    if not len(earlier):
+        return latest
+    present = {_normalize_name(t) for t in latest['team_name']}
+    earlier = earlier[~earlier['team_name'].map(_normalize_name).isin(present)]
+    if not len(earlier):
+        return latest
+    # Newest earlier run per club only, so an old run can't mix in.
+    newest = earlier.groupby('team_name')['scraped_at'].transform('max')
+    filler = earlier[earlier['scraped_at'] == newest][['player_name', 'team_name', 'probability']]
+    return pd.concat([latest, filler], ignore_index=True)
+
 def attach_probabilities(df, prob_df, name_col='name', club_col='club'):
     lookup = _build_probability_lookup(prob_df)
     df = df.copy()
@@ -945,11 +978,7 @@ def build_recommendations(conn, date):
             if label:
                 counts[label] += 1
 
-    prob_df = pd.read_sql(
-        "SELECT player_name, team_name, probability FROM player_probabilities "
-        "WHERE scraped_at LIKE ? AND probability != '0%'",
-        conn, params=(d,)
-    )
+    prob_df = load_probabilities(conn, d)
     market = attach_probabilities(market, prob_df)
 
     # --- Buy recommender: rank market listings by starting-XI probability,
@@ -2026,11 +2055,7 @@ def build_best_eleven(conn, date):
     if not len(roster):
         return {'formation': None, 'starters': [], 'bench': [], 'total_projected_points': 0, 'total_expected_points': 0}
 
-    prob_df = pd.read_sql(
-        "SELECT player_name, team_name, probability FROM player_probabilities "
-        "WHERE scraped_at LIKE ? AND probability != '0%'",
-        conn, params=(d,)
-    )
+    prob_df = load_probabilities(conn, d)
     roster = attach_probabilities(roster, prob_df, name_col='player', club_col='club')
     roster.loc[:, 'start_pct'] = roster['probability'].apply(_parse_pct)
     # this_ppm undefined (not just small) with zero games played, not

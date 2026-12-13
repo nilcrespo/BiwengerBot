@@ -244,6 +244,48 @@ def _log_round_lock():
     locks.to_csv(ROUND_LOCKS_PATH, index=False)
 
 
+def _my_lineup_risks(conn, date, threshold, suggested_xi) -> list:
+    """Starters in the lineup Nil actually saved who might not play.
+
+    The check above only looks at the suggested XI, so a player it had
+    already benched never got a warning, even while he stayed in Nil's
+    real lineup: Pedri (injured, 0% to start from 8 Dec) started in
+    Round 16 and nothing told Nil to take him out. Biwenger carries a
+    lineup over from round to round, so the latest one scraped for my
+    team is what will play unless it is changed. Players no longer in
+    the squad are skipped (a stale lineup).
+    """
+    try:
+        d = recommenders.resolve_scraped_at(conn, date)
+        lineup = pd.read_sql(
+            "SELECT rl.player_name FROM rival_lineups rl "
+            "JOIN team_balance tb ON tb.team_id = rl.team_id AND tb.is_me = 1 AND tb.scraped_at = ? "
+            "WHERE rl.slot = 'starter' AND rl.scraped_at = ("
+            "  SELECT MAX(scraped_at) FROM rival_lineups WHERE team_id = rl.team_id AND scraped_at <= ?)",
+            conn, params=(d, d))
+        squad = pd.read_sql(
+            "SELECT tp.name, tp.club, tp.status FROM team_players tp "
+            "JOIN team_balance tb ON tb.team_id = tp.team_id AND tb.is_me = 1 AND tb.scraped_at = tp.scraped_at "
+            "WHERE tp.scraped_at = ?", conn, params=(d,))
+    except Exception as e:
+        print(f"⚠️ Lineup check failed: {e}")
+        return []
+    if not len(lineup) or not len(squad):
+        return []
+    squad = recommenders.attach_probabilities(squad, recommenders.load_probabilities(conn, d))
+    starters = {recommenders._normalize_name(n) for n in lineup["player_name"].dropna()}
+    risks = []
+    for _, p in squad.iterrows():
+        if recommenders._normalize_name(p["name"]) not in starters or p["name"] in suggested_xi:
+            continue
+        status = str(p["status"] or "")
+        bad_status = any(w in status.lower() for w in ("injur", "suspend", "doubt", "lesion", "sancion"))
+        pct = recommenders._parse_pct(p["probability"])
+        if pct < threshold or bad_status:
+            risks.append(f"{p['name']} ({pct:.0f}% start" + (f", {status}" if bad_status else "") + ")")
+    return risks
+
+
 def _daily_check_section(conn, date) -> str:
     """Daily check, from the lessons so far: starters in the best XI who
     might not play (low start %, injured or suspended). A starter who
@@ -272,6 +314,11 @@ def _daily_check_section(conn, date) -> str:
     if risky:
         lines.append("⚠️ <b>Check before the lock</b>: " + ", ".join(risky)
                      + ". Have a bench player ready or swap him out.")
+    in_lineup = _my_lineup_risks(conn, date, threshold,
+                                 {p["player"] for p in xi.get("starters", [])})
+    if in_lineup:
+        lines.append("🚑 <b>Take out of your lineup</b> (starting in the lineup you saved, "
+                     "but not in the suggested XI): " + ", ".join(in_lineup))
     captain = next((p["player"] for p in xi.get("starters", []) if p.get("is_captain")), None)
     if captain:
         lines.append(f"🧢 Suggested captain: {captain}")

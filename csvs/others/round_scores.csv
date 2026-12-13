@@ -5639,7 +5639,7 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4914,Round 16,active,50865,finished,41101,Alfonso Herrero,Málaga,1,,,,-2.0,1
 4914,Round 16,active,50865,finished,43483,Óscar González,Málaga,2,,,,-1.0,1
 4914,Round 16,active,50865,finished,41419,Recio,Málaga,2,,,,2.0,1
-4914,Round 16,active,50865,finished,12404,Berrocal,Málaga,2,,,,3.0,1
+4914,Round 16,active,50865,finished,12404,Berrocal,Málaga,2,,,,2.0,1
 4914,Round 16,active,50865,finished,41416,Puga,Málaga,2,,,,-2.0,1
 4914,Round 16,active,50865,finished,41418,Dani Lorenzo,Málaga,3,,,,1.0,1
 4914,Round 16,active,50865,finished,41092,Rafa Rodríguez,Málaga,3,,,,2.0,1
@@ -5699,14 +5699,14 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4914,Round 16,active,50860,finished,19192,Agirrezabala,Racing,1,,,,6.0,1
 4914,Round 16,active,50860,finished,6226,Aarón Martín,Racing,2,,,,3.0,1
 4914,Round 16,active,50860,finished,33871,Pedro Felipe,Racing,2,Freejulian,FreeJulian,reserve,4.0,1
-4914,Round 16,active,50860,finished,41275,Facundo González,Racing,2,,,,4.0,1
+4914,Round 16,active,50860,finished,41275,Facundo González,Racing,2,,,,3.0,1
 4914,Round 16,active,50860,finished,41270,Jorge Salinas,Racing,2,,,,7.0,1
 4914,Round 16,active,50860,finished,27929,Almeida,Racing,3,,,,4.0,1
 4914,Round 16,active,50860,finished,42814,Prati,Racing,3,,,,3.0,1
 4914,Round 16,active,50860,finished,18564,Iñigo Vicente,Racing,4,Cd_Numancia,CD Numancia,starter,10.0,1
 4914,Round 16,active,50860,finished,947,Sergio Canales,Racing,3,Patsi_FC,Patsi F.C,discarded,3.0,1
 4914,Round 16,active,50860,finished,40552,Iker Luque,Racing,4,Cd_Numancia,CD Numancia,reserve,7.0,1
-4914,Round 16,active,50860,finished,42610,Zabiri,Racing,4,Raifc,RaiFC,starter,14.0,1
+4914,Round 16,active,50860,finished,42610,Zabiri,Racing,4,Raifc,RaiFC,starter,13.0,1
 4914,Round 16,active,50860,finished,42570,José Alberto López,Racing,5,,,,1.0,1
 4914,Round 16,active,50860,finished,4753,Andrés Martín,Racing,4,General_Hansi_Topete,"General ""Hansi” Topete",discarded,,0
 4914,Round 16,active,50860,finished,41264,Mantilla,Racing,2,Minabo_De_Kiev,Minabo de Kiev,discarded,,0

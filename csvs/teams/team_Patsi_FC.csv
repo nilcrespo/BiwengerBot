@@ -2,23 +2,23 @@ team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,sta
 Patsi F.C,Patsi_FC,Goalkeeper,Rayo Vallecano,Audero,50,0,1520000,10000.0,Fit,12,4.2,20,3.3,30,5.0
 Patsi F.C,Patsi_FC,Defender,Sevilla,Kike Salas,85,0,6590000,100000.0,Fit,14,6.1,46,6.6,39,5.6
 Patsi F.C,Patsi_FC,Defender/Midfielder,Villarreal,Carlos Romero,56,0,3390000,50000.0,Fit,12,4.7,36,7.2,20,2.9
+Patsi F.C,Patsi_FC,Defender,Valencia,Tarrega,54,0,2730000,70000.0,Fit,13,4.2,26,3.7,28,4.7
 Patsi F.C,Patsi_FC,Defender,Betis,Bellerin,51,0,2390000,0.0,Fit,15,3.4,30,3.8,21,3.0
 Patsi F.C,Patsi_FC,Defender,Levante,Mandi,51,0,1260000,-10000.0,One yellow card away from suspension,14,3.6,21,3.0,30,4.3
-Patsi F.C,Patsi_FC,Defender,Valencia,Tarrega,49,0,2730000,70000.0,Fit,12,4.1,26,3.7,23,4.6
 Patsi F.C,Patsi_FC,Defender,Rayo Vallecano,Sadick,30,0,580000,-10000.0,Fit,10,3.0,18,3.6,12,2.4
 Patsi F.C,Patsi_FC,Midfielder,Espanyol,Exposito,77,0,5010000,20000.0,One yellow card away from suspension,14,5.5,34,4.9,43,6.1
 Patsi F.C,Patsi_FC,Midfielder/Forward,Racing,Sergio Canales,74,0,4470000,70000.0,Fit,16,4.6,49,6.1,25,3.1
-Patsi F.C,Patsi_FC,Midfielder/Forward,Getafe,Terrats,66,0,2220000,-10000.0,One yellow card away from suspension,14,4.7,42,5.3,24,4.0
+Patsi F.C,Patsi_FC,Midfielder/Forward,Getafe,Terrats,68,0,2220000,-10000.0,Injured. Muscle injury. Estimated return: Indefinite return.,15,4.5,42,5.3,26,3.7
 Patsi F.C,Patsi_FC,Midfielder,Villarreal,Macia,42,0,840000,40000.0,Fit,12,3.5,23,3.8,19,3.2
 Patsi F.C,Patsi_FC,Midfielder/Defender/Forward,Levante,Victor Garcia,35,0,540000,0.0,Fit,14,2.5,22,3.1,13,1.9
 Patsi F.C,Patsi_FC,Midfielder,Levante,Sotelo,15,0,450000,0.0,Fit,6,2.5,12,4.0,3,1.0
+Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,95,0,12430000,70000.0,Fit,15,6.3,55,6.9,40,5.7
+Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,93,0,11020000,40000.0,Fit,16,5.8,41,5.1,52,6.5
 Patsi F.C,Patsi_FC,Forward/Midfielder,Betis,Ez Abde,91,0,11710000,80000.0,Fit,13,7.0,46,7.7,45,6.4
-Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,88,0,12430000,70000.0,Fit,14,6.3,55,6.9,33,5.5
-Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,83,0,11020000,40000.0,Fit,15,5.5,31,4.4,52,6.5
 Patsi F.C,Patsi_FC,Forward,Betis,Cucho,59,0,5550000,50000.0,Fit,13,4.5,26,3.7,33,5.5
 Patsi F.C,Patsi_FC,Forward,Betis,Parrott,39,0,1750000,-20000.0,Fit,13,3.0,23,3.3,16,2.7
-Patsi F.C,Patsi_FC,Forward,Valencia,Sadiq,29,0,1320000,-10000.0,Fit,8,3.6,6,1.5,23,5.8
+Patsi F.C,Patsi_FC,Forward,Valencia,Sadiq,38,0,1320000,-10000.0,Fit,9,4.2,6,1.5,32,6.4
 Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Puado,11,0,1060000,0.0,Fit,5,2.2,4,2.0,7,2.3
-Patsi F.C,Patsi_FC,Forward,Atletico,Sørloth,9,0,1300000,-10000.0,Injured. Muscle injury in the right leg. Estimated return: Mid-December.,5,1.8,1,0.5,8,2.7
+Patsi F.C,Patsi_FC,Forward,Atletico,Sørloth,9,0,1300000,-10000.0,Doubtful. Muscle injury in the right leg.,5,1.8,1,0.5,8,2.7
 Patsi F.C,Patsi_FC,Forward,Rayo Vallecano,De Tomas,0,0,210000,0.0,Fit,0,0.0,0,0.0,0,0.0
-Patsi F.C,Patsi_FC,Forward,Getafe,Juanmi,0,22,150000,0.0,Injured. Surgery on the patellar tendon. Estimated return: Mid-November.,0,0.0,0,0.0,0,0.0
+Patsi F.C,Patsi_FC,Forward,Getafe,Juanmi,0,22,150000,0.0,Injured. Surgery on the patellar tendon. Estimated return: Undetermined.,0,0.0,0,0.0,0,0.0

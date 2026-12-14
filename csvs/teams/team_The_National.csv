@@ -1,19 +1,19 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-The National,The_National,Goalkeeper,Deportivo,Leo Roman,64,0,2870000,30000.0,Fit,15,4.3,22,3.1,42,5.3
+The National,The_National,Goalkeeper,Deportivo,Leo Roman,70,0,2870000,30000.0,Fit,16,4.4,28,3.5,42,5.3
 The National,The_National,Goalkeeper,Atletico,Musso,0,33,320000,0.0,Fit,0,0.0,0,0.0,0,0.0
 The National,The_National,Defender,Elche,Chust,79,0,4180000,60000.0,Fit,16,4.9,38,4.8,41,5.1
 The National,The_National,Defender,Betis,Bartra,77,0,5610000,20000.0,Fit,12,6.4,36,7.2,41,5.9
-The National,The_National,Defender/Midfielder,Atletico,Marcos Llorente,73,0,6350000,-40000.0,Fit,16,4.6,28,4.0,45,5.0
+The National,The_National,Defender/Midfielder,Atletico,Marcos Llorente,73,0,6350000,-40000.0,Fit,17,4.3,28,3.5,45,5.0
 The National,The_National,Defender,Real Madrid,Cucurella,65,0,7960000,40000.0,Fit,16,4.1,26,3.7,39,4.3
 The National,The_National,Defender,Athletic,Rincon,43,0,1430000,-10000.0,Fit,10,4.3,19,3.8,24,4.8
-The National,The_National,Defender,Osasuna,Rosier,35,0,2160000,20000.0,Fit,8,4.4,22,5.5,13,3.3
-The National,The_National,Midfielder/Forward,Atletico,Kang-In Lee,89,0,7240000,50000.0,Fit,16,5.6,52,7.4,37,4.1
+The National,The_National,Defender,Osasuna,Rosier,36,0,2160000,20000.0,One yellow card away from suspension,9,4.0,22,5.5,14,2.8
+The National,The_National,Midfielder/Forward,Atletico,Kang-In Lee,94,0,7240000,50000.0,Fit,17,5.5,57,7.1,37,4.1
 The National,The_National,Midfielder,Sevilla,Fofana,82,0,6300000,60000.0,Fit,13,6.3,43,7.2,39,5.6
 The National,The_National,Midfielder/Defender/Forward,Elche,German Valera,81,0,5640000,20000.0,Fit,16,5.1,33,4.1,48,6.0
-The National,The_National,Midfielder/Forward,Valencia,Javi Guerra,66,0,3220000,30000.0,Fit,15,4.4,23,2.9,43,6.1
+The National,The_National,Midfielder/Forward,Valencia,Javi Guerra,70,0,3220000,30000.0,Fit,16,4.4,23,2.9,47,5.9
 The National,The_National,Forward,Barcelona,Raphinha,206,0,25660000,100000.0,Fit,16,12.9,108,13.5,98,12.3
 The National,The_National,Forward,Villarreal,Ayoze,63,0,3310000,20000.0,Fit,16,3.9,40,5.0,23,2.9
-The National,The_National,Forward,Getafe,Enes Unal,51,0,2020000,-10000.0,One yellow card away from suspension,14,3.6,36,4.5,15,2.5
+The National,The_National,Forward,Getafe,Enes Unal,55,0,2020000,-10000.0,One yellow card away from suspension,15,3.7,36,4.5,19,2.7
 The National,The_National,Forward,Rayo Vallecano,Alemão,27,0,350000,-10000.0,Fit,12,2.3,11,1.8,16,2.7
-The National,The_National,Coach,Real Madrid,Mourinho,37,0,4230000,-30000.0,Fit,16,2.3,18,2.6,19,2.1
-The National,The_National,Coach,Athletic,Terzić,23,0,830000,0.0,Fit,15,1.5,12,1.5,11,1.6
+The National,The_National,Coach,Real Madrid,Mourinho,40,0,4230000,-30000.0,Fit,17,2.4,21,2.6,19,2.1
+The National,The_National,Coach,Athletic,Terzić,24,0,830000,0.0,Fit,16,1.5,12,1.5,12,1.5

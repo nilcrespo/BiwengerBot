@@ -5849,8 +5849,8 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4914,Round 16,active,50866,finished,18382,Raul García,Osasuna,4,,,,1.0,1
 4914,Round 16,active,50866,finished,26360,Dubasin,Osasuna,4,,,,2.0,1
 4914,Round 16,active,50866,finished,41932,Yeboah,Osasuna,2,,,,-1.0,1
-4914,Round 16,active,50866,finished,42173,Del Castillo,Osasuna,4,,,,0.0,1
-4914,Round 16,active,50866,finished,18251,Sergio Herrera,Osasuna,1,Cd_Numancia,CD Numancia,reserve,4.0,1
+4914,Round 16,active,50866,finished,42173,Del Castillo,Osasuna,4,,,,-1.0,1
+4914,Round 16,active,50866,finished,18251,Sergio Herrera,Osasuna,1,Cd_Numancia,CD Numancia,reserve,3.0,1
 4914,Round 16,active,50866,finished,5678,Diego Rico,Osasuna,2,Cd_Numancia,CD Numancia,discarded,-2.0,1
 4914,Round 16,active,50866,finished,30141,Herrando,Osasuna,2,,,,-2.0,1
 4914,Round 16,active,50866,finished,17731,Catena,Osasuna,2,,,,2.0,1

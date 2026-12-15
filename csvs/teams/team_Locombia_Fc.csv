@@ -1,17 +1,18 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Locombia FC,Locombia_Fc,Goalkeeper,Villarreal,Gulacsi,46,0,1530000,-80000.0,Fit,11,4.2,26,4.3,20,4.0
-Locombia FC,Locombia_Fc,Defender,Real Madrid,Huijsen,91,0,8950000,100000.0,Fit,15,6.1,34,5.7,57,6.3
-Locombia FC,Locombia_Fc,Defender,Rayo Vallecano,Ratiu,66,0,4420000,60000.0,Fit,13,5.1,43,6.1,23,3.8
-Locombia FC,Locombia_Fc,Defender,Atletico,Cristian Romero,52,0,5750000,40000.0,Fit,7,7.4,19,6.3,33,8.3
-Locombia FC,Locombia_Fc,Defender,Espanyol,Riedel,44,0,1010000,30000.0,Fit,11,4.0,19,3.2,25,5.0
-Locombia FC,Locombia_Fc,Defender,Villarreal,Logan Costa,37,0,1790000,170000.0,Fit,6,6.2,32,6.4,5,5.0
-Locombia FC,Locombia_Fc,Defender,Athletic,Vivian,23,0,2880000,0.0,Fit,3,7.7,15,7.5,8,8.0
-Locombia FC,Locombia_Fc,Defender,Real Madrid,Militão,4,0,1810000,-30000.0,Fit,2,2.0,2,2.0,2,2.0
-Locombia FC,Locombia_Fc,Midfielder/Forward,Real Madrid,Arda Guler,157,0,20310000,90000.0,Fit,17,9.2,80,10.0,77,8.6
-Locombia FC,Locombia_Fc,Midfielder,Real Madrid,Bellingham,144,0,21710000,50000.0,Fit,16,9.0,79,9.9,65,8.1
-Locombia FC,Locombia_Fc,Midfielder/Forward,Real Sociedad,Luka Sucic,95,0,8300000,110000.0,One yellow card away from suspension,16,5.9,33,3.7,62,8.9
-Locombia FC,Locombia_Fc,Midfielder/Forward,Villarreal,Moleiro,87,0,7580000,60000.0,Fit,16,5.4,49,6.1,38,4.8
-Locombia FC,Locombia_Fc,Midfielder,Athletic,Sancet,70,0,5120000,100000.0,Fit,13,5.4,28,4.0,42,7.0
-Locombia FC,Locombia_Fc,Midfielder,Alaves,Denis Suarez,53,0,1140000,10000.0,Fit,14,3.8,35,4.4,18,3.0
-Locombia FC,Locombia_Fc,Midfielder,Atletico,Johnny,48,0,2560000,-40000.0,Fit,12,4.0,19,3.8,29,4.1
+Locombia FC,Locombia_Fc,Goalkeeper,Villarreal,Gulacsi,46,0,1460000,-70000.0,Fit,11,4.2,26,4.3,20,4.0
+Locombia FC,Locombia_Fc,Defender,Real Madrid,Huijsen,91,0,9020000,70000.0,Fit,15,6.1,34,5.7,57,6.3
+Locombia FC,Locombia_Fc,Defender,Rayo Vallecano,Ratiu,66,0,4470000,50000.0,Fit,13,5.1,43,6.1,23,3.8
+Locombia FC,Locombia_Fc,Defender,Atletico,Cristian Romero,52,0,5780000,30000.0,Fit,7,7.4,19,6.3,33,8.3
+Locombia FC,Locombia_Fc,Defender,Espanyol,Riedel,44,0,1050000,40000.0,Fit,11,4.0,19,3.2,25,5.0
+Locombia FC,Locombia_Fc,Defender,Villarreal,Logan Costa,37,0,1940000,150000.0,Fit,6,6.2,32,6.4,5,5.0
+Locombia FC,Locombia_Fc,Defender,Athletic,Vivian,23,0,2870000,-10000.0,Fit,3,7.7,15,7.5,8,8.0
+Locombia FC,Locombia_Fc,Defender,Real Madrid,Militão,4,0,1770000,-40000.0,Fit,2,2.0,2,2.0,2,2.0
+Locombia FC,Locombia_Fc,Midfielder/Forward,Real Madrid,Arda Guler,157,0,20380000,70000.0,Fit,17,9.2,80,10.0,77,8.6
+Locombia FC,Locombia_Fc,Midfielder,Real Madrid,Bellingham,144,0,21760000,50000.0,Fit,16,9.0,79,9.9,65,8.1
+Locombia FC,Locombia_Fc,Midfielder/Forward,Real Sociedad,Luka Sucic,95,0,8360000,60000.0,One yellow card away from suspension,16,5.9,33,3.7,62,8.9
+Locombia FC,Locombia_Fc,Midfielder/Forward,Villarreal,Moleiro,87,0,7620000,40000.0,Fit,16,5.4,49,6.1,38,4.8
+Locombia FC,Locombia_Fc,Midfielder,Athletic,Sancet,70,0,5190000,70000.0,Fit,13,5.4,28,4.0,42,7.0
+Locombia FC,Locombia_Fc,Midfielder,Alaves,Denis Suarez,53,0,1150000,10000.0,Fit,14,3.8,35,4.4,18,3.0
+Locombia FC,Locombia_Fc,Midfielder,Atletico,Johnny,48,0,2490000,-70000.0,Fit,12,4.0,19,3.8,29,4.1
+Locombia FC,Locombia_Fc,Forward,Barcelona,Gabriel Jesus,66,0,3080000,30000.0,Fit,10,6.6,33,5.5,33,8.3
 Locombia FC,Locombia_Fc,Forward/Defender/Midfielder,Valencia,Rioja,44,0,1220000,0.0,Fit,12,3.7,20,3.3,24,4.0

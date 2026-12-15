@@ -56,3 +56,6 @@ Written automatically after every finished round by review.py. Newest at the bot
 - 1 starter(s) didn't play: Cabrera. Check start % the day before the lock and keep a bench player ready for each position.
 - Bench choices cost 4 pts: Marc Santos (4) over Cabrera (0).
 - Captain Suazo (15) instead of De la Fuente (7) would have added 8 pts.
+
+## Round 16: 59 pts, 5º of 10 (best Manchester Tity 70, average 58.1)
+- 1 starter(s) didn't play: Pedri. Check start % the day before the lock and keep a bench player ready for each position.

@@ -5864,32 +5864,41 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4914,Round 16,active,50866,finished,19508,Arrasate,Osasuna,5,,,,0.0,1
 4914,Round 16,active,50866,finished,18256,Barja,Osasuna,3,Hernan_Krezzpo,Hernan Krezzpo,reserve,,0
 4914,Round 16,active,50866,finished,1462,Moi Gómez,Osasuna,3,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4914,Round 16,active,50863,preview,35678,Roberto Fernández,Espanyol,4,Cd_Numancia,CD Numancia,starter,,0
-4914,Round 16,active,50863,preview,9047,Pere Milla,Espanyol,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
-4914,Round 16,active,50863,preview,19862,Expósito,Espanyol,3,Patsi_FC,Patsi F.C,starter,,0
-4914,Round 16,active,50863,preview,17148,Pol Lozano,Espanyol,3,Manchester_Tity,Manchester Tity,starter,,0
-4914,Round 16,active,50863,preview,25322,Javi Hernández,Espanyol,3,,,,,0
-4914,Round 16,active,50863,preview,38308,Dolan,Espanyol,4,Manchester_Tity,Manchester Tity,starter,,0
-4914,Round 16,active,50863,preview,42390,Hartman,Espanyol,2,,,,,0
-4914,Round 16,active,50863,preview,11800,Cabrera,Espanyol,2,Hernan_Krezzpo,Hernan Krezzpo,starter,,0
-4914,Round 16,active,50863,preview,38517,Riedel,Espanyol,2,Locombia_Fc,Locombia FC,reserve,,0
-4914,Round 16,active,50863,preview,43458,Alejandro Santiago,Espanyol,4,,,,,0
-4914,Round 16,active,50863,preview,30334,Fortuño,Espanyol,1,Manchester_Tity,Manchester Tity,starter,,0
-4914,Round 16,active,50863,preview,25392,Jofre Carreras,Espanyol,4,Freejulian,FreeJulian,discarded,,0
-4914,Round 16,active,50863,preview,38236,Eder Sarabia,Espanyol,5,Hernan_Krezzpo,Hernan Krezzpo,coach,,0
-4914,Round 16,active,50863,preview,16317,Puado,Espanyol,4,Patsi_FC,Patsi F.C,discarded,,0
-4914,Round 16,active,50863,preview,26879,Swedberg,Celta,3,Cd_Numancia,CD Numancia,discarded,,0
-4914,Round 16,active,50863,preview,2009,Borja Iglesias,Celta,4,,,,,0
-4914,Round 16,active,50863,preview,32135,Hugo Álvarez,Celta,3,,,,,0
-4914,Round 16,active,50863,preview,10574,Carreira,Celta,2,,,,,0
-4914,Round 16,active,50863,preview,21084,Ilaix Moriba,Celta,3,,,,,0
-4914,Round 16,active,50863,preview,19860,Febas,Celta,3,,,,,0
-4914,Round 16,active,50863,preview,33473,Rueda,Celta,2,,,,,0
-4914,Round 16,active,50863,preview,28087,Marcos Alonso,Celta,2,,,,,0
-4914,Round 16,active,50863,preview,33474,Lago,Celta,2,,,,,0
-4914,Round 16,active,50863,preview,33839,Javi Rodríguez,Celta,2,,,,,0
-4914,Round 16,active,50863,preview,37600,Radu,Celta,1,,,,,0
-4914,Round 16,active,50863,preview,3259,Miguel Román,Celta,3,Cd_Numancia,CD Numancia,discarded,,0
-4914,Round 16,active,50863,preview,31321,Starfelt,Celta,2,Freejulian,FreeJulian,discarded,,0
-4914,Round 16,active,50863,preview,3159,Jutglà,Celta,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,,0
-4914,Round 16,active,50863,preview,10117,Iván Villar,Celta,1,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
+4914,Round 16,active,50863,finished,11800,Cabrera,Espanyol,2,Hernan_Krezzpo,Hernan Krezzpo,starter,2.0,1
+4914,Round 16,active,50863,finished,16317,Puado,Espanyol,4,Patsi_FC,Patsi F.C,discarded,-2.0,1
+4914,Round 16,active,50863,finished,17148,Pol Lozano,Espanyol,3,Manchester_Tity,Manchester Tity,starter,4.0,1
+4914,Round 16,active,50863,finished,25392,Jofre Carreras,Espanyol,4,Freejulian,FreeJulian,discarded,2.0,1
+4914,Round 16,active,50863,finished,38308,Dolan,Espanyol,4,Manchester_Tity,Manchester Tity,starter,2.0,1
+4914,Round 16,active,50863,finished,30334,Fortuño,Espanyol,1,Manchester_Tity,Manchester Tity,starter,6.0,1
+4914,Round 16,active,50863,finished,42390,Hartman,Espanyol,2,,,,6.0,1
+4914,Round 16,active,50863,finished,42119,Drkusic,Espanyol,2,,,,6.0,1
+4914,Round 16,active,50863,finished,38517,Riedel,Espanyol,2,Locombia_Fc,Locombia FC,reserve,6.0,1
+4914,Round 16,active,50863,finished,14466,Hinojo,Espanyol,2,,,,5.0,1
+4914,Round 16,active,50863,finished,43458,Alejandro Santiago,Espanyol,4,,,,3.0,1
+4914,Round 16,active,50863,finished,25322,Javi Hernández,Espanyol,3,,,,14.0,1
+4914,Round 16,active,50863,finished,19862,Expósito,Espanyol,3,Patsi_FC,Patsi F.C,starter,5.0,1
+4914,Round 16,active,50863,finished,37644,Marcos Fernández,Espanyol,4,,,,2.0,1
+4914,Round 16,active,50863,finished,30502,Bryan Zaragoza,Espanyol,4,,,,4.0,1
+4914,Round 16,active,50863,finished,35678,Roberto Fernández,Espanyol,4,Cd_Numancia,CD Numancia,starter,7.0,1
+4914,Round 16,active,50863,finished,38236,Eder Sarabia,Espanyol,5,Hernan_Krezzpo,Hernan Krezzpo,coach,1.0,1
+4914,Round 16,active,50863,finished,9047,Pere Milla,Espanyol,4,Minabo_De_Kiev,Minabo de Kiev,starter,,0
+4914,Round 16,active,50863,finished,10574,Carreira,Celta,2,,,,4.0,1
+4914,Round 16,active,50863,finished,21084,Ilaix Moriba,Celta,3,,,,13.0,1
+4914,Round 16,active,50863,finished,26879,Swedberg,Celta,3,Cd_Numancia,CD Numancia,discarded,3.0,1
+4914,Round 16,active,50863,finished,31468,Hugo González,Celta,4,,,,3.0,1
+4914,Round 16,active,50863,finished,42813,Driouech,Celta,4,,,,2.0,1
+4914,Round 16,active,50863,finished,37600,Radu,Celta,1,,,,9.0,1
+4914,Round 16,active,50863,finished,28087,Marcos Alonso,Celta,2,,,,4.0,1
+4914,Round 16,active,50863,finished,33474,Lago,Celta,2,,,,3.0,1
+4914,Round 16,active,50863,finished,33839,Javi Rodríguez,Celta,2,,,,2.0,1
+4914,Round 16,active,50863,finished,17645,Galán,Celta,2,,,,4.0,1
+4914,Round 16,active,50863,finished,33473,Rueda,Celta,2,,,,5.0,1
+4914,Round 16,active,50863,finished,19860,Febas,Celta,3,,,,0.0,1
+4914,Round 16,active,50863,finished,39813,Hugo Burcio,Celta,3,,,,5.0,1
+4914,Round 16,active,50863,finished,32135,Hugo Álvarez,Celta,3,,,,4.0,1
+4914,Round 16,active,50863,finished,29185,Pablo Durán,Celta,4,,,,4.0,1
+4914,Round 16,active,50863,finished,3159,Jutglà,Celta,4,General_Hansi_Topete,"General ""Hansi” Topete",starter,4.0,1
+4914,Round 16,active,50863,finished,14615,Claudio Giráldez,Celta,5,,,,1.0,1
+4914,Round 16,active,50863,finished,3259,Miguel Román,Celta,3,Cd_Numancia,CD Numancia,discarded,,0
+4914,Round 16,active,50863,finished,31321,Starfelt,Celta,2,Freejulian,FreeJulian,discarded,,0
+4914,Round 16,active,50863,finished,10117,Iván Villar,Celta,1,Minabo_De_Kiev,Minabo de Kiev,reserve,,0

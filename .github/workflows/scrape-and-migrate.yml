@@ -2,12 +2,20 @@ name: Daily scrape & migrate
 
 on:
   schedule:
-    - cron: "15 6 * * *"   # 06:15 UTC daily
-    # Backups: GitHub sometimes never starts a scheduled run (it skipped
-    # 2026-12-02 entirely, on a matchweek day). These retry later; the
-    # check job below makes them no-ops when today's data is already in.
-    - cron: "45 8 * * *"   # 08:45 UTC
-    - cron: "15 13 * * *"  # 13:15 UTC
+    # Market bids settle ~07:00 CET (06:00 UTC), so a scrape is only
+    # useful after that: earlier, it shows players that expire at 07:00.
+    # GitHub starts scheduled runs late, sometimes by 12-20 hours (since
+    # 2026-12-04 the 06:15 run has landed between 15:30 and 04:00 next
+    # day), and sometimes never. So: several tries spread over the
+    # morning, off the busy :00/:15 minutes, and the check job below runs
+    # only the first one that lands after the settle time.
+    - cron: "7 6 * * *"    # 06:07 UTC
+    - cron: "37 6 * * *"   # 06:37 UTC
+    - cron: "23 7 * * *"   # 07:23 UTC
+    - cron: "11 8 * * *"   # 08:11 UTC
+    - cron: "47 9 * * *"   # 09:47 UTC
+    - cron: "29 11 * * *"  # 11:29 UTC
+    - cron: "13 14 * * *"  # 14:13 UTC
   workflow_dispatch: {}
 
 permissions:
@@ -37,8 +45,16 @@ jobs:
           if [ "${{ github.event_name }}" != "schedule" ]; then
             echo "should_run=true" >> "$GITHUB_OUTPUT"; exit 0
           fi
+          # A run that GitHub starts after midnight but before the 07:00 CET
+          # bid settle would scrape a market that's about to expire, and
+          # then (as on 2026-12-11) block the useful morning run. Skip it.
           today=$(date -u +%Y-%m-%d)
-          done=$(git log origin/main --since="${today}T00:00:00Z" --author="github-actions" \
+          settle="${today}T06:05:00Z"
+          if [ "$(date -u +%s)" -lt "$(date -u -d "$settle" +%s)" ]; then
+            echo "Before today's bid settle ($settle), skipping"
+            echo "should_run=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          done=$(git log origin/main --since="$settle" --author="github-actions" \
                  --grep="^data: update CSV/DB from run" --format=%h | head -1)
           if [ -n "$done" ]; then
             echo "Today's scrape is already in ($done), skipping"

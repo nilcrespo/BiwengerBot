@@ -38,18 +38,18 @@ Athletic,Inaki Williams,90%
 Athletic,Benat Gerenabarrena,50%
 Athletic,Peio Canales,50%
 Athletic,Hugo Rincon,50%
+Athletic,Dani Vivian,40%
 Athletic,Robert Navarro,30%
-Athletic,Yeray Alvarez,30%
 Athletic,Alejandro Rego,10%
 Athletic,Mikel Jauregizar,10%
 Athletic,Maroan Sannadi,10%
-Athletic,Dani Vivian,10%
 Athletic,Johaneko Louis-Jean,10%
 Athletic,Alex Padilla,5%
 Athletic,Nico Serrano,0%
 Athletic,Alvaro Djalo,0%
 Athletic,Gorka Guruzeta,0%
 Athletic,Unai Egiluz,0%
+Athletic,Yeray Alvarez,0%
 Atletico,Jan Oblak,95%
 Atletico,Cristian Romero,70%
 Atletico,David Hancko,90%
@@ -100,23 +100,23 @@ Barcelona,Frenkie De Jong,0%
 Barcelona,Lamine Yamal,0%
 Barcelona,Roony Bardghji,0%
 Betis,Alvaro Valles,95%
-Betis,Marc Bartra,90%
-Betis,Natan,50%
+Betis,Marc Bartra,80%
+Betis,Natan,80%
 Betis,Angel Ortiz,50%
-Betis,Fran Garcia,90%
+Betis,Fran Garcia,70%
 Betis,Nelson Deossa,50%
 Betis,Marc Roca,80%
 Betis,Isco Alarcon,90%
-Betis,Aitor Ruibal,50%
+Betis,Rodrigo Riquelme,50%
 Betis,Abde Ezzalzouli,90%
 Betis,Cucho Hernandez,70%
 Betis,Pablo Fornals,50%
-Betis,Rodrigo Riquelme,50%
 Betis,Hector Bellerin,50%
-Betis,Diego Javier Llorente,50%
+Betis,Aitor Ruibal,40%
+Betis,Diego Javier Llorente,40%
+Betis,Junior Firpo,30%
 Betis,Troy Parrott,30%
 Betis,Facundo Bernal,30%
-Betis,Junior Firpo,10%
 Betis,Alvaro Fidalgo,10%
 Betis,Jose Antonio Morante,10%
 Betis,Diego Conde,5%
@@ -175,11 +175,11 @@ Elche,Matia Barzic,10%
 Elche,Alejandro Iturbe,10%
 Elche,Adam Boayar,0%
 Elche,Yago Santiago,0%
+Elche,Ruben Sanchez,0%
 Elche,Bambo Diaby,0%
 Elche,Thomas Lemar,0%
 Elche,Facundo Buonanotte,0%
 Elche,Federico Redondo,0%
-Elche,Ruben Sanchez,0%
 Espanyol,Angel Fortuno,90%
 Espanyol,Vanja Drkusic,70%
 Espanyol,Clemens Riedel,70%
@@ -282,7 +282,7 @@ Osasuna,Unai Santos,0%
 Osasuna,Moi Gomez,0%
 Osasuna,Aitor Fernandez,0%
 Rayo Vallecano,Emil Audero,95%
-Rayo Vallecano,Florian Lejeune,50%
+Rayo Vallecano,Florian Lejeune,70%
 Rayo Vallecano,Pathe Ciss,90%
 Rayo Vallecano,Andrei Ratiu,90%
 Rayo Vallecano,Adria Pedrosa,80%
@@ -293,7 +293,7 @@ Rayo Vallecano,Jorge De Frutos,90%
 Rayo Vallecano,Alvaro Garcia,80%
 Rayo Vallecano,Sergio Camello,70%
 Rayo Vallecano,Oscar Valentin,50%
-Rayo Vallecano,Mujaid Sadick,50%
+Rayo Vallecano,Mujaid Sadick,30%
 Rayo Vallecano,Georgiy Tsitaishvili,30%
 Rayo Vallecano,Alemão,30%
 Rayo Vallecano,Jozhua Vertrouwd,20%
@@ -309,8 +309,8 @@ Rayo Vallecano,Pedro Diaz,0%
 Rayo Vallecano,Luiz Felipe,0%
 Rayo Vallecano,Augusto Batalla,0%
 Real Madrid,Thibaut Courtois,95%
-Real Madrid,Antonio Rudiger,50%
-Real Madrid,Dean Huijsen,70%
+Real Madrid,Ibrahima Konate,70%
+Real Madrid,Antonio Rudiger,80%
 Real Madrid,Federico Valverde,90%
 Real Madrid,Alvaro F. Carreras,50%
 Real Madrid,Bernardo Silva,50%
@@ -321,7 +321,6 @@ Real Madrid,Yan Diomande,70%
 Real Madrid,Kylian Mbappe,95%
 Real Madrid,Eduardo Camavinga,50%
 Real Madrid,Marc Cucurella,50%
-Real Madrid,Ibrahima Konate,50%
 Real Madrid,Vinicius Junior,40%
 Real Madrid,Eder Militão,30%
 Real Madrid,Trent Alexander-Arnold,20%
@@ -334,6 +333,7 @@ Real Madrid,Andriy Lunin,5%
 Real Madrid,Thiago Pitarch,0%
 Real Madrid,Raul Asencio,0%
 Real Madrid,Rodrygo Goes,0%
+Real Madrid,Dean Huijsen,0%
 Real Sociedad,Alex Remiro,90%
 Real Sociedad,Mamadou Sarr,80%
 Real Sociedad,Jon Martin,70%
@@ -374,13 +374,13 @@ Sevilla,Isaac Romero,30%
 Sevilla,Chidera Ejuke,30%
 Sevilla,Robbie Ure,20%
 Sevilla,Arouna Sangante,20%
-Sevilla,Peque,10%
 Sevilla,Fran Gonzalez,5%
 Sevilla,Julio Diaz,5%
 Sevilla,Manu Bueno,0%
 Sevilla,Miguel Sierra,0%
 Sevilla,Marcão,0%
 Sevilla,Fabio Cardoso,0%
+Sevilla,Peque,10%
 Sevilla,Alfonso Gonzalez,0%
 Sevilla,Jose Angel Carmona,0%
 Valencia,Stole Dimitrievski,95%
@@ -412,9 +412,9 @@ Valencia,Aliou Dieng,0%
 Valencia,Hugo Duro,0%
 Valencia,Diego Lopez,0%
 Villarreal,Luiz Junior,50%
-Villarreal,Santiago Mourino,60%
+Villarreal,Santiago Mourino,70%
 Villarreal,Logan Costa,90%
-Villarreal,Alex Freeman,70%
+Villarreal,Alex Freeman,60%
 Villarreal,Carlos Romero,50%
 Villarreal,Pape Gueye,80%
 Villarreal,Santi Comesana,50%
@@ -482,9 +482,9 @@ Deportivo,Jonathan Asp Jensen,10%
 Deportivo,Bright Ede,10%
 Deportivo,Zakaria Eddahchouri,10%
 Deportivo,Angelino,10%
+Deportivo,Arnau Comas,10%
 Deportivo,Alvaro Fernandez,10%
 Deportivo,Dani Barcia,0%
-Deportivo,Arnau Comas,0%
 Deportivo,Kevin Sanchez,0%
 Deportivo,German Parreno,0%
 Deportivo,Noe Carrillo,0%
@@ -494,15 +494,16 @@ Malaga,Angel Recio,70%
 Malaga,Juan Berrocal,50%
 Malaga,Joaquin Munoz,60%
 Malaga,Oscar Gonzalez,50%
-Malaga,Rafa Rodriguez,70%
-Malaga,David Larrubia,50%
-Malaga,Pablo Martinez,60%
-Malaga,Adrian Nino,80%
-Malaga,Chupete,50%
+Malaga,Pablo Martinez,70%
+Malaga,Rafa Rodriguez,50%
+Malaga,David Larrubia,70%
 Malaga,Juan Cruz,50%
+Malaga,Adrian Nino,80%
+Malaga,Chupete,70%
+Malaga,Jens Cajuste,50%
 Malaga,Ramon Enriquez,50%
 Malaga,Diego Murillo,50%
-Malaga,Jens Cajuste,50%
+Malaga,Izan Merino,50%
 Malaga,Jose Salinas,40%
 Malaga,Einar Galilea,30%
 Malaga,Fernando Calero,30%

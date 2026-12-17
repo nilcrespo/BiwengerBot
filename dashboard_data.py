@@ -120,11 +120,7 @@ def build_dashboard_data(conn, date):
     # for why this is done in Python rather than a SQL join: exact match
     # after accent folding, falling back to a club-scoped surname/subset
     # match that's only trusted when it resolves to exactly one candidate) ---
-    prob_df = pd.read_sql(
-        "SELECT player_name, team_name, probability FROM player_probabilities "
-        "WHERE scraped_at LIKE ? AND probability != '0%'",
-        conn, params=(d,)
-    )
+    prob_df = recommenders.load_probabilities(conn, d)
     market = attach_probabilities(market, prob_df)
     team_players = attach_probabilities(team_players, prob_df)
 

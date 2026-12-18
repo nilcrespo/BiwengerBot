@@ -10,6 +10,8 @@ from statistics import NormalDist
 
 import pandas as pd
 
+import fixtures
+
 # ---------- Player <-> start-probability matching ----------
 # Biwenger (player/club names) and futbolfantasy.com (probability source)
 # don't always agree on how to write the same real person: accents differ
@@ -1402,6 +1404,11 @@ def build_recommendations(conn, date):
     ].copy()
     base_roster.loc[:, 'this_ppm'] = (base_roster['this_season_pts'] / base_roster['played'].replace(0, pd.NA)).fillna(0)
     base_roster.loc[:, 'has_this_signal'] = base_roster['played'] > 0
+    # Upcoming fixtures over the next few rounds, so a signing facing
+    # Barcelona and Real Madrid next isn't valued like one facing the
+    # bottom of the table (fixtures.py).
+    buy_deltas, _ = fixtures.fixture_deltas(conn, rounds=fixtures.BUY_HORIZON_ROUNDS)
+    base_roster.loc[:, 'fixture_delta'] = base_roster['club'].map(fixtures.club_key).map(buy_deltas).fillna(0)
     baseline_xi = _solve_best_eleven(base_roster, rounds_played)
     baseline_total = baseline_xi['total_projected_points']
     baseline_has_xi = bool(baseline_xi.get('formation'))
@@ -1421,6 +1428,7 @@ def build_recommendations(conn, date):
             'price': row['price'], 'status': row['status'], 'start_pct': row['start_pct'],
             'last_season_pts': row['last_season_pts'], 'this_ppm': candidate_ppm,
             'has_this_signal': row['this_season_pts'] > 0,
+            'fixture_delta': buy_deltas.get(fixtures.club_key(row['club']), 0.0),
         }])
         simulated = pd.concat([remaining, candidate], ignore_index=True)
         simulated_xi = _solve_best_eleven(simulated, rounds_played)
@@ -2016,6 +2024,11 @@ def build_best_eleven(conn, date):
     # count, so its caller approximates this differently.
     roster.loc[:, 'this_ppm'] = (roster['this_season_pts'] / roster['played'].replace(0, pd.NA)).fillna(0)
     roster.loc[:, 'has_this_signal'] = roster['played'] > 0
+    deltas, next_opp = fixtures.fixture_deltas(conn, rounds=1)
+    if deltas:
+        keys = roster['club'].map(fixtures.club_key)
+        roster.loc[:, 'fixture_delta'] = keys.map(deltas).fillna(0).round(2)
+        roster.loc[:, 'opponent'] = keys.map(next_opp)
     return _solve_best_eleven(roster, rounds_played)
 
 
@@ -2071,6 +2084,11 @@ def _solve_best_eleven(roster, rounds_played):
     has_signal = roster['has_this_signal'] | (roster['last_season_pts'] > 0)
     if has_signal.any():
         blended_ppm = blended_ppm.where(has_signal, blended_ppm[has_signal].median())
+    # Opponent strength (fixtures.py): a tough fixture lowers this
+    # round's expected points, an easy one raises them. Callers that
+    # know the fixtures set `fixture_delta`; without it nothing changes.
+    if 'fixture_delta' in roster:
+        blended_ppm = blended_ppm + roster['fixture_delta'].fillna(0)
     # Two different numbers, deliberately kept apart. selection_value
     # prices in whether a player actually plays at all — a doubtful bench
     # risk shouldn't outrank a nailed-on starter just because he's more
@@ -2164,6 +2182,7 @@ def _solve_best_eleven(roster, rounds_played):
 
     keep_cols = ['player', 'position', 'club', 'price', 'status', 'start_pct',
                  'projected_points', 'is_captain', 'is_ariete', 'slot']
+    keep_cols += [c for c in ('opponent', 'fixture_delta') if c in roster]
     return {
         'formation': best['formation'],
         'starters': to_records(starters[keep_cols]),

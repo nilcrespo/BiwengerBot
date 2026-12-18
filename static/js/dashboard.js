@@ -333,6 +333,15 @@ function renderRoundScores(data) {
 // by row (forwards up top, keeper at the back) than as a sortable list,
 // and there's exactly one fixed slot per formation position rather than
 // an open-ended dataset a column-sort would make sense of.
+// The opponent's share of the projection (fixtures.py), shown only when
+// it moves the number by at least a quarter of a point.
+function fixtureNote(p) {
+  const d = parseFloat(p.fixture_delta);
+  if (!d || Math.abs(d) < 0.25) return '';
+  const label = d > 0 ? 'easy fixture' : 'tough fixture';
+  return ` <span title="${label}: ${d > 0 ? '+' : ''}${d.toFixed(1)} pts">${d > 0 ? '▲' : '▼'}</span>`;
+}
+
 function playerChipHtml(p) {
   const captain = p.is_captain
     ? '<span class="chip-captain" title="Captain — scores double">C</span>' : '';
@@ -341,8 +350,8 @@ function playerChipHtml(p) {
   return `
     <div class="player-chip" title="${escapeHtml(p.player)} (${escapeHtml(p.club)}) — ${escapeHtml(p.start_pct)}% start chance">
       <span class="chip-name">${escapeHtml(p.player)}${captain}${ariete}</span>
-      <span class="chip-club">${escapeHtml(p.club)}</span>
-      <span class="chip-pts">${formatNumber(p.projected_points)} pts</span>
+      <span class="chip-club">${escapeHtml(p.club)}${p.opponent ? ` ${escapeHtml(p.opponent)}` : ''}</span>
+      <span class="chip-pts">${formatNumber(p.projected_points)} pts${fixtureNote(p)}</span>
     </div>
   `;
 }

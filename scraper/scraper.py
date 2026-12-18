@@ -1071,28 +1071,46 @@ def get_next_round(page) -> dict:
     # handful is plenty: the next lock is never more than a couple away.
     if current_id in ids:
         start_at = ids.index(current_id)
-        candidates = ids[start_at:start_at + 4]
+        candidates = ids[start_at:start_at + 6]
     else:
         # Without knowing where we are in the season, only the current
         # round's own fixtures can be trusted (not round 1 onwards).
         candidates = [current_id] if current_id else []
 
     now = _time.time()
+    info = None
     for round_id in candidates:
         data = current if round_id == current_id else _fetch_round(round_id, version)
         if not data or (data.get("part") or 1) != 1:
             continue
-        kickoffs = [g.get("date") for g in (data.get("games") or []) if g.get("date")]
+        games = data.get("games") or []
+        kickoffs = [g.get("date") for g in games if g.get("date")]
         if not kickoffs:
             continue
         first = min(kickoffs)
-        if first > now:
+        if info is None and first > now:
             info = {"round_id": data.get("id") or round_id,
                     "round_name": data.get("name"),
-                    "start": int(first)}
+                    "start": int(first),
+                    "fixtures": []}
             print(f"📅 Next matchweek: {info['round_name']} locks at "
                   f"{pd.Timestamp(first, unit='s', tz='Europe/Madrid'):%a %d %b %H:%M}")
-            return info
+        if info is None:
+            continue
+        # The next round's fixtures and the two after it, for
+        # fixtures.py's opponent adjustment (lineups use the next round,
+        # buy advice the three).
+        for g in games:
+            home, away = (g.get("home") or {}).get("name"), (g.get("away") or {}).get("name")
+            if home and away:
+                info["fixtures"].append({"round_id": data.get("id") or round_id,
+                                         "round_name": data.get("name"),
+                                         "home": home, "away": away,
+                                         "date": g.get("date")})
+        if len({f["round_id"] for f in info["fixtures"]}) >= 3:
+            break
+    if info:
+        return info
 
     print("⚠️ Could not find an upcoming round with fixture dates")
     return {}

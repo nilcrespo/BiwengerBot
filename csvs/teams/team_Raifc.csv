@@ -1,18 +1,17 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-RaiFC,Raifc,Goalkeeper,Real Madrid,Courtois,78,0,6760000,-10000.0,Fit,16,4.9,39,4.9,39,4.9
-RaiFC,Raifc,Defender,Athletic,Laporte,75,0,4360000,60000.0,Fit,15,5.0,43,6.1,32,4.0
-RaiFC,Raifc,Defender,Betis,Fran Garcia,56,0,3410000,30000.0,Fit,14,4.0,31,4.4,25,3.6
-RaiFC,Raifc,Defender,Real Madrid,Rudiger,49,0,2790000,200000.0,Fit,7,7.0,20,5.0,29,9.7
-RaiFC,Raifc,Defender,Villarreal,Santiago Mourino,47,0,2260000,160000.0,Fit,13,3.6,26,4.3,21,3.0
-RaiFC,Raifc,Defender,Alaves,Jonny,45,0,1260000,20000.0,Fit,14,3.2,24,4.0,21,2.6
-RaiFC,Raifc,Defender,Valencia,Arnau Martinez,37,0,1250000,60000.0,Fit,12,3.1,6,1.5,31,3.9
-RaiFC,Raifc,Midfielder,Villarreal,Pape Gueye,101,0,8490000,140000.0,Fit,15,6.7,46,6.6,55,6.9
-RaiFC,Raifc,Midfielder/Forward,Atletico,Giuliano Simeone,100,0,10100000,60000.0,Fit,17,5.9,56,7.0,44,4.9
-RaiFC,Raifc,Midfielder,Betis,Marc Roca,65,0,3620000,-10000.0,Fit,13,5.0,33,5.5,32,4.6
-RaiFC,Raifc,Midfielder,Deportivo,Marc Casado,29,0,2870000,-50000.0,Fit,8,3.6,11,3.7,18,3.6
-RaiFC,Raifc,Midfielder,Malaga,Cajuste,25,0,700000,-20000.0,Fit,6,4.2,14,4.7,11,3.7
-RaiFC,Raifc,Forward,Racing,Zabiri,129,0,13380000,170000.0,One yellow card away from suspension,16,8.1,77,9.6,52,6.5
-RaiFC,Raifc,Forward/Midfielder,Rayo Vallecano,Alvaro Garcia,77,0,3470000,50000.0,Fit,15,5.1,44,5.5,33,4.7
-RaiFC,Raifc,Forward,Athletic,Inaki Williams,70,0,5250000,-40000.0,Fit,16,4.4,40,5.0,30,3.8
-RaiFC,Raifc,Forward,Levante,Etta Eyong,35,0,1270000,10000.0,Fit,11,3.2,25,4.2,10,2.0
+RaiFC,Raifc,Goalkeeper,Real Madrid,Courtois,78,0,6690000,-70000.0,Fit,16,4.9,39,4.9,39,4.9
+RaiFC,Raifc,Defender,Athletic,Laporte,75,0,4390000,30000.0,Fit,15,5.0,43,6.1,32,4.0
+RaiFC,Raifc,Defender,Betis,Fran Garcia,56,0,3420000,10000.0,Fit,14,4.0,31,4.4,25,3.6
+RaiFC,Raifc,Defender,Real Madrid,Rudiger,49,0,2970000,180000.0,Fit,7,7.0,20,5.0,29,9.7
+RaiFC,Raifc,Defender,Villarreal,Santiago Mourino,47,0,2400000,140000.0,Fit,13,3.6,26,4.3,21,3.0
+RaiFC,Raifc,Defender,Alaves,Jonny,45,0,1280000,20000.0,Fit,14,3.2,24,4.0,21,2.6
+RaiFC,Raifc,Defender,Valencia,Arnau Martinez,37,0,1310000,60000.0,Fit,12,3.1,6,1.5,31,3.9
+RaiFC,Raifc,Midfielder,Villarreal,Pape Gueye,101,0,8610000,120000.0,Fit,15,6.7,46,6.6,55,6.9
+RaiFC,Raifc,Midfielder/Forward,Atletico,Giuliano Simeone,100,0,10140000,40000.0,Fit,17,5.9,56,7.0,44,4.9
+RaiFC,Raifc,Midfielder,Betis,Marc Roca,65,0,3600000,-20000.0,Fit,13,5.0,33,5.5,32,4.6
+RaiFC,Raifc,Midfielder,Deportivo,Marc Casado,29,0,2820000,-50000.0,Fit,8,3.6,11,3.7,18,3.6
+RaiFC,Raifc,Forward,Racing,Zabiri,129,0,13450000,70000.0,One yellow card away from suspension,16,8.1,77,9.6,52,6.5
+RaiFC,Raifc,Forward/Midfielder,Rayo Vallecano,Alvaro Garcia,77,0,3490000,20000.0,Fit,15,5.1,44,5.5,33,4.7
+RaiFC,Raifc,Forward,Athletic,Inaki Williams,70,0,5240000,-10000.0,Fit,16,4.4,40,5.0,30,3.8
+RaiFC,Raifc,Forward,Levante,Etta Eyong,35,0,1280000,10000.0,Fit,11,3.2,25,4.2,10,2.0
 RaiFC,Raifc,Coach,Villarreal,Inigo Perez,24,0,1250000,0.0,Fit,16,1.5,13,1.6,11,1.4

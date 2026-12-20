@@ -1,18 +1,18 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Locombia FC,Locombia_Fc,Goalkeeper,Sevilla,Odysseas,53,0,1930000,20000.0,Fit,16,3.3,21,2.6,32,4.0
-Locombia FC,Locombia_Fc,Defender,Real Madrid,Huijsen,91,0,8470000,-340000.0,Injured. Sprain of the lateral collateral ligament in the right knee. Estimated return: Early January.,15,6.1,34,5.7,57,6.3
-Locombia FC,Locombia_Fc,Defender,Rayo Vallecano,Ratiu,66,0,4710000,50000.0,Fit,13,5.1,43,6.1,23,3.8
-Locombia FC,Locombia_Fc,Defender,Atletico,Cristian Romero,52,0,5920000,30000.0,Fit,7,7.4,19,6.3,33,8.3
-Locombia FC,Locombia_Fc,Defender,Espanyol,Riedel,44,0,1360000,70000.0,Fit,11,4.0,19,3.2,25,5.0
-Locombia FC,Locombia_Fc,Defender,Villarreal,Logan Costa,37,0,2720000,180000.0,Fit,6,6.2,32,6.4,5,5.0
-Locombia FC,Locombia_Fc,Defender,Athletic,Vivian,23,0,2800000,-20000.0,Fit,3,7.7,15,7.5,8,8.0
+Locombia FC,Locombia_Fc,Goalkeeper,Sevilla,Odysseas,60,0,1950000,20000.0,Fit,17,3.5,28,3.1,32,4.0
+Locombia FC,Locombia_Fc,Defender,Real Madrid,Huijsen,91,0,8340000,-130000.0,Injured. Sprain of the lateral collateral ligament in the right knee. Estimated return: Early January.,15,6.1,34,5.7,57,6.3
+Locombia FC,Locombia_Fc,Defender,Rayo Vallecano,Ratiu,66,0,4760000,50000.0,Fit,13,5.1,43,6.1,23,3.8
+Locombia FC,Locombia_Fc,Defender,Atletico,Cristian Romero,52,0,5950000,30000.0,Fit,7,7.4,19,6.3,33,8.3
+Locombia FC,Locombia_Fc,Defender,Espanyol,Riedel,47,0,1410000,50000.0,Fit,12,3.9,19,3.2,28,4.7
+Locombia FC,Locombia_Fc,Defender,Villarreal,Logan Costa,41,0,2890000,170000.0,Fit,7,5.9,32,6.4,9,4.5
+Locombia FC,Locombia_Fc,Defender,Athletic,Vivian,23,0,2780000,-20000.0,Fit,3,7.7,15,7.5,8,8.0
 Locombia FC,Locombia_Fc,Defender,Real Madrid,Militão,4,0,1730000,0.0,Fit,2,2.0,2,2.0,2,2.0
-Locombia FC,Locombia_Fc,Midfielder/Forward,Real Madrid,Arda Guler,157,0,20640000,60000.0,Fit,17,9.2,80,10.0,77,8.6
-Locombia FC,Locombia_Fc,Midfielder,Real Madrid,Bellingham,144,0,21940000,0.0,Fit,16,9.0,79,9.9,65,8.1
-Locombia FC,Locombia_Fc,Midfielder/Forward,Real Sociedad,Luka Sucic,95,0,8490000,20000.0,One yellow card away from suspension,16,5.9,33,3.7,62,8.9
-Locombia FC,Locombia_Fc,Midfielder/Forward,Villarreal,Moleiro,87,0,7860000,50000.0,Fit,16,5.4,49,6.1,38,4.8
-Locombia FC,Locombia_Fc,Midfielder,Athletic,Sancet,70,0,5480000,70000.0,Fit,13,5.4,28,4.0,42,7.0
-Locombia FC,Locombia_Fc,Midfielder,Alaves,Denis Suarez,53,0,1240000,20000.0,Fit,14,3.8,35,4.4,18,3.0
-Locombia FC,Locombia_Fc,Midfielder,Atletico,Johnny,48,0,2430000,10000.0,Fit,12,4.0,19,3.8,29,4.1
-Locombia FC,Locombia_Fc,Forward,Barcelona,Gabriel Jesus,66,0,3230000,30000.0,Fit,10,6.6,33,5.5,33,8.3
-Locombia FC,Locombia_Fc,Forward/Defender/Midfielder,Valencia,Rioja,44,0,1310000,20000.0,Fit,12,3.7,20,3.3,24,4.0
+Locombia FC,Locombia_Fc,Midfielder/Forward,Real Madrid,Arda Guler,157,0,20730000,90000.0,Fit,17,9.2,80,10.0,77,8.6
+Locombia FC,Locombia_Fc,Midfielder,Real Madrid,Bellingham,144,0,22030000,90000.0,Fit,16,9.0,79,9.9,65,8.1
+Locombia FC,Locombia_Fc,Midfielder/Forward,Real Sociedad,Luka Sucic,100,0,8510000,20000.0,One yellow card away from suspension,17,5.9,33,3.7,67,8.4
+Locombia FC,Locombia_Fc,Midfielder/Forward,Villarreal,Moleiro,91,0,7900000,40000.0,Fit,17,5.4,49,6.1,42,4.7
+Locombia FC,Locombia_Fc,Midfielder,Athletic,Sancet,70,0,5540000,60000.0,Fit,13,5.4,28,4.0,42,7.0
+Locombia FC,Locombia_Fc,Midfielder,Alaves,Denis Suarez,53,0,1240000,0.0,Fit,14,3.8,35,4.4,18,3.0
+Locombia FC,Locombia_Fc,Midfielder,Atletico,Johnny,48,0,2430000,0.0,Fit,12,4.0,19,3.8,29,4.1
+Locombia FC,Locombia_Fc,Forward,Barcelona,Gabriel Jesus,70,0,3250000,20000.0,Fit,11,6.4,37,5.3,33,8.3
+Locombia FC,Locombia_Fc,Forward/Defender/Midfielder,Valencia,Rioja,46,0,1310000,0.0,Fit,13,3.5,22,3.1,24,4.0

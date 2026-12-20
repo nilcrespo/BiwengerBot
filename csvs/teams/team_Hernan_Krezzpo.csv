@@ -1,18 +1,20 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Athletic,Unai Simon,74,0,3730000,0.0,Fit,16,4.6,33,4.1,41,5.1
-Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Barcelona,Livakovic,5,0,390000,0.0,Fit,1,5.0,0,0.0,5,5.0
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,De La Fuente,86,0,4260000,30000.0,One yellow card away from suspension,14,6.1,48,6.9,38,5.4
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Sevilla,Suazo,78,0,4000000,40000.0,One yellow card away from suspension,16,4.9,46,5.8,32,4.0
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Athletic,Yuri,59,0,2670000,20000.0,Fit,14,4.2,32,4.0,27,4.5
-Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,Marc Santos,24,0,800000,0.0,Fit,7,3.4,15,3.8,9,3.0
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Barcelona,Pedri,115,0,16310000,40000.0,Fit,16,7.2,63,7.0,52,7.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Betis,Isco,104,0,15050000,90000.0,Fit,15,6.9,59,8.4,45,5.6
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Sevilla,Agoume,84,0,4500000,20000.0,One yellow card away from suspension,16,5.3,41,5.1,43,5.4
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Real Madrid,Camavinga,71,0,4240000,110000.0,Fit,15,4.7,25,3.6,46,5.8
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Deportivo,Amatucci,67,0,3200000,10000.0,One yellow card away from suspension,14,4.8,33,5.5,34,4.3
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Defender,Rayo Vallecano,Pathe Ciss,60,0,3130000,30000.0,Fit,15,4.0,28,4.0,32,4.0
-Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Forward,Osasuna,Barja,32,0,390000,0.0,One yellow card away from suspension,11,2.9,18,2.6,14,3.5
-Hernan Krezzpo,Hernan_Krezzpo,Forward,Deportivo,Aubameyang,108,0,14640000,70000.0,Fit,13,8.3,50,7.1,58,9.7
-Hernan Krezzpo,Hernan_Krezzpo,Forward,Rayo Vallecano,Camello,107,0,8310000,20000.0,Fit,15,7.1,52,7.4,55,6.9
-Hernan Krezzpo,Hernan_Krezzpo,Forward/Midfielder,Sevilla,Felix Correia,64,0,5310000,0.0,Fit,12,5.3,35,5.8,29,4.8
-Hernan Krezzpo,Hernan_Krezzpo,Coach,Espanyol,Eder Sarabia,10,0,650000,0.0,Fit,6,1.7,3,1.0,7,2.3
+Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Athletic,Unai Simon,74,0,3720000,-10000.0,Fit,16,4.6,33,4.1,41,5.1
+Hernan Krezzpo,Hernan_Krezzpo,Goalkeeper,Barcelona,Livakovic,12,0,410000,20000.0,Fit,2,6.0,7,7.0,5,5.0
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,De La Fuente,86,0,4290000,30000.0,One yellow card away from suspension,14,6.1,48,6.9,38,5.4
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Sevilla,Suazo,86,0,4060000,60000.0,One yellow card away from suspension,17,5.1,54,6.0,32,4.0
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Athletic,Yuri,59,0,2690000,20000.0,Fit,14,4.2,32,4.0,27,4.5
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Levante,Marc Santos,24,0,790000,-10000.0,Fit,7,3.4,15,3.8,9,3.0
+Hernan Krezzpo,Hernan_Krezzpo,Defender,Elche,Lomonaco,0,0,210000,-10000.0,Fit,0,0.0,0,0.0,0,0.0
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Barcelona,Pedri,121,0,16410000,100000.0,Fit,17,7.1,69,6.9,52,7.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Betis,Isco,104,0,15180000,130000.0,Fit,15,6.9,59,8.4,45,5.6
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Sevilla,Agoume,91,0,4530000,30000.0,Suspended. Accumulation of yellow cards.,17,5.4,48,5.3,43,5.4
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Real Madrid,Camavinga,71,0,4360000,120000.0,Fit,15,4.7,25,3.6,46,5.8
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder,Deportivo,Amatucci,67,0,3220000,20000.0,One yellow card away from suspension,14,4.8,33,5.5,34,4.3
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Defender,Rayo Vallecano,Pathe Ciss,60,0,3150000,20000.0,Fit,15,4.0,28,4.0,32,4.0
+Hernan Krezzpo,Hernan_Krezzpo,Midfielder/Forward,Osasuna,Barja,35,0,390000,0.0,One yellow card away from suspension,12,2.9,21,2.6,14,3.5
+Hernan Krezzpo,Hernan_Krezzpo,Forward,Deportivo,Aubameyang,108,0,14730000,90000.0,Fit,13,8.3,50,7.1,58,9.7
+Hernan Krezzpo,Hernan_Krezzpo,Forward,Rayo Vallecano,Camello,107,0,8320000,10000.0,Fit,15,7.1,52,7.4,55,6.9
+Hernan Krezzpo,Hernan_Krezzpo,Forward/Midfielder,Levante,Brugue,83,0,3220000,-30000.0,Fit,15,5.5,59,7.4,24,3.4
+Hernan Krezzpo,Hernan_Krezzpo,Forward/Midfielder,Sevilla,Felix Correia,74,0,5330000,20000.0,Fit,13,5.7,45,6.4,29,4.8
+Hernan Krezzpo,Hernan_Krezzpo,Coach,Espanyol,Eder Sarabia,13,0,650000,0.0,Fit,7,1.9,3,1.0,10,2.5

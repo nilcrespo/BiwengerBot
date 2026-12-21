@@ -1,25 +1,24 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Patsi F.C,Patsi_FC,Goalkeeper,Rayo Vallecano,Audero,50,0,1640000,0.0,Fit,12,4.2,20,3.3,30,5.0
-Patsi F.C,Patsi_FC,Defender,Sevilla,Kike Salas,95,0,6980000,90000.0,Fit,15,6.3,56,7.0,39,5.6
-Patsi F.C,Patsi_FC,Defender/Midfielder,Villarreal,Carlos Romero,68,0,3680000,70000.0,Fit,13,5.2,36,7.2,32,4.0
-Patsi F.C,Patsi_FC,Defender,Valencia,Tarrega,56,0,3050000,0.0,Fit,14,4.0,28,3.5,28,4.7
-Patsi F.C,Patsi_FC,Defender,Betis,Bellerin,51,0,2300000,-10000.0,Fit,15,3.4,30,3.8,21,3.0
-Patsi F.C,Patsi_FC,Defender,Levante,Mandi,51,0,1190000,-10000.0,One yellow card away from suspension,14,3.6,21,3.0,30,4.3
-Patsi F.C,Patsi_FC,Defender,Rayo Vallecano,Sadick,30,0,510000,-10000.0,Fit,10,3.0,18,3.6,12,2.4
-Patsi F.C,Patsi_FC,Midfielder,Espanyol,Exposito,90,0,5070000,0.0,Doubtful. Shoulder discomfort.,16,5.6,39,4.9,51,6.4
-Patsi F.C,Patsi_FC,Midfielder/Forward,Racing,Sergio Canales,77,0,4780000,40000.0,Fit,17,4.5,49,6.1,28,3.1
-Patsi F.C,Patsi_FC,Midfielder,Villarreal,Macia,45,0,1090000,10000.0,Fit,13,3.5,23,3.8,22,3.1
-Patsi F.C,Patsi_FC,Midfielder/Defender/Forward,Levante,Victor Garcia,35,0,500000,-10000.0,Fit,14,2.5,22,3.1,13,1.9
-Patsi F.C,Patsi_FC,Midfielder,Levante,Sotelo,15,0,440000,0.0,Fit,6,2.5,12,4.0,3,1.0
-Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,95,0,12870000,60000.0,Fit,15,6.3,55,6.9,40,5.7
-Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,95,0,11500000,60000.0,Fit,17,5.6,41,5.1,54,6.0
-Patsi F.C,Patsi_FC,Forward/Midfielder,Betis,Ez Abde,91,0,12120000,50000.0,Fit,13,7.0,46,7.7,45,6.4
-Patsi F.C,Patsi_FC,Forward,Betis,Cucho,59,0,5680000,0.0,Fit,13,4.5,26,3.7,33,5.5
-Patsi F.C,Patsi_FC,Forward,Real Madrid,Espi,49,0,1660000,20000.0,Fit,12,4.1,22,4.4,27,3.9
-Patsi F.C,Patsi_FC,Forward,Levante,Ratkov,44,0,1570000,110000.0,Fit,10,4.4,32,5.3,12,3.0
-Patsi F.C,Patsi_FC,Forward,Betis,Parrott,39,0,1550000,-20000.0,Fit,13,3.0,23,3.3,16,2.7
-Patsi F.C,Patsi_FC,Forward,Valencia,Sadiq,38,0,1620000,10000.0,Fit,10,3.8,6,1.2,32,6.4
-Patsi F.C,Patsi_FC,Forward,Atletico,Sørloth,9,0,1240000,-10000.0,Injured. Muscle injury in the right leg. Estimated return: Late December.,5,1.8,1,0.5,8,2.7
-Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Puado,9,0,970000,-10000.0,Fit,6,1.5,2,0.7,7,2.3
+Patsi F.C,Patsi_FC,Goalkeeper,Rayo Vallecano,Audero,52,0,1630000,-10000.0,Fit,13,4.0,22,3.1,30,5.0
+Patsi F.C,Patsi_FC,Defender,Sevilla,Kike Salas,95,0,7070000,90000.0,Fit,15,6.3,56,7.0,39,5.6
+Patsi F.C,Patsi_FC,Defender/Midfielder,Villarreal,Carlos Romero,68,0,3770000,90000.0,Fit,13,5.2,36,7.2,32,4.0
+Patsi F.C,Patsi_FC,Defender,Levante,Mandi,57,0,1180000,-10000.0,One yellow card away from suspension,15,3.8,21,3.0,36,4.5
+Patsi F.C,Patsi_FC,Defender,Valencia,Tarrega,56,0,3010000,-40000.0,Fit,14,4.0,28,3.5,28,4.7
+Patsi F.C,Patsi_FC,Defender,Betis,Bellerin,51,0,2290000,-10000.0,Fit,15,3.4,30,3.8,21,3.0
+Patsi F.C,Patsi_FC,Defender,Rayo Vallecano,Sadick,33,0,500000,-10000.0,Fit,11,3.0,21,3.5,12,2.4
+Patsi F.C,Patsi_FC,Midfielder,Espanyol,Exposito,90,0,4880000,-190000.0,Injured. Acromioclavicular dislocation of the right shoulder. Estimated return: Undetermined.,16,5.6,39,4.9,51,6.4
+Patsi F.C,Patsi_FC,Midfielder/Forward,Racing,Sergio Canales,77,0,4810000,30000.0,Fit,17,4.5,49,6.1,28,3.1
+Patsi F.C,Patsi_FC,Midfielder,Villarreal,Macia,45,0,1090000,0.0,Fit,13,3.5,23,3.8,22,3.1
+Patsi F.C,Patsi_FC,Midfielder/Defender/Forward,Levante,Victor Garcia,37,0,490000,-10000.0,Fit,15,2.5,22,3.1,15,1.9
+Patsi F.C,Patsi_FC,Midfielder,Levante,Sotelo,18,0,440000,0.0,Fit,7,2.6,12,4.0,6,1.5
+Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,95,0,12920000,50000.0,Fit,15,6.3,55,6.9,40,5.7
+Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,95,0,11570000,70000.0,Fit,17,5.6,41,5.1,54,6.0
+Patsi F.C,Patsi_FC,Forward/Midfielder,Betis,Ez Abde,91,0,12200000,80000.0,Fit,13,7.0,46,7.7,45,6.4
+Patsi F.C,Patsi_FC,Forward,Betis,Cucho,59,0,5700000,20000.0,Fit,13,4.5,26,3.7,33,5.5
+Patsi F.C,Patsi_FC,Forward,Levante,Ratkov,46,0,1640000,70000.0,Fit,11,4.2,32,5.3,14,2.8
+Patsi F.C,Patsi_FC,Forward,Betis,Parrott,39,0,1530000,-20000.0,Fit,13,3.0,23,3.3,16,2.7
+Patsi F.C,Patsi_FC,Forward,Valencia,Sadiq,38,0,1600000,-20000.0,Fit,10,3.8,6,1.2,32,6.4
+Patsi F.C,Patsi_FC,Forward,Atletico,Sørloth,9,0,1240000,0.0,Doubtful. Muscle injury in the right leg.,5,1.8,1,0.5,8,2.7
+Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Puado,9,0,950000,-20000.0,Fit,6,1.5,2,0.7,7,2.3
 Patsi F.C,Patsi_FC,Forward,Rayo Vallecano,De Tomas,0,0,210000,0.0,Fit,0,0.0,0,0.0,0,0.0
 Patsi F.C,Patsi_FC,Forward,Getafe,Juanmi,0,22,150000,0.0,Injured. Surgery on the patellar tendon. Estimated return: Undetermined.,0,0.0,0,0.0,0,0.0

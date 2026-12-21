@@ -1,21 +1,21 @@
 position,club,name,price,change,status,owner,last_sale,recent_pts,this_season_pts,last_season_pts,scraped_at
-Defender,Barcelona,Eric Garcia,6810000,40000.0,,Free Agent,"6,810,000",26,78,0,2026-12-20
-Defender,Getafe,Carvajal,1250000,-10000.0,,Free Agent,"1,250,000",3,11,0,2026-12-20
-Defender,Valencia,Foulquier,150000,0.0,,Free Agent,"150,000",2,2,0,2026-12-20
-Goalkeeper,Real Sociedad,Remiro,2490000,10000.0,,Free Agent,"2,490,000",13,71,0,2026-12-20
-Goalkeeper,Sevilla,Fran Gonzalez,270000,0.0,,Free Agent,"270,000",0,0,0,2026-12-20
-Goalkeeper,Real Madrid,Lunin,440000,0.0,,Free Agent,"440,000",0,9,0,2026-12-20
-Forward,Athletic,Guruzeta,620000,0.0,,Free Agent,"620,000",0,9,0,2026-12-20
-Midfielder,Alaves,Guevara,150000,-10000.0,,Free Agent,"150,000",11,25,0,2026-12-20
-Goalkeeper,Elche,Dituro,2900000,-10000.0,,Free Agent,"2,900,000",21,66,0,2026-12-20
-Forward,Athletic,Nico Serrano,150000,0.0,,Free Agent,"150,000",3,7,0,2026-12-20
-Midfielder,Real Madrid,Tchouameni,5210000,30000.0,,Free Agent,"5,210,000",5,45,0,2026-12-20
-Defender/Midfielder,Sevilla,Carmona,300000,0.0,,Free Agent,"300,000",0,13,0,2026-12-20
-Forward/Midfielder,Sevilla,Ejuke,2690000,0.0,,Free Agent,"2,690,000",23,71,0,2026-12-20
-Forward/Midfielder,Celta,El-Abdellaoui,200000,0.0,,Free Agent,"200,000",1,7,0,2026-12-20
-Goalkeeper,Elche,Iturbe,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-20
-Defender,Malaga,Murillo,700000,-10000.0,,Free Agent,"700,000",8,8,0,2026-12-20
-Midfielder,Sevilla,Guillen,250000,0.0,,Free Agent,"250,000",0,5,0,2026-12-20
-Defender,Malaga,Moussa Diarra,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-20
-Midfielder,Espanyol,Moscardo,250000,0.0,,Free Agent,"250,000",6,20,0,2026-12-20
-Forward,Atletico,Jonathan David,4660000,40000.0,,Free Agent,"4,660,000",20,63,0,2026-12-20
+Goalkeeper,Alaves,Sivera,2710000,-20000.0,,Free Agent,"2,710,000",10,70,0,2026-12-21
+Forward/Midfielder,Betis,Losada,160000,0.0,,Free Agent,"160,000",0,0,68,2026-12-21
+Defender,Malaga,Berrocal,180000,0.0,,Free Agent,"180,000",1,8,0,2026-12-21
+Forward,Alaves,Boye,4560000,30000.0,,Free Agent,"4,560,000",30,95,0,2026-12-21
+Coach,Getafe,Bordalas,450000,0.0,,Free Agent,"450,000",4,16,0,2026-12-21
+Defender/Midfielder,Elche,Ruben Sanchez,340000,0.0,,Free Agent,"340,000",0,25,0,2026-12-21
+Midfielder,Elche,Gonzalo Villar,1530000,-20000.0,!,Free Agent,"1,530,000",13,58,0,2026-12-21
+Defender,Sevilla,Marcão,150000,0.0,,Free Agent,"150,000",0,0,34,2026-12-21
+Midfielder,Real Madrid,Pitarch,340000,0.0,,Free Agent,"340,000",3,3,0,2026-12-21
+Forward/Midfielder,Rayo Vallecano,Fran Perez,240000,0.0,,Free Agent,"240,000",3,15,0,2026-12-21
+Defender,Osasuna,Herrando,270000,0.0,,Free Agent,"270,000",3,13,0,2026-12-21
+Forward/Midfielder,Espanyol,Bryan Zaragoza,1690000,80000.0,,Free Agent,"1,690,000",18,57,0,2026-12-21
+Defender/Midfielder,Deportivo,Adria Altimira,1470000,10000.0,,Free Agent,"1,470,000",15,44,0,2026-12-21
+Defender/Midfielder,Alaves,Novoa,390000,-10000.0,,Free Agent,"390,000",2,26,0,2026-12-21
+Defender,Real Madrid,Asencio,240000,0.0,,Free Agent,"240,000",0,0,109,2026-12-21
+Goalkeeper,Elche,Iturbe,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-21
+Defender,Rayo Vallecano,Vertrouwd,180000,0.0,,Free Agent,"180,000",-1,8,0,2026-12-21
+Defender,Deportivo,Comas,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-21
+Midfielder,Valencia,Elliott,430000,-10000.0,,Free Agent,"430,000",3,13,0,2026-12-21
+Forward,Celta,Angel Arcos,950000,0.0,,Free Agent,"950,000",5,5,0,2026-12-21

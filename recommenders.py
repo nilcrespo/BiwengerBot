@@ -1254,7 +1254,7 @@ def build_recommendations(conn, date):
     non_star_candidates = [c for c in funding_candidates if not c['is_star']]
     raisable_from_sells = float(funding_pool['current_price'].sum())
 
-    def _funding_plan(shortfall):
+    def _funding_plan(shortfall, exclude=()):
         """Fewest players first, and — among combinations of that size
         that clear the shortfall — the one giving up the LEAST keep_value
         (talent + how nailed-on to start), not the one costing the
@@ -1269,10 +1269,11 @@ def build_recommendations(conn, date):
         if nothing smaller-scale works at all."""
         if shortfall <= 0:
             return {'names': '', 'details': [], 'requires_star': False}
+        pool = [c for c in non_star_candidates if c['player'] not in exclude]
 
         for group_size in (1, 2, 3):
             best_combo, best_keep = None, None
-            for combo in combinations(non_star_candidates, group_size):
+            for combo in combinations(pool, group_size):
                 total_price = sum(c['current_price'] for c in combo)
                 if total_price < shortfall:
                     continue
@@ -1292,6 +1293,8 @@ def build_recommendations(conn, date):
         # that takes.
         total, details = 0.0, []
         for c in funding_candidates:
+            if c['player'] in exclude:
+                continue
             if total >= shortfall:
                 break
             details.append({'player': c['player'], 'price': c['current_price'], 'is_star': bool(c['is_star'])})
@@ -1420,8 +1423,10 @@ def build_recommendations(conn, date):
     baseline_total = baseline_xi['total_projected_points']
     baseline_has_xi = bool(baseline_xi.get('formation'))
 
-    def _potential_points_gain(row):
-        names = {d['player'] for d in row['funding_details']}
+    def _simulate(row, names, boost=0.0):
+        """Best XI with this candidate in and the named players sold.
+        boost adds projected points to the candidate only (near-miss
+        check). None when the sells leave no valid XI."""
         remaining = base_roster[~base_roster['player'].isin(names)]
         # No exact games-played count exists for a market listing (unlike
         # the owned roster, where team_players tracks it exactly) — a
@@ -1435,11 +1440,19 @@ def build_recommendations(conn, date):
             'price': row['price'], 'status': row['status'], 'start_pct': row['start_pct'],
             'last_season_pts': row['last_season_pts'], 'this_ppm': candidate_ppm,
             'has_this_signal': row['this_season_pts'] > 0,
-            'fixture_delta': buy_deltas.get(fixtures.club_key(row['club']), 0.0),
+            'fixture_delta': buy_deltas.get(fixtures.club_key(row['club']), 0.0) + boost,
         }])
         simulated = pd.concat([remaining, candidate], ignore_index=True)
         simulated_xi = _solve_best_eleven(simulated, rounds_played)
         if baseline_has_xi and not simulated_xi.get('formation'):
+            return None
+        return simulated_xi
+
+    def _potential_points_gain(row, names=None):
+        if names is None:
+            names = {d['player'] for d in row['funding_details']}
+        simulated_xi = _simulate(row, names)
+        if simulated_xi is None:
             # The funding sells leave too few players to field any valid
             # XI. The solver reports that as 0 points, which used to show
             # up as a huge negative "gain" (Radu funded by Amatucci showed
@@ -1461,34 +1474,80 @@ def build_recommendations(conn, date):
     else:
         buy_recommendations.loc[:, 'potential_points_gain'] = pd.Series(dtype=float)
 
-    # Two kinds of squad buy, shown as separate lists:
+    # Three kinds of squad buy, shown as separate lists:
     #  - 'points': he'd walk into my Best XI (gain > 0). Ranked by how many
     #    projected points he adds, since the league is won on points.
+    #  - 'near': he just misses my XI (within NEAR_MISS_PTS projected
+    #    points of taking a starter's place). Eric García lost the 4th DEF
+    #    slot to Pathé Ciss by ~0.1 on 2026-12-20 and Nil never heard of
+    #    him; a near miss is a call Nil should make himself.
     #  - 'bench': he wouldn't make my XI but is likely to start for his
-    #    own club, so he's real cover when a starter is out. Only
-    #    suggested with money left after the top points buy, and only as
-    #    many as that leftover covers if all are won at the "to be safe"
-    #    bid the digest shows (win_bid_90).
+    #    own club, so he's real cover when a starter is out. Paid from the
+    #    cash left after the top points buy, or, when that runs out, by
+    #    selling players who don't make the XI and aren't stars (the
+    #    funding sells are part of the XI check above, so they never cost
+    #    points). Only as many as that covers at the "to be safe" bid.
     # Anyone else (no XI gain, unlikely to start) isn't a buy at all.
-    # Profit-only buys are a third list, build_flip_plan, kept apart.
+    # Profit-only buys are a fourth list, build_flip_plan, kept apart.
     gain = buy_recommendations['potential_points_gain']
     points = buy_recommendations[gain > 0].sort_values(
         ['potential_points_gain', 'score'], ascending=False)
     points = points.assign(buy_kind='points')
 
-    leftover = my_balance
-    if len(points) and pd.notna(points['win_bid_90'].iloc[0]):
-        leftover -= float(points['win_bid_90'].iloc[0])
-    bench_pool = buy_recommendations[(gain == 0) & (buy_recommendations['start_pct'] >= BENCH_MIN_START_PCT)]
-    keep, used = [], 0.0
+    def _near_miss(row):
+        names = {d['player'] for d in row['funding_details']}
+        boosted = _simulate(row, names, boost=NEAR_MISS_PTS)
+        if not boosted:
+            return None
+        in_xi = {p['player'] for p in boosted['starters']}
+        if row['name'] not in in_xi:
+            return None
+        before = {p['player'] for p in baseline_xi['starters']}
+        out = sorted(before - in_xi - names)
+        return ', '.join(out) or None
+
+    zero = buy_recommendations[gain == 0]
+    near_of = zero.apply(_near_miss, axis=1) if len(zero) else pd.Series(dtype=object)
+    near_idx = near_of[near_of.notna()].index
+    near = buy_recommendations.loc[near_idx].assign(
+        buy_kind='near', near_miss_replaces=near_of[near_idx]).sort_values('score', ascending=False)
+
+    cash = my_balance
+    used_sells = set()
+    if len(points):
+        if pd.notna(points['win_bid_90'].iloc[0]):
+            cash -= float(points['win_bid_90'].iloc[0])
+        used_sells |= {d['player'] for d in points['funding_details'].iloc[0]}
+    bench_pool = buy_recommendations[(gain == 0) & (buy_recommendations['start_pct'] >= BENCH_MIN_START_PCT)
+                                     & ~buy_recommendations.index.isin(near_idx)]
+    keep, bench_cash, bench_plan, bench_details = [], [], [], []
     for i, r in bench_pool.sort_values('score', ascending=False).iterrows():
         bid = float(r['win_bid_90']) if pd.notna(r['win_bid_90']) else float(r['price'])
-        if used + bid <= leftover:
-            keep.append(i)
-            used += bid
-    bench = bench_pool.loc[keep].assign(buy_kind='bench')
+        if bid <= cash:
+            keep.append(i); bench_cash.append(bid); bench_plan.append(''); bench_details.append([])
+            cash -= bid
+            continue
+        plan = _funding_plan(bid - max(cash, 0.0), exclude=used_sells)
+        names = {d['player'] for d in plan['details']}
+        if not names or plan['requires_star'] or sum(d['price'] for d in plan['details']) < bid - max(cash, 0.0):
+            continue
+        # The sells must not cost XI points (or the XI itself).
+        if _potential_points_gain(r, names) != 0:
+            continue
+        keep.append(i); bench_cash.append(max(cash, 0.0))
+        bench_plan.append(plan['names']); bench_details.append(plan['details'])
+        used_sells |= names
+        cash = min(cash, 0.0)
+    bench = bench_pool.loc[keep].assign(buy_kind='bench', bench_cash=bench_cash)
+    if keep:
+        # Bench buys show the sells that fund them, not the plan worked
+        # out for the whole balance earlier.
+        bench['funding_plan'] = bench_plan
+        bench['funding_details'] = bench_details
+        bench['shortfall'] = [float(r['win_bid_90'] if pd.notna(r['win_bid_90']) else r['price']) - c
+                              for (_, r), c in zip(bench.iterrows(), bench_cash)]
 
-    buy_recommendations = pd.concat([points, bench])
+    buy_recommendations = pd.concat([points, near, bench])
 
     return buy_recommendations, sell_recommendations
 
@@ -1665,6 +1724,7 @@ FLIP_BID_TOLERANCE = 0.05        # ...for at most the flip bid + 5%
 NEXT_ROUND_PATH = 'csvs/others/next_round.json'
 LOCK_DAY_HOURS = 24              # "lock day": the matchweek locks this soon after the scrape
 BENCH_MIN_START_PCT = 60         # bench-depth buys must be this likely to start for their club
+NEAR_MISS_PTS = 0.5              # flag buys this many projected points short of the XI
 
 
 def _locks_soon(scraped_at, hours=LOCK_DAY_HOURS):
@@ -1802,7 +1862,9 @@ def build_flip_plan(conn, date, model=None, now=None, buy_df=None):
         if len(points) and pd.notna(points['win_bid_90'].iloc[0]):
             spare -= float(points['win_bid_90'].iloc[0])
         if len(bench):
-            spare -= float(bench['win_bid_90'].fillna(bench['price']).sum())
+            # Sell-funded bench buys only use the cash part.
+            cash_part = bench['bench_cash'] if 'bench_cash' in bench else bench['win_bid_90'].fillna(bench['price'])
+            spare -= float(cash_part.sum())
         squad_targets = set(buy_df['name'].map(_normalize_name))
     if spare <= 0:
         return pd.DataFrame(), "no spare money"

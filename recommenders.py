@@ -1238,7 +1238,14 @@ def build_recommendations(conn, date):
     # Top quartile of keep_value on the squad = a "star" — someone worth
     # actively protecting, only tapped if nothing smaller covers the gap.
     star_cutoff = funding_pool['keep_value'].quantile(0.75) if len(funding_pool) else 0
-    funding_pool.loc[:, 'is_star'] = funding_pool['keep_value'] >= star_cutoff
+    # keep_value counts today's start odds, so an injured star (Pedri,
+    # 10% start in Dec 2026) dropped below the cutoff and was offered as
+    # a funding sale. Nil: a star out for a while is still a star. So a
+    # player is also a star when his output alone is top quartile.
+    talent_cutoff = funding_pool['blended_pts'].quantile(0.75) if len(funding_pool) else 0
+    funding_pool.loc[:, 'is_star'] = (
+        (funding_pool['keep_value'] >= star_cutoff) | (funding_pool['blended_pts'] >= talent_cutoff)
+    )
     funding_pool = funding_pool.sort_values(
         by=['is_star', 'current_price', 'already_recommended'],
         ascending=[True, True, False]

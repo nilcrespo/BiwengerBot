@@ -59,3 +59,6 @@ Written automatically after every finished round by review.py. Newest at the bot
 
 ## Round 16: 59 pts, 5º of 10 (best Manchester Tity 70, average 58.1)
 - 1 starter(s) didn't play: Pedri. Check start % the day before the lock and keep a bench player ready for each position.
+
+## Round 17: 68 pts, 6º of 10 (best CD Numancia 85, average 68.3)
+- Bench choices cost 9 pts: Yuri (8) over Marc Santos (2); Barja (3) over Isco (0).

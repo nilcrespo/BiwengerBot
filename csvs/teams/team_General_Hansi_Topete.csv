@@ -1,24 +1,24 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-"General ""Hansi” Topete",General_Hansi_Topete,Goalkeeper,Barcelona,Joan Garcia,83,0,5930000,10000.0,Fit,17,4.9,37,3.7,46,6.6
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Eric Garcia,78,0,6930000,60000.0,Fit,15,5.2,42,6.0,36,4.5
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Real Madrid,Konate,73,0,5450000,40000.0,One yellow card away from suspension,14,5.2,27,4.5,46,5.8
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Deportivo,Loureiro,57,0,2110000,60000.0,Fit,13,4.4,33,4.7,24,4.0
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Espart,54,0,3310000,80000.0,Fit,9,6.0,26,5.2,28,7.0
-"General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Lejeune,52,0,3180000,-50000.0,Doubtful. Muscle injury.,16,3.3,30,3.8,22,2.8
-"General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Villarreal,Foyth,33,0,1750000,10000.0,Fit,8,4.1,8,4.0,25,4.2
+"General ""Hansi” Topete",General_Hansi_Topete,Goalkeeper,Barcelona,Joan Garcia,83,0,5940000,10000.0,Fit,17,4.9,37,3.7,46,6.6
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Eric Garcia,78,0,6980000,50000.0,Fit,15,5.2,42,6.0,36,4.5
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Real Madrid,Konate,73,0,5480000,30000.0,One yellow card away from suspension,14,5.2,27,4.5,46,5.8
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Deportivo,Loureiro,57,0,2150000,40000.0,Fit,13,4.4,33,4.7,24,4.0
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Barcelona,Espart,54,0,3360000,50000.0,Fit,9,6.0,26,5.2,28,7.0
+"General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Lejeune,52,0,3140000,-40000.0,Doubtful. Muscle injury.,16,3.3,30,3.8,22,2.8
+"General ""Hansi” Topete",General_Hansi_Topete,Defender/Midfielder,Villarreal,Foyth,33,0,1760000,10000.0,Fit,8,4.1,8,4.0,25,4.2
 "General ""Hansi” Topete",General_Hansi_Topete,Defender,Rayo Vallecano,Luiz Felipe,0,29,150000,0.0,Injured. Torn anterior cruciate ligament in his right knee. Estimated return: Mid-July.,0,0.0,0,0.0,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Real Sociedad,Soler,75,0,4180000,10000.0,Fit,15,5.0,38,4.8,37,5.3
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Elche,Lemar,58,0,2570000,-20000.0,Doubtful. Grade 1 injury to the biceps femoris.,10,5.8,27,6.8,31,5.2
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Sevilla,Kochorashvili,53,0,1660000,120000.0,Fit,12,4.4,38,6.3,15,2.5
-"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Betis,Ceballos,40,0,2050000,-20000.0,Injured. Muscle discomfort. Estimated return: Early January.,9,4.4,13,3.3,27,5.4
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Mbappe,171,0,27200000,30000.0,One yellow card away from suspension,18,9.5,95,11.9,76,7.6
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Atletico,Julian Alvarez,69,0,11130000,-120000.0,Fit,12,5.8,24,4.8,45,6.4
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Celta,Jutgla,59,0,1670000,-20000.0,Fit,15,3.9,46,5.8,13,1.9
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Sevilla,Ruben Vargas,50,0,4170000,170000.0,Fit,10,5.0,34,5.7,16,4.0
-"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Rayo Vallecano,Isi Palazon,47,0,2980000,10000.0,Fit,12,3.9,27,3.9,20,4.0
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Real Sociedad,Soler,75,0,4160000,-20000.0,Fit,15,5.0,38,4.8,37,5.3
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Elche,Lemar,58,0,2560000,-10000.0,Doubtful. Grade 1 injury to the biceps femoris.,10,5.8,27,6.8,31,5.2
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Sevilla,Kochorashvili,53,0,1760000,100000.0,Fit,12,4.4,38,6.3,15,2.5
+"General ""Hansi” Topete",General_Hansi_Topete,Midfielder,Betis,Ceballos,40,0,2030000,-20000.0,Doubtful. Muscle discomfort.,9,4.4,13,3.3,27,5.4
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Mbappe,171,0,27210000,10000.0,One yellow card away from suspension,18,9.5,95,11.9,76,7.6
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Atletico,Julian Alvarez,69,0,11030000,-100000.0,Fit,12,5.8,24,4.8,45,6.4
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Celta,Jutgla,59,0,1660000,-10000.0,Fit,15,3.9,46,5.8,13,1.9
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Sevilla,Ruben Vargas,50,0,4280000,110000.0,Fit,10,5.0,34,5.7,16,4.0
+"General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Rayo Vallecano,Isi Palazon,47,0,3000000,20000.0,Fit,12,3.9,27,3.9,20,4.0
 "General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Racing,Andres Martin,19,0,1200000,0.0,Doubtful. Tear in the hamstring muscles of the left thigh.,6,3.2,19,4.8,0,0.0
 "General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Sevilla,Alfon Gonzalez,11,0,150000,0.0,Injured. Torn cruciate ligament in the right knee. Estimated return: Mid-July.,5,2.2,6,2.0,5,2.5
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Getafe,Mayoral,8,0,280000,-10000.0,Fit,6,1.3,2,0.7,6,2.0
-"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Rodrygo,0,67,980000,70000.0,Doubtful. Tear of the anterior cruciate ligament and tear of the lateral meniscus in the right leg.,0,0.0,0,0.0,0,0.0
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Getafe,Mayoral,8,0,270000,-10000.0,Fit,6,1.3,2,0.7,6,2.0
+"General ""Hansi” Topete",General_Hansi_Topete,Forward,Real Madrid,Rodrygo,0,67,1060000,80000.0,Doubtful. Tear of the anterior cruciate ligament and tear of the lateral meniscus in the right leg.,0,0.0,0,0.0,0,0.0
 "General ""Hansi” Topete",General_Hansi_Topete,Forward/Midfielder,Valencia,Sergi Canos,0,0,150000,0.0,Fit,0,0.0,0,0.0,0,0.0
-"General ""Hansi” Topete",General_Hansi_Topete,Coach,Barcelona,Hansi Flick,51,0,4750000,20000.0,Fit,18,2.8,27,2.7,24,3.0
+"General ""Hansi” Topete",General_Hansi_Topete,Coach,Barcelona,Hansi Flick,51,0,4750000,0.0,Fit,18,2.8,27,2.7,24,3.0

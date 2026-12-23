@@ -97,13 +97,6 @@
     {
       "round_id": 4917,
       "round_name": "Round 19",
-      "home": "Valencia",
-      "away": "M\u00e1laga",
-      "date": 1799515800
-    },
-    {
-      "round_id": 4917,
-      "round_name": "Round 19",
       "home": "Real Madrid",
       "away": "Levante",
       "date": 1799524800
@@ -120,6 +113,13 @@
       "round_name": "Round 19",
       "home": "Espanyol",
       "away": "Betis",
+      "date": 1799594100
+    },
+    {
+      "round_id": 4917,
+      "round_name": "Round 19",
+      "home": "Valencia",
+      "away": "M\u00e1laga",
       "date": 1799594100
     },
     {

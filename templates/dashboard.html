@@ -217,8 +217,34 @@
 
             <div class="card">
                 <div class="card-header">
+                    <span class="card-title"><span class="icon">👀</span> Just misses your XI</span>
+                    <span class="card-meta">Within 0.5 projected points of one of your starters: worth a look, your call</span>
+                </div>
+                <div class="card-body scroll">
+                    <table id="nearTable">
+                        <thead>
+                            <tr>
+                                <th data-sort="position">Pos</th>
+                                <th data-sort="club">Club</th>
+                                <th data-sort="name">Name</th>
+                                <th class="num" data-sort="price">Price</th>
+                                <th class="num" data-sort="start_pct">Start %</th>
+                                <th class="num" data-sort="score">Score</th>
+                                <th data-sort="squad_need">Squad need</th>
+                                <th class="num" data-sort="suggested_bid">Predicted winning bid</th>
+                                <th data-sort="shortfall">Affordable?</th>
+                                <th class="num" data-sort="potential_points_gain">Close to replacing</th>
+                            </tr>
+                        </thead>
+                        <tbody></tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
                     <span class="card-title"><span class="icon">🪑</span> Buy for bench depth</span>
-                    <span class="card-meta">Likely starters for their club who wouldn't make your XI, only with money left after the points buy</span>
+                    <span class="card-meta">Likely starters for their club who wouldn't make your XI, paid from spare cash or by selling non-XI, non-star players</span>
                 </div>
                 <div class="card-body scroll">
                     <table id="benchTable">

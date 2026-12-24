@@ -416,6 +416,10 @@ function formatBidRange(p) {
 function pointsGainCell(p) {
   const gain = parseFloat(p.potential_points_gain);
   if (Number.isNaN(gain)) return '—';
+  if (p.near_miss_replaces) {
+    const title = `Just short of your XI: a little more form and he takes ${p.near_miss_replaces}'s place`;
+    return `<span class="cell-muted" title="${escapeHtml(title)}">close: ${escapeHtml(p.near_miss_replaces)}</span>`;
+  }
   if (gain <= 0) {
     const title = 'Best XI\'s projected points barely change (or get worse) even after funding this '
       + '— a good player on paper isn\'t always a real upgrade to the squad';
@@ -430,6 +434,7 @@ function pointsGainCell(p) {
 // depth); only the target table differs.
 function renderBuyRecommendations(data) { renderBuyTable('buyTable', data); }
 function renderBenchRecommendations(data) { renderBuyTable('benchTable', data); }
+function renderNearRecommendations(data) { renderBuyTable('nearTable', data); }
 
 function renderBuyTable(tableId, data) {
   const tbody = document.querySelector(`#${tableId} tbody`);
@@ -677,6 +682,7 @@ function loadData() {
       setTableData('salesTable', data.my_sales);
       const buys = data.buy_recommendations || [];
       setTableData('buyTable', buys.filter((p) => (p.buy_kind || 'points') === 'points'));
+      setTableData('nearTable', buys.filter((p) => p.buy_kind === 'near'));
       setTableData('benchTable', buys.filter((p) => p.buy_kind === 'bench'));
       setTableData('valueTable', data.value_buys);
       const valueMeta = document.getElementById('valueMeta');
@@ -733,6 +739,7 @@ function initSortableTables() {
   registerSortable('holdingsTable', renderHoldings, 'profit', 'desc');
   registerSortable('salesTable', renderSales, 'profit', 'desc');
   registerSortable('buyTable', renderBuyRecommendations, 'potential_points_gain', 'desc');
+  registerSortable('nearTable', renderNearRecommendations, 'score', 'desc');
   registerSortable('benchTable', renderBenchRecommendations, 'score', 'desc');
   registerSortable('valueTable', renderValueRecommendations, 'expected_profit_pct', 'desc');
   registerSortable('sellTable', renderSellRecommendations, 'score', 'desc');

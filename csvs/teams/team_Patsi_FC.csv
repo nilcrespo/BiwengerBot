@@ -1,24 +1,22 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Patsi F.C,Patsi_FC,Goalkeeper,Rayo Vallecano,Audero,54,0,1550000,-40000.0,Fit,13,4.2,24,3.4,30,5.0
-Patsi F.C,Patsi_FC,Defender,Sevilla,Kike Salas,95,0,7200000,40000.0,Fit,15,6.3,56,7.0,39,5.6
-Patsi F.C,Patsi_FC,Defender/Midfielder,Villarreal,Carlos Romero,68,0,3910000,50000.0,Fit,13,5.2,36,7.2,32,4.0
-Patsi F.C,Patsi_FC,Defender,Levante,Mandi,57,0,1160000,-10000.0,One yellow card away from suspension,15,3.8,21,3.0,36,4.5
-Patsi F.C,Patsi_FC,Defender,Valencia,Tarrega,56,0,2840000,-90000.0,Fit,14,4.0,28,3.5,28,4.7
-Patsi F.C,Patsi_FC,Defender,Betis,Bellerin,54,0,2220000,-40000.0,Fit,16,3.4,30,3.8,24,3.0
-Patsi F.C,Patsi_FC,Defender,Rayo Vallecano,Sadick,32,0,480000,-10000.0,Fit,11,2.9,20,3.3,12,2.4
-Patsi F.C,Patsi_FC,Midfielder/Forward,Racing,Sergio Canales,77,0,4870000,20000.0,Fit,17,4.5,49,6.1,28,3.1
-Patsi F.C,Patsi_FC,Midfielder,Villarreal,Macia,45,0,1070000,-10000.0,Fit,13,3.5,23,3.8,22,3.1
+Patsi F.C,Patsi_FC,Goalkeeper,Rayo Vallecano,Audero,54,0,1530000,-20000.0,Fit,13,4.2,24,3.4,30,5.0
+Patsi F.C,Patsi_FC,Defender,Sevilla,Kike Salas,95,0,7300000,100000.0,Fit,15,6.3,56,7.0,39,5.6
+Patsi F.C,Patsi_FC,Defender/Midfielder,Villarreal,Carlos Romero,68,0,3990000,80000.0,Fit,13,5.2,36,7.2,32,4.0
+Patsi F.C,Patsi_FC,Defender,Levante,Mandi,57,0,1160000,0.0,One yellow card away from suspension,15,3.8,21,3.0,36,4.5
+Patsi F.C,Patsi_FC,Defender,Valencia,Tarrega,56,0,2780000,-60000.0,Fit,14,4.0,28,3.5,28,4.7
+Patsi F.C,Patsi_FC,Defender,Betis,Bellerin,54,0,2190000,-30000.0,Fit,16,3.4,30,3.8,24,3.0
+Patsi F.C,Patsi_FC,Midfielder/Forward,Racing,Sergio Canales,77,0,4900000,30000.0,Fit,17,4.5,49,6.1,28,3.1
+Patsi F.C,Patsi_FC,Midfielder,Villarreal,Macia,45,0,1060000,-10000.0,Fit,13,3.5,23,3.8,22,3.1
 Patsi F.C,Patsi_FC,Midfielder/Defender/Forward,Levante,Victor Garcia,37,0,480000,0.0,Fit,15,2.5,22,3.1,15,1.9
-Patsi F.C,Patsi_FC,Midfielder,Levante,Sotelo,18,0,420000,-10000.0,Fit,7,2.6,12,4.0,6,1.5
-Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,106,0,13090000,80000.0,Fit,16,6.6,66,7.3,40,5.7
-Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,95,0,11650000,30000.0,Fit,17,5.6,41,5.1,54,6.0
-Patsi F.C,Patsi_FC,Forward/Midfielder,Betis,Ez Abde,93,0,12250000,10000.0,Fit,14,6.6,46,7.7,47,5.9
-Patsi F.C,Patsi_FC,Forward,Betis,Cucho,58,0,5580000,-120000.0,Fit,14,4.1,26,3.7,32,4.6
-Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Bryan Zaragoza,57,0,1920000,120000.0,Fit,12,4.8,20,3.3,37,6.2
-Patsi F.C,Patsi_FC,Forward,Levante,Ratkov,46,0,1700000,20000.0,Fit,11,4.2,32,5.3,14,2.8
-Patsi F.C,Patsi_FC,Forward,Valencia,Sadiq,38,0,1510000,-40000.0,Fit,10,3.8,6,1.2,32,6.4
-Patsi F.C,Patsi_FC,Forward,Betis,Parrott,38,0,1470000,-40000.0,Fit,14,2.7,23,3.3,15,2.1
+Patsi F.C,Patsi_FC,Midfielder,Levante,Sotelo,18,0,410000,-10000.0,Fit,7,2.6,12,4.0,6,1.5
+Patsi F.C,Patsi_FC,Forward,Athletic,Nico Williams,106,0,13190000,100000.0,Fit,16,6.6,66,7.3,40,5.7
+Patsi F.C,Patsi_FC,Forward,Real Sociedad,Oyarzabal,95,0,11710000,60000.0,Fit,17,5.6,41,5.1,54,6.0
+Patsi F.C,Patsi_FC,Forward/Midfielder,Betis,Ez Abde,93,0,12280000,30000.0,Fit,14,6.6,46,7.7,47,5.9
+Patsi F.C,Patsi_FC,Forward,Betis,Cucho,58,0,5410000,-170000.0,Fit,14,4.1,26,3.7,32,4.6
+Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Bryan Zaragoza,57,0,2060000,140000.0,Fit,12,4.8,20,3.3,37,6.2
+Patsi F.C,Patsi_FC,Forward,Levante,Ratkov,46,0,1720000,20000.0,Fit,11,4.2,32,5.3,14,2.8
+Patsi F.C,Patsi_FC,Forward,Betis,Parrott,38,0,1440000,-30000.0,Fit,14,2.7,23,3.3,15,2.1
 Patsi F.C,Patsi_FC,Forward,Atletico,Sørloth,9,0,1240000,0.0,Doubtful. Muscle injury in the right leg.,5,1.8,1,0.5,8,2.7
-Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Puado,9,0,920000,-10000.0,Fit,6,1.5,2,0.7,7,2.3
+Patsi F.C,Patsi_FC,Forward/Midfielder,Espanyol,Puado,9,0,910000,-10000.0,Fit,6,1.5,2,0.7,7,2.3
 Patsi F.C,Patsi_FC,Forward,Rayo Vallecano,De Tomas,0,0,210000,0.0,Fit,0,0.0,0,0.0,0,0.0
 Patsi F.C,Patsi_FC,Forward,Getafe,Juanmi,0,22,150000,0.0,Injured. Surgery on the patellar tendon. Estimated return: Undetermined.,0,0.0,0,0.0,0,0.0

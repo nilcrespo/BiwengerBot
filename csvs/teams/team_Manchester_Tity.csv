@@ -1,20 +1,20 @@
 team,team_id,position,club,name,this_season_pts,last_season_pts,price,change,status,played,points_per_match,home_pts,home_average,away_pts,away_average
-Manchester Tity,Manchester_Tity,Goalkeeper,Espanyol,Fortuno,82,0,6730000,60000.0,Fit,10,8.2,31,7.8,51,8.5
-Manchester Tity,Manchester_Tity,Defender,Atletico,Grimaldo,119,0,14080000,100000.0,Fit,17,7.0,49,7.0,70,7.0
-Manchester Tity,Manchester_Tity,Defender/Midfielder/Forward,Alaves,Angel Perez,98,0,6050000,120000.0,One yellow card away from suspension,16,6.1,62,6.9,36,5.1
+Manchester Tity,Manchester_Tity,Goalkeeper,Espanyol,Fortuno,82,0,6790000,60000.0,Fit,10,8.2,31,7.8,51,8.5
+Manchester Tity,Manchester_Tity,Defender,Atletico,Grimaldo,119,0,14190000,110000.0,Fit,17,7.0,49,7.0,70,7.0
+Manchester Tity,Manchester_Tity,Defender/Midfielder/Forward,Alaves,Angel Perez,98,0,6180000,130000.0,One yellow card away from suspension,16,6.1,62,6.9,36,5.1
 Manchester Tity,Manchester_Tity,Defender,Betis,Angel Ortiz,23,0,190000,0.0,Fit,7,3.3,11,2.8,12,4.0
-Manchester Tity,Manchester_Tity,Midfielder/Forward,Atletico,Baena,123,0,11030000,-30000.0,Injured. Muscle injury in the left thigh. Estimated return: Mid-January.,16,7.7,42,6.0,81,9.0
-Manchester Tity,Manchester_Tity,Midfielder/Forward,Deportivo,Mario Soriano,89,0,5190000,-60000.0,Fit,17,5.2,48,5.3,41,5.1
-Manchester Tity,Manchester_Tity,Midfielder,Atletico,Koke,85,0,4740000,20000.0,Fit,15,5.7,44,6.3,41,5.1
-Manchester Tity,Manchester_Tity,Midfielder/Forward,Espanyol,Javi Hernandez,83,0,3420000,60000.0,One yellow card away from suspension,17,4.9,40,5.0,43,4.8
-Manchester Tity,Manchester_Tity,Midfielder/Defender,Elche,Javi Morcillo,59,0,1700000,-20000.0,Fit,15,3.9,24,4.0,35,3.9
-Manchester Tity,Manchester_Tity,Midfielder,Malaga,Pablo Martinez,44,0,760000,20000.0,Fit,13,3.4,26,3.7,18,3.0
-Manchester Tity,Manchester_Tity,Midfielder,Espanyol,Pol Lozano,42,0,710000,10000.0,Fit,13,3.2,19,3.2,23,3.3
+Manchester Tity,Manchester_Tity,Midfielder/Forward,Atletico,Baena,123,0,10980000,-50000.0,Injured. Muscle injury in the left thigh. Estimated return: Mid-January.,16,7.7,42,6.0,81,9.0
+Manchester Tity,Manchester_Tity,Midfielder/Forward,Deportivo,Mario Soriano,89,0,5140000,-50000.0,Fit,17,5.2,48,5.3,41,5.1
+Manchester Tity,Manchester_Tity,Midfielder,Atletico,Koke,85,0,4760000,20000.0,Fit,15,5.7,44,6.3,41,5.1
+Manchester Tity,Manchester_Tity,Midfielder/Forward,Espanyol,Javi Hernandez,83,0,3480000,60000.0,One yellow card away from suspension,17,4.9,40,5.0,43,4.8
+Manchester Tity,Manchester_Tity,Midfielder/Defender,Elche,Javi Morcillo,59,0,1680000,-20000.0,Fit,15,3.9,24,4.0,35,3.9
+Manchester Tity,Manchester_Tity,Midfielder,Malaga,Pablo Martinez,44,0,770000,10000.0,Fit,13,3.4,26,3.7,18,3.0
+Manchester Tity,Manchester_Tity,Midfielder,Espanyol,Pol Lozano,42,0,720000,10000.0,Fit,13,3.2,19,3.2,23,3.3
 Manchester Tity,Manchester_Tity,Midfielder,Valencia,Ugrinic,38,0,600000,0.0,Fit,16,2.4,14,1.8,24,3.0
-Manchester Tity,Manchester_Tity,Midfielder/Defender/Forward,Betis,Ruibal,31,0,2140000,150000.0,Fit,6,5.2,16,5.3,15,5.0
-Manchester Tity,Manchester_Tity,Midfielder,Villarreal,Diatta,0,4,160000,-10000.0,Injured. Injury to the left hamstring. Estimated return: Early April.,0,0.0,0,0.0,0,0.0
-Manchester Tity,Manchester_Tity,Forward,Barcelona,Yamal,177,0,23680000,180000.0,Doubtful. Minor injury to the biceps femoris muscle in the right thigh.,15,11.8,89,11.1,88,12.6
-Manchester Tity,Manchester_Tity,Forward,Barcelona,Adeyemi,103,0,8220000,50000.0,Fit,18,5.7,46,4.6,57,7.1
+Manchester Tity,Manchester_Tity,Midfielder/Defender/Forward,Betis,Ruibal,31,0,2300000,160000.0,Fit,6,5.2,16,5.3,15,5.0
+Manchester Tity,Manchester_Tity,Midfielder,Villarreal,Diatta,0,4,160000,0.0,Injured. Injury to the left hamstring. Estimated return: Early April.,0,0.0,0,0.0,0,0.0
+Manchester Tity,Manchester_Tity,Forward,Barcelona,Yamal,177,0,23820000,140000.0,Doubtful. Minor injury to the biceps femoris muscle in the right thigh.,15,11.8,89,11.1,88,12.6
+Manchester Tity,Manchester_Tity,Forward,Barcelona,Adeyemi,103,0,8270000,50000.0,Fit,18,5.7,46,4.6,57,7.1
 Manchester Tity,Manchester_Tity,Forward,Barcelona,Abdelkarim,5,0,260000,0.0,Doubtful. Muscle injury in the thigh.,2,2.5,5,2.5,0,0.0
 Manchester Tity,Manchester_Tity,Forward,Barcelona,Bisiwu,0,0,240000,0.0,Fit,0,0.0,0,0.0,0,0.0
 Manchester Tity,Manchester_Tity,Forward/Midfielder,Valencia,Diego Lopez,0,121,170000,0.0,Doubtful. Tear of the anterior cruciate ligament in the right knee.,0,0.0,0,0.0,0,0.0

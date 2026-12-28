@@ -40,6 +40,7 @@ Athletic,Benat Gerenabarrena,50%
 Athletic,Jesus Areso,50%
 Athletic,Yeray Alvarez,40%
 Athletic,Aitor Paredes,40%
+Athletic,Eder Garcia,10%
 Athletic,Nico Serrano,10%
 Athletic,Johaneko Louis-Jean,10%
 Athletic,Alex Padilla,5%
@@ -51,7 +52,7 @@ Athletic,Benat Prados,0%
 Athletic,Inigo Ruiz De Galarreta,0%
 Atletico,Jan Oblak,95%
 Atletico,Cristian Romero,80%
-Atletico,David Hancko,90%
+Atletico,David Hancko,60%
 Atletico,Marcos Llorente,90%
 Atletico,Alex Grimaldo,90%
 Atletico,Koke Resurreccion,70%
@@ -59,18 +60,18 @@ Atletico,Johnny Cardoso,70%
 Atletico,Pablo Barrios,80%
 Atletico,Giuliano Simeone,90%
 Atletico,Kang-In Lee,70%
+Atletico,Julian Alvarez,60%
 Atletico,Jonathan David,50%
-Atletico,Julian Alvarez,50%
+Atletico,Marc Pubill,50%
 Atletico,Morten Hjulmand,30%
 Atletico,Robin Le Normand,30%
 Atletico,Alex Baena,30%
 Atletico,Arnau Ortiz,30%
-Atletico,Marc Pubill,30%
 Atletico,Rodrigo Mendoza,10%
 Atletico,Dani Martinez,10%
 Atletico,Juan Musso,5%
-Atletico,Obed Vargas,0%
 Atletico,Ademola Lookman,0%
+Atletico,Obed Vargas,0%
 Atletico,Alexander Sorloth,0%
 Barcelona,Joan Garcia,50%
 Barcelona,Pau Cubarsi,90%
@@ -249,8 +250,9 @@ Levante,Karl Etta Eyong,30%
 Levante,Oriol Rey,30%
 Levante,Victor Garcia,30%
 Levante,Hugo Sotelo,30%
-Levante,Jorge Cabello,30%
 Levante,Paco Cortes,20%
+Levante,Jorge Cabello,20%
+Levante,Dominik Prpić,10%
 Levante,Axel Tape,10%
 Levante,Yanis Musuayi,10%
 Levante,Pablo Cunat Campos,5%
@@ -259,7 +261,7 @@ Levante,Nacho Perez,0%
 Levante,Manu Sanchez,0%
 Osasuna,Sergio Herrera,95%
 Osasuna,Jorge Herrando,90%
-Osasuna,Alejandro Catena,95%%
+Osasuna,Alejandro Catena,95%
 Osasuna,Valentin Rosier,90%
 Osasuna,Diego Rico,60%
 Osasuna,Moi Gomez,90%
@@ -269,12 +271,13 @@ Osasuna,Ruben Garcia,70%
 Osasuna,Raul Moro,70%
 Osasuna,Ante Budimir,95%
 Osasuna,Abel Bretones,40%
-Osasuna,Kike Barja,30%
 Osasuna,Iker Munoz,20%
 Osasuna,Romain Del Castillo,20%
 Osasuna,Jonathan Dubasin,20%
+Osasuna,Kike Barja,20%
 Osasuna,Asier Osambela,20%
 Osasuna,Rockson Yeboah,15%
+Osasuna,Anai Morales,10%
 Osasuna,Inigo Arguibide,10%
 Osasuna,Rafa Fernandez,5%
 Osasuna,Raul Garcia,5%
@@ -429,11 +432,12 @@ Villarreal,Juan Foyth,50%
 Villarreal,Ayoze Perez,30%
 Villarreal,Gerard Moreno,30%
 Villarreal,Pau Navarro,30%
-Villarreal,Ilias Akhomach,30%
 Villarreal,Peter Gulacsi,30%
 Villarreal,Renato Veiga,20%
+Villarreal,Ilyes Hamache,10%
 Villarreal,Tajon Buchanan,10%
 Villarreal,Ruben Gomez,0%
+Villarreal,Ilias Akhomach,0%
 Villarreal,Alassane Diatta,0%
 Villarreal,Santi Comesana,0%
 Villarreal,Nathan-Dylan Saliba,0%
@@ -452,12 +456,11 @@ Racing,Pablo Ramon,50%
 Racing,Facundo Gonzalez,50%
 Racing,Giorgi Guliashvili,30%
 Racing,Inigo Sainz-Maza,30%
+Racing,Asier Villalibre,25%
 Racing,Manu Hernando,20%
 Racing,Andres Martin,20%
-Racing,Juan Carlos Arana,15%
 Racing,Pablo Garcia,10%
 Racing,Hugo Perez,10%
-Racing,Asier Villalibre,10%
 Racing,Simon Eriksson,5%
 Racing,Laro Gomez,0%
 Racing,Maguette Gueye,0%
@@ -512,13 +515,13 @@ Malaga,Izan Merino,30%
 Malaga,Fernando Calero,30%
 Malaga,Carlos Lopez,30%
 Malaga,Einar Galilea,20%
-Malaga,Ramon Enriquez,20%
 Malaga,Juani,20%
 Malaga,Adam Aznou,20%
 Malaga,Eneko Jauregi,10%
 Malaga,Haitam Abaida,10%
 Malaga,Carlos Dotor,10%
 Malaga,Julen Lobete,0%
+Malaga,Ramon Enriquez,0%
 Malaga,Aaron Ochoa,0%
 Malaga,Dani Lorenzo,0%
 Malaga,Rafa Garrido,0%

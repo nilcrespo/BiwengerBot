@@ -5924,6 +5924,7 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4915,Round 17,finished,50878,finished,26077,Sadiq,Valencia,4,Patsi_FC,Patsi F.C,starter,0.0,1
 4915,Round 17,finished,50878,finished,24509,Danjuma,Valencia,4,,,,-1.0,1
 4915,Round 17,finished,50878,finished,25892,Javier Aguirre,Valencia,5,,,,0.0,1
+4915,Round 17,finished,50878,finished,25159,Akhomach,Valencia,4,Freejulian,FreeJulian,reserve,,0
 4915,Round 17,finished,50878,finished,6259,Hugo Duro,Valencia,4,Minabo_De_Kiev,Minabo de Kiev,reserve,,0
 4915,Round 17,finished,50878,finished,9047,Pere Milla,Espanyol,4,Minabo_De_Kiev,Minabo de Kiev,starter,3.0,1
 4915,Round 17,finished,50878,finished,11800,Cabrera,Espanyol,2,,,,2.0,1
@@ -5976,7 +5977,6 @@ round_id,round_name,round_status,game_id,game_status,player_id,player,club,posit
 4915,Round 17,finished,50875,finished,38962,Mikautadze,Villarreal,4,Cd_Numancia,CD Numancia,starter,18.0,1
 4915,Round 17,finished,50875,finished,30495,Moleiro,Villarreal,3,Locombia_Fc,Locombia FC,starter,4.0,1
 4915,Round 17,finished,50875,finished,26780,Íñigo Pérez,Villarreal,5,Raifc,RaiFC,coach,3.0,1
-4915,Round 17,finished,50875,finished,25159,Akhomach,Villarreal,4,Freejulian,FreeJulian,reserve,,0
 4915,Round 17,finished,50873,finished,1952,Cancelo,Barcelona,2,,,,12.0,1
 4915,Round 17,finished,50873,finished,19441,Pedri,Barcelona,3,,,,6.0,1
 4915,Round 17,finished,50873,finished,24732,Gavi,Barcelona,3,,,,0.0,1

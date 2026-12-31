@@ -352,10 +352,14 @@ def build_digest(conn, date) -> str:
         sections.append(_buy_section(points_df, "🎯 <b>Buy for points</b> (would make your XI)"))
     else:
         empty_notes.append("🎯 <b>Buy for points</b>: nobody on the market would make your XI today")
+    near_df = buy_df[kind == 'near']
+    if len(near_df):
+        sections.append(_buy_section(near_df, "👀 <b>Just misses your XI</b> (within "
+                                     f"{recommenders.NEAR_MISS_PTS:g} pts of a starter; your call)"))
     bench_df = buy_df[kind == 'bench']
     if len(bench_df):
         sections.append(_buy_section(bench_df, "🪑 <b>Buy for bench depth</b> (starts for his club, "
-                                     "not your XI; fits the money left after the points buy)"))
+                                     "not your XI; paid from spare cash or by selling non-XI, non-star players)"))
 
     if len(sell_df):
         lines = [f"📤 <b>Sell: {len(sell_df)} candidate(s)</b>"]
@@ -412,6 +416,8 @@ def _buy_section(buy_df, title, empty_text=None) -> str:
         # roughly-coin-flip vs. a pretty-safe chance of winning — not
         # a range around an expected price.
         rivals = f", vs {r['top_competitors']}" if r.get('top_competitors') else ""
+        if r.get('near_miss_replaces'):
+            afford += f"\n    👀 close to replacing {r['near_miss_replaces']}"
         # A high buy score only ever judges the incoming player alone.
         # potential_points_gain re-runs Best XI with him swapped in
         # and the funded sells swapped out — a good player on paper

@@ -1,21 +1,21 @@
 position,club,name,price,change,status,owner,last_sale,recent_pts,this_season_pts,last_season_pts,scraped_at
-Forward,Espanyol,Kike Garcia,350000,0.0,,Free Agent,"350,000",0,0,140,2026-12-31
-Goalkeeper,Real Sociedad,Remiro,2420000,0.0,,Free Agent,"2,420,000",13,71,0,2026-12-31
-Defender/Midfielder,Celta,Carreira,1460000,-10000.0,,Free Agent,"1,460,000",13,59,0,2026-12-31
-Forward/Midfielder,Betis,Losada,160000,0.0,,Free Agent,"160,000",0,0,68,2026-12-31
-Goalkeeper,Real Madrid,Lunin,440000,0.0,,Free Agent,"440,000",0,9,0,2026-12-31
-Forward,Real Madrid,Vinicius Jr,13380000,-30000.0,,Free Agent,"13,380,000",32,64,0,2026-12-31
-Forward,Athletic,Guruzeta,540000,0.0,,Free Agent,"540,000",0,9,0,2026-12-31
-Forward,Osasuna,Raul Garcia,520000,0.0,,Free Agent,"520,000",9,43,0,2026-12-31
-Forward/Midfielder,Malaga,Joaquin Munoz,600000,10000.0,,Free Agent,"600,000",17,43,0,2026-12-31
-Midfielder,Barcelona,Gavi,2570000,-10000.0,,Free Agent,"2,570,000",28,43,0,2026-12-31
-Forward,Athletic,Nico Serrano,150000,0.0,,Free Agent,"150,000",3,7,0,2026-12-31
-Forward/Midfielder,Deportivo,Luismi Cruz,1400000,-20000.0,,Free Agent,"1,400,000",11,65,0,2026-12-31
-Midfielder,Atletico,Johnny,2100000,-10000.0,!,Free Agent,"2,100,000",10,51,0,2026-12-31
-Defender,Real Madrid,Asencio,230000,0.0,,Free Agent,"230,000",0,0,109,2026-12-31
-Defender,Real Madrid,Trent,720000,-10000.0,,Free Agent,"720,000",0,28,0,2026-12-31
-Defender/Midfielder,Celta,Alvaro Nunez,360000,0.0,,Free Agent,"360,000",4,24,0,2026-12-31
-Forward/Midfielder,Levante,Paco Cortes,150000,0.0,,Free Agent,"150,000",4,14,0,2026-12-31
-Coach,Deportivo,Hidalgo,540000,0.0,,Free Agent,"540,000",4,19,0,2026-12-31
-Defender,Valencia,Wanjala,150000,0.0,,Free Agent,"150,000",0,0,0,2026-12-31
-Midfielder,Malaga,Cajuste,470000,-10000.0,,Free Agent,"470,000",19,25,0,2026-12-31
+Goalkeeper,Levante,Alex Primo,150000,0.0,,Free Agent,"150,000",0,0,0,2027-01-02
+Midfielder/Forward,Osasuna,Moncayola,1000000,-10000.0,,Free Agent,"1,000,000",17,51,0,2027-01-02
+Forward,Athletic,Guruzeta,540000,0.0,,Free Agent,"540,000",0,9,0,2027-01-02
+Forward/Defender/Midfielder,Valencia,Rioja,1210000,10000.0,,Free Agent,"1,210,000",15,46,0,2027-01-02
+Forward,Osasuna,Raul Garcia,510000,0.0,,Free Agent,"510,000",9,43,0,2027-01-02
+Forward/Midfielder,Malaga,Joaquin Munoz,620000,10000.0,,Free Agent,"620,000",17,43,0,2027-01-02
+Forward,Elche,Fer Nino,3210000,-10000.0,,Free Agent,"3,210,000",12,84,0,2027-01-02
+Forward,Celta,Pablo Duran,1150000,0.0,,Free Agent,"1,150,000",20,57,0,2027-01-02
+Midfielder/Defender,Alaves,Benavidez,150000,0.0,,Free Agent,"150,000",3,22,0,2027-01-02
+Midfielder,Malaga,Dotor,920000,-10000.0,,Free Agent,"920,000",3,52,0,2027-01-02
+Defender,Real Sociedad,Hector Fort,800000,0.0,,Free Agent,"800,000",9,32,0,2027-01-02
+Defender,Racing,Pablo Ramon,760000,-10000.0,,Free Agent,"760,000",11,46,0,2027-01-02
+Defender/Midfielder,Malaga,Aznou,150000,0.0,,Free Agent,"150,000",0,4,0,2027-01-02
+Forward/Midfielder,Elche,Boayar,150000,0.0,,Free Agent,"150,000",0,0,20,2027-01-02
+Defender,Rayo Vallecano,Vertrouwd,180000,0.0,,Free Agent,"180,000",-1,8,0,2027-01-02
+Defender,Getafe,Zaid Romero,1460000,0.0,,Free Agent,"1,460,000",21,39,0,2027-01-02
+Coach,Rayo Vallecano,San Jose,420000,0.0,,Free Agent,"420,000",9,21,0,2027-01-02
+Goalkeeper,Malaga,Alfonso Herrero,1450000,0.0,,Free Agent,"1,450,000",3,53,0,2027-01-02
+Defender,Atletico,Jorge Dominguez,170000,0.0,,Free Agent,"170,000",0,3,0,2027-01-02
+Defender,Malaga,Moussa Diarra,150000,0.0,,Free Agent,"150,000",0,0,0,2027-01-02

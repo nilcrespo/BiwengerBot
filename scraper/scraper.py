@@ -301,12 +301,36 @@ def get_league_standings(page):
     df.to_csv("csvs/others/league_standings.csv", index=False)
     return df.to_dict('records'), links
 
+def open_team(page, team_name: str) -> None:
+    """Open a team's squad from the league page.
+
+    Usually the team name is exposed as a button. Since 2026-12-30 some
+    runs get a league page without that button (every such run timed out
+    here), although the standings table still shows the name as a link:
+    get_league_standings() reads it from there. So fall back to that link.
+    """
+    try:
+        page.get_by_role("button", name=team_name).last.click(timeout=5000)
+        return
+    except TimeoutError:
+        print(f"No button for {team_name}, using its standings table link")
+
+    try:
+        if page.locator("table tbody tr user-position").count() == 0:
+            click_table_view(page)
+        name_link = page.locator("table tbody tr:has(user-position) td:nth-child(3) a").filter(
+            has_text=re.compile(rf"^\s*{re.escape(team_name)}\s*$"))
+        name_link.first.click(timeout=10000)
+    except TimeoutError:
+        dump_debug(page, f"open_team_{re.sub(r'[^A-Za-z0-9]+', '_', team_name)}")
+        raise
+
 def extract_team_players(page, team_name: str) -> pd.DataFrame:
     """Extract player data for a specific team"""
     print(f"\nExtracting players for {team_name}...")
     
     # Navigate to team page and click table view
-    page.get_by_role("button", name=team_name).last.click()
+    open_team(page, team_name)
     page.wait_for_timeout(500)  # let the team view settle before probing it
 
     # The toggle click can land before the view is fully ready and silently
@@ -316,7 +340,10 @@ def extract_team_players(page, team_name: str) -> pd.DataFrame:
     for attempt, click_timeout in enumerate((3000, 5000)):
         click_table_view(page, timeout=click_timeout, dispatch=(attempt == 1))
         try:
-            page.wait_for_selector("table.table.no-swipe", timeout=5000)
+            # Require player rows, so a click that never left the league
+            # page can't save the standings table as this team's squad.
+            page.wait_for_selector("table.table.no-swipe tbody tr player-position",
+                                   state="attached", timeout=5000)
             break
         except Exception:
             if attempt == 1:
@@ -1509,6 +1536,7 @@ def get_all_posts(page, max_scrolls=300, initial_wait=3, load_timeout_ms=6000,
 
     stale_scrolls = 0
     caught_up_scrolls = 0
+    reached_known_posts = False
     for i in range(max_scrolls):
         count_now = post_locator.count()
 
@@ -1521,6 +1549,7 @@ def get_all_posts(page, max_scrolls=300, initial_wait=3, load_timeout_ms=6000,
             post_id = _post_identity(post_data)
             if post_id in existing_ids:
                 already_known_this_round += 1
+                reached_known_posts = True
                 if stop_when_contains and any(stop_when_contains in str(x) for x in post_data):
                     hit_stop_marker = True
                     break
@@ -1568,7 +1597,16 @@ def get_all_posts(page, max_scrolls=300, initial_wait=3, load_timeout_ms=6000,
 
         # Scroll down to trigger loading more
         page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+        # The runs that lost the team button (see open_team) also never got
+        # past the first 8 posts, as if the window isn't what scrolls there.
+        # Scroll every container around the feed too.
+        post_locator.last.evaluate(
+            "el => { for (let p = el.parentElement; p; p = p.parentElement) p.scrollTop = p.scrollHeight; }")
         page.wait_for_timeout(1200)  # give posts time to load
+
+    if existing_ids and not reached_known_posts:
+        print("⚠️ Never reached an already saved post: some forum posts "
+              "between the last run and this one may be missing from the ledger.")
 
     combined = new_posts + existing_posts
     save(new_posts)
